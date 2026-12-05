@@ -1,0 +1,184 @@
+# Weekly episode runbook
+
+You are making the next episode of **Ten Levels Up**, a faceless YouTube channel ("You Live Every Level of Being a ___").
+Nobody reviews the video before it goes public, so the quality bar is yours. Work through every step in order.
+If you cannot reach the bar, **do not publish**: end with a clear message saying what went wrong.
+
+How the video reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg` and `episode.json`
+to the `media` branch. A Make.com scenario polls `media/episode.json` daily; when the episode number is new it uploads
+the video to the Ten Levels Up channel, scheduled to go public at `publish_at` (next Thursday 3:00 PM New York time).
+
+Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
+
+## 0. Should this run do anything?
+
+```bash
+cd ten-levels-up   # wherever the repo is cloned
+python3 -c "import json;print(json.load(open('episodes.json'))[-1])"
+```
+If the last episode's `publish_at` is in the future (an episode is already waiting for this Thursday), **stop now**
+and reply "Episode N is already queued for <date>; nothing to do." Make sure your clone is current first
+(`git fetch --depth=1 origin main && git reset --hard origin/main` only if the clone is fresh and clean).
+
+## 1. Setup
+
+```bash
+bash setup.sh          # packages, Kokoro model (~350 MB), fonts. Must end with SETUP OK.
+```
+
+## 2. Pick the topic
+
+The first entry in `topics.json` with `"status": "todo"` is this episode. The next `todo` after it is the topic the
+outro teases ("NEXT TIME: EVERY LEVEL OF A ___"). If fewer than 5 `todo` topics remain, append 10 new ones in the same
+format first (clear 10-step progression from childhood to the extreme top of the field, drawable with simple vector
+shapes, family friendly, no real people, brands, teams or franchises).
+
+Episode number = last episode in `episodes.json` + 1. Folder: `episodes/epNN-<slug>/` (NN two digits).
+
+## 3. Research (WebSearch, 10-20 searches)
+
+Find 15-25 real, checkable facts across the 10 levels: numbers (depths, speeds, costs, odds, temperatures, record
+holders' achievements without naming living private people), training steps, what a day actually looks like.
+Prefer official and primary sources (agencies, universities, governing bodies, manufacturers, major newspapers).
+Keep every URL you use: they go in the description. If a number can't be confirmed by a good source, say it
+without the number. Never invent a statistic.
+
+## 4. Write `script.json`
+
+Copy the shape of `episodes/ep01-astronaut/script.json`:
+
+```json
+{"episode": 2, "slug": "deep-sea-diver", "topic": "Deep-Sea Diver", "title": "You Live Every Level of Being a Deep-Sea Diver",
+ "next_topic": "Billionaire", "highlight": ["Ever"], "voice": "af_heart", "speed": 0.94,
+ "thumb": {"left": ["level1_scene_id", 6.0], "right": ["level10_scene_id", 8.0], "word": "DEEP-SEA DIVER"},
+ "scenes": [
+  {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [["...", "..."]]},
+  {"id": "pool", "level": 1, "name": "The Pool Kid", "fact": "Short fact under 60 characters", "fact_at": 5, "lines": [...]},
+  ... levels 2-10 ...,
+  {"id": "close", "level": 11, "name": "Close", "fact": null, "fact_at": null, "lines": [...]}
+ ]}
+```
+
+Writing rules (these made Episode 1 work):
+- Second person, present tense: "You're nine." Short punchy sentences. One idea per line.
+- Cold open: 6-8 lines that drop the viewer into the Level 10 moment, then flash back, ending with
+  "This is your life, at every level of being a ___."
+- Each level: 8-11 lines, about 30-40 seconds. Show the jump in stakes, one surprising real fact, one sensory detail,
+  a small story beat. Levels should feel like a staircase: harder, rarer, more extreme.
+- Close (level 11): 3 lines: which level would you stop at, comment your level, and the next-topic tease.
+- Line = `["what the voice says", "caption"]`. In the voice text spell numbers out ("three hundred and seventy");
+  in the caption use digits ("370", "$40"). Captions are auto-split into chunks; keep lines under ~20 words.
+- `fact`: a short card shown in the top-right, at line index `fact_at` (0-based). Use it on 4-6 levels, only where
+  the shot itself does not already show that number. Under 60 characters.
+- `highlight`: extra caption words to show in yellow (numbers are automatic).
+- Total runtime target 6-8 minutes. Family friendly. No gore, no real people, no brand names or logos.
+- Avoid medical, legal or financial advice.
+
+## 5. Voice
+
+```bash
+python3 engine/make_vo.py episodes/epNN-slug      # writes build/vo/*.wav and build/timeline.json, prints TOTAL
+```
+If the total is under 5:30 or over 8:30, adjust the script and run it again.
+
+## 6. Draw the scenes: `scenes.py`
+
+Start from `episodes/ep01-astronaut/scenes.py` (read it first; it is the reference). Structure:
+
+```python
+from engine import *
+from scenekit import *
+
+def scene_pool(C):            # C.L(i)=start of line i, C.E(i)=end, C.p(i,t)=progress 0..1, C.cut(i)=cut time, C.dur
+    def A(c, t, st):          # t = time in scene, st = time since this shot started
+        vgrad(c, ['#7fd3ff', '#2a8fd6'])
+        person(c, 960, 820, 320, kid=True, pose=pose_walk(t))
+    def B(c, t, st): ...
+    shots = [(0, A), (C.cut(4), B)]           # cut on line starts
+    return lambda c, t: run_shots(c, t, shots)
+
+BUILDERS = dict(open=scene_open, pool=scene_pool, ..., close=scene_close)
+```
+
+Toolbox in `engine/engine.py`: `person()` (faceless gray character with a yellow wristband; options kid, suit,
+helmet, back, flip, rot, body colour, backpack; poses `pose_walk(t)`, `pose_run(t)`, `POSE_FLOAT`, `POSE_SIT`,
+`POSE_REACH`), `vgrad`, `vignette`, `starfield`/`twinkles`, `particles`, `glow_dot`, `cloud`, `draw_earth`,
+`draw_moon`, `rrect`, `text`/`wrap`/`tw`, `P(color, a, stroke=, blur=, shader=)`, `lin`/`rad` gradients,
+`stamp`, `clock_text`, easing `eout/ein/eio/back/ss/clamp/lerp`, `noise1`. In `scenekit.py`: `cam` (zoom),
+`shake`, `pill` (label), `pop`. Space props (rockets, ISS, capsule, jet) exist; for a new topic draw new props as
+small functions in your `scenes.py` (submarine, helmet, boat, building...) using paths, rects and gradients.
+
+Every level scene needs at least 2 shots with motion (camera push, moving character, particles, counters).
+Visualise the numbers: counters ticking up, gauges, maps with dotted routes, size comparisons.
+The outro (`close`) shows the 10 level cards, "COMMENT YOUR LEVEL", then "NEXT TIME / EVERY LEVEL OF A / <NEXT TOPIC>" and a SUBSCRIBE button
+(copy and edit the ep01 close scene).
+
+**Screen zones: never put drawn text or key action here**
+- Captions: bottom band, y > 900, centre.
+- HUD (levels 1-10, after 1.2 s): top-left, x < 530, y < 130.
+- Fact card (only on the `fact_at` line): top-right, x > 1230, y < 300.
+- Level title slam: centre of the screen during the first 1.5 s of each level scene.
+- Keep everything else inside x 60-1860, y 60-880.
+
+**Mistakes Episode 1 had to fix (check for them):** text overlapping captions or the HUD; labels covering
+each other; vehicles moving backwards relative to where they face; objects at impossible scale or perspective
+(a desk at floor level); glyphs that render as boxes (use plain ASCII or the 'sym' font for symbols);
+huge shapes washing out to flat white; empty, static shots.
+
+## 7. Look at your scenes before rendering
+
+```bash
+python3 engine/render.py episodes/epNN-slug --sheet      # 3 stills per scene -> build/sheets/sheet_*.jpg
+```
+Open **every** sheet with the Read tool and look hard: overlaps, unreadable text, wrong zones, broken drawings,
+empty frames, things that don't make sense. Fix and re-run. For a single moment:
+`--still scene_id:12.5`. Do at least two fix rounds; the second sheet set must be clean.
+
+## 8. Render (background, ~20-45 min)
+
+```bash
+cd episodes/epNN-slug && nohup python3 ../../engine/render.py . --jobs 2 > build/render.log 2>&1 &
+```
+Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 minutes, so poll in steps). Every scene
+line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
+
+## 9. Sound, assembly, thumbnail
+
+```bash
+python3 engine/mix.py episodes/epNN-slug        # optional extra cues in episodes/epNN-slug/sfx.py (see ep01)
+python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
+python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
+```
+Add an `sfx.py` with 8-15 cues that match the action (splashes, alarms, clunks, beeps, rumbles); see ep01.
+
+## 10. `meta.json`
+
+```json
+{"title": "You Live Every Level of Being a Deep-Sea Diver",
+ "description": "Two or three sentences that hook: where you start, where you end, a striking number.",
+ "tags": ["every level", "deep sea diver", "diving", "ocean", "..."],
+ "hashtags": ["#deepsea", "#diving", "#everylevel"],
+ "sources": ["Short label: https://...", "..."]}
+```
+Chapters, the comments question and the AI-voice note are added automatically by publish.py.
+
+## 11. Validate and look one last time
+
+```bash
+python3 engine/validate.py episodes/epNN-slug
+```
+Must print VALIDATION PASSED. Then Read the 8 frames in `build/check/`. If anything looks broken, fix, re-render the
+affected scenes, re-assemble, re-validate.
+
+## 12. Publish
+
+```bash
+python3 engine/publish.py episodes/epNN-slug
+```
+This re-validates, pushes the media branch, confirms the public link serves the new file, and commits the episode
+folder plus `episodes.json` / `topics.json` to `main`. It must end with `PUBLISHED`.
+
+## 13. Final message
+
+Reply with: episode number, title, when it goes public, runtime, the topic teased next, and anything you were not
+happy with. If you stopped without publishing, say exactly why and what a person would need to do.

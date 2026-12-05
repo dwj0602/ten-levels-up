@@ -1,0 +1,241 @@
+[
+ {
+  "slug": "astronaut",
+  "topic": "Astronaut",
+  "article": "an",
+  "angle": "9-year-old with a telescope -> first human on Mars",
+  "status": "done",
+  "episode": 1
+ },
+ {
+  "slug": "deep-sea-diver",
+  "topic": "Deep-Sea Diver",
+  "article": "a",
+  "angle": "first breath underwater in a pool -> scuba -> commercial/saturation diver -> submersible at the bottom of the Challenger Deep",
+  "status": "todo"
+ },
+ {
+  "slug": "billionaire",
+  "topic": "Billionaire",
+  "article": "a",
+  "angle": "lemonade stand -> first startup -> unicorn -> one of the richest people on Earth (no real people named)",
+  "status": "todo"
+ },
+ {
+  "slug": "fighter-pilot",
+  "topic": "Fighter Pilot",
+  "article": "a",
+  "angle": "paper planes -> first solo flight -> flight school -> breaking the sound barrier -> night landing on an aircraft carrier",
+  "status": "todo"
+ },
+ {
+  "slug": "mountain-climber",
+  "topic": "Mountain Climber",
+  "article": "a",
+  "angle": "local hill -> first glacier -> Denali -> Everest's death zone -> standing on the summit of K2",
+  "status": "todo"
+ },
+ {
+  "slug": "pro-gamer",
+  "topic": "Pro Gamer",
+  "article": "a",
+  "angle": "first controller -> ranked grind -> joining a team -> world championship stage in a sold-out arena (no real games/brands named)",
+  "status": "todo"
+ },
+ {
+  "slug": "firefighter",
+  "topic": "Firefighter",
+  "article": "a",
+  "angle": "fire safety day in school -> academy -> first house fire -> wildfire crews -> smokejumper parachuting into a forest fire",
+  "status": "todo"
+ },
+ {
+  "slug": "storm-chaser",
+  "topic": "Storm Chaser",
+  "article": "a",
+  "angle": "watching thunderstorms from a window -> weather science -> intercepting a tornado -> flying into the eye of a Category 5 hurricane",
+  "status": "todo"
+ },
+ {
+  "slug": "race-car-driver",
+  "topic": "Race Car Driver",
+  "article": "a",
+  "angle": "go-kart at 8 -> junior series -> sponsor hunt -> 200+ mph in the top series -> world champion",
+  "status": "todo"
+ },
+ {
+  "slug": "youtuber",
+  "topic": "YouTuber",
+  "article": "a",
+  "angle": "first video with 3 views -> 1,000 subscribers -> going full time -> 100 million subscribers",
+  "status": "todo"
+ },
+ {
+  "slug": "skydiver",
+  "topic": "Skydiver",
+  "article": "a",
+  "angle": "indoor wind tunnel -> first tandem jump -> solo license -> wingsuit flying -> jumping from the edge of space",
+  "status": "todo"
+ },
+ {
+  "slug": "chef",
+  "topic": "Chef",
+  "article": "a",
+  "angle": "burnt toast at 10 -> dishwasher -> line cook -> head chef -> three Michelin stars",
+  "status": "todo"
+ },
+ {
+  "slug": "antarctic-explorer",
+  "topic": "Antarctic Explorer",
+  "article": "an",
+  "angle": "snow day -> polar science degree -> first winter at a research station -> crossing Antarctica on skis",
+  "status": "todo"
+ },
+ {
+  "slug": "volcano-scientist",
+  "topic": "Volcano Scientist",
+  "article": "a",
+  "angle": "baking-soda volcano -> geology field camp -> monitoring an active volcano -> standing at the edge of a lava lake",
+  "status": "todo"
+ },
+ {
+  "slug": "submarine-officer",
+  "topic": "Submarine Officer",
+  "article": "a",
+  "angle": "bathtub toy -> naval training -> first dive -> months underwater -> commanding a nuclear submarine under the Arctic ice",
+  "status": "todo"
+ },
+ {
+  "slug": "stunt-performer",
+  "topic": "Stunt Performer",
+  "article": "a",
+  "angle": "jumping off the couch -> gymnastics -> stunt school -> car flips and high falls -> the biggest stunt in movie history",
+  "status": "todo"
+ },
+ {
+  "slug": "game-developer",
+  "topic": "Video Game Developer",
+  "article": "a",
+  "angle": "drawing levels on paper -> first coded game -> indie release -> big studio -> game played by 100 million people",
+  "status": "todo"
+ },
+ {
+  "slug": "bodyguard",
+  "topic": "Bodyguard",
+  "article": "a",
+  "angle": "school hall monitor -> event security -> close protection training -> protecting a head of state (no real people named)",
+  "status": "todo"
+ },
+ {
+  "slug": "olympic-athlete",
+  "topic": "Olympic Athlete",
+  "article": "an",
+  "angle": "first race at field day -> club team -> national trials -> the Olympic final",
+  "status": "todo"
+ },
+ {
+  "slug": "ship-captain",
+  "topic": "Ship Captain",
+  "article": "a",
+  "angle": "rowboat on a lake -> deckhand -> officer exams -> captain of the largest container ship on Earth",
+  "status": "todo"
+ },
+ {
+  "slug": "paleontologist",
+  "topic": "Paleontologist",
+  "article": "a",
+  "angle": "plastic dinosaurs -> first fossil -> dig in the badlands -> discovering and naming a new dinosaur",
+  "status": "todo"
+ },
+ {
+  "slug": "architect",
+  "topic": "Architect",
+  "article": "an",
+  "angle": "Lego towers -> drafting class -> first house -> designing the world's tallest skyscraper",
+  "status": "todo"
+ },
+ {
+  "slug": "rocket-engineer",
+  "topic": "Rocket Engineer",
+  "article": "a",
+  "angle": "model rockets -> engineering school -> engine test stand -> building a rocket that lands itself",
+  "status": "todo"
+ },
+ {
+  "slug": "airline-pilot",
+  "topic": "Airline Pilot",
+  "article": "an",
+  "angle": "window seat -> discovery flight -> private license -> regional airline -> captain of a jumbo jet over the ocean",
+  "status": "todo"
+ },
+ {
+  "slug": "musician",
+  "topic": "Musician",
+  "article": "a",
+  "angle": "pots and pans -> first guitar -> open mic -> touring in a van -> headlining a stadium",
+  "status": "todo"
+ },
+ {
+  "slug": "marine-biologist",
+  "topic": "Marine Biologist",
+  "article": "a",
+  "angle": "tide pools -> scuba certification -> tagging sharks -> discovering a new species in the deep ocean",
+  "status": "todo"
+ },
+ {
+  "slug": "archaeologist",
+  "topic": "Archaeologist",
+  "article": "an",
+  "angle": "digging in the backyard -> field school -> first excavation -> uncovering a lost city",
+  "status": "todo"
+ },
+ {
+  "slug": "air-traffic-controller",
+  "topic": "Air Traffic Controller",
+  "article": "an",
+  "angle": "plane spotting -> academy -> tower trainee -> running the world's busiest airspace",
+  "status": "todo"
+ },
+ {
+  "slug": "crab-fisherman",
+  "topic": "Crab Fisherman",
+  "article": "a",
+  "angle": "fishing off a dock -> greenhorn on a crab boat -> Bering Sea winter -> captain of your own boat",
+  "status": "todo"
+ },
+ {
+  "slug": "park-ranger",
+  "topic": "Park Ranger",
+  "article": "a",
+  "angle": "camping trip -> seasonal ranger -> search and rescue -> protecting a wilderness the size of a country",
+  "status": "todo"
+ },
+ {
+  "slug": "trucker",
+  "topic": "Long-Haul Trucker",
+  "article": "a",
+  "angle": "toy trucks -> license test -> first cross-country load -> million-mile driver on the ice roads",
+  "status": "todo"
+ },
+ {
+  "slug": "cave-explorer",
+  "topic": "Cave Explorer",
+  "article": "a",
+  "angle": "flashlight under the covers -> first wild cave -> mapping unknown passages -> the deepest cave on Earth",
+  "status": "todo"
+ },
+ {
+  "slug": "inventor",
+  "topic": "Inventor",
+  "article": "an",
+  "angle": "taking apart a toaster -> first prototype -> patent -> an invention used by billions",
+  "status": "todo"
+ },
+ {
+  "slug": "solo-sailor",
+  "topic": "Solo Sailor",
+  "article": "a",
+  "angle": "toy boat in a bath -> first dinghy -> ocean crossing -> sailing solo nonstop around the world",
+  "status": "todo"
+ }
+]
