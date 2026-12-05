@@ -71,6 +71,23 @@ if os.path.exists(thumb):
 else:
     check(False, 'build/thumbnail.jpg exists')
 
+# shorts
+sj = os.path.join(BUILD, 'shorts.json')
+if os.path.exists(sj):
+    for sh in json.load(open(sj)):
+        f = os.path.join(BUILD, sh['file'])
+        if not os.path.exists(f):
+            check(False, '%s exists' % sh['file'])
+            continue
+        sp = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', f],
+                                       capture_output=True, text=True).stdout)
+        sv = [x for x in sp['streams'] if x['codec_type'] == 'video']
+        sd = float(sp['format']['duration'])
+        check(sv and sv[0]['width'] == 1080 and sv[0]['height'] == 1920 and 15 <= sd <= 60,
+              '%s is vertical 1080x1920, %.1fs (15-60 s)' % (sh['file'], sd))
+else:
+    check(False, 'build/shorts.json exists (run engine/shorts.py)')
+
 # metadata
 mp = os.path.join(EP, 'meta.json')
 if os.path.exists(mp):

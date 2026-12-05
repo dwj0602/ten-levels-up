@@ -71,6 +71,23 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
+# Shorts: Saturday 12 PM, Monday 3 PM, Wednesday 3 PM after the episode (never in the past)
+shorts = []
+sj = os.path.join(BUILD, 'shorts.json')
+if os.path.exists(sj):
+    slots = [(2, 12), (4, 15), (6, 15)]
+    floor = dt.datetime.now(NY) + dt.timedelta(hours=3)
+    for sh, (days, hour) in zip(json.load(open(sj)), slots):
+        d = (publish_at + dt.timedelta(days=days)).date()
+        when = dt.datetime(d.year, d.month, d.day, hour, 0, tzinfo=NY)
+        while when < floor:
+            when += dt.timedelta(days=1)
+        sh['publish_at'] = when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
+        sh['description'] = sh['description'].replace('<', '').replace('>', '')
+        sh['title'] = sh['title'].replace('<', '').replace('>', '')[:100]
+        shorts.append(sh)
+
 info = {
     'episode': int(S['episode']),
     'slug': S['slug'],
@@ -81,9 +98,12 @@ info = {
     'publish_at_local': publish_at.strftime('%a %b %d %Y %I:%M %p ET'),
     'duration_s': round(T['total'], 1),
     'created_at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+    'shorts': shorts,
 }
 json.dump(info, open(os.path.join(BUILD, 'episode.json'), 'w'), indent=1, ensure_ascii=False)
-print(json.dumps({k: v for k, v in info.items() if k != 'description'}, indent=1))
+print(json.dumps({k: v for k, v in info.items() if k not in ('description', 'shorts')}, indent=1))
+for sh in shorts:
+    print('Short:', sh['publish_at_local'], '|', sh['title'])
 print('--- description ---\n' + desc)
 if A.dry_run:
     sys.exit('Dry run: nothing pushed.')
@@ -93,6 +113,8 @@ tmp = tempfile.mkdtemp(prefix='tlu-media-')
 shutil.copy(os.path.join(BUILD, 'final.mp4'), os.path.join(tmp, 'episode.mp4'))
 shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(tmp, 'thumbnail.jpg'))
 shutil.copy(os.path.join(BUILD, 'episode.json'), os.path.join(tmp, 'episode.json'))
+for sh in shorts:
+    shutil.copy(os.path.join(BUILD, sh['file']), os.path.join(tmp, sh['file']))
 g = ['git', '-C', tmp]
 run(g + ['init', '-q'])
 run(g + ['checkout', '-q', '--orphan', 'media'])
@@ -144,4 +166,4 @@ if subprocess.run(r + ['-c', 'push.negotiate=true', 'push', 'origin', 'HEAD:main
     run(r + ['fetch', '--depth=50', 'origin', 'main'])
     run(r + ['rebase', 'origin/main'])
     run(r + ['-c', 'push.negotiate=true', 'push', 'origin', 'HEAD:main'])
-print('\nPUBLISHED: episode %d "%s" goes public %s' % (info['episode'], title, info['publish_at_local']))
+print('\nPUBLISHED: episode %d "%s" goes public %s, plus %d Shorts' % (info['episode'], title, info['publish_at_local'], len(shorts)))
