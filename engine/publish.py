@@ -134,7 +134,7 @@ for i in range(30):
     try:
         req = urllib.request.Request(RAW + '/episode.json?nocache=%d' % time.time(), headers={'Cache-Control': 'no-cache'})
         live = json.loads(urllib.request.urlopen(req, timeout=30).read())
-        if live.get('episode') == info['episode']:
+        if live.get('created_at') == info['created_at']:
             h = urllib.request.urlopen(urllib.request.Request(RAW + '/episode.mp4', method='HEAD'), timeout=60)
             ok = int(h.headers.get('Content-Length', 0)) == os.path.getsize(os.path.join(BUILD, 'final.mp4'))
             if ok:
