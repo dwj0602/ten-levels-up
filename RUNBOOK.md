@@ -161,12 +161,12 @@ line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
 python3 engine/mix.py episodes/epNN-slug        # optional extra cues in episodes/epNN-slug/sfx.py (see ep01)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4 + shorts.json (vertical, one level each)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..7.mp4 + shorts.json (vertical, one level each)
 ```
-Shorts: 5 per episode, by default levels 10, 7, 4, 9 and 5 (they post Friday, Saturday, Sunday, Monday and
-Wednesday after the episode; Short 1 first, so put the strongest level first). If other levels are more visual or
-surprising, set `"shorts": ["scene_id", ...]` (5 ids) in script.json. Each must be 16-60 s; a long scene is cut at the
-last line that fits. Read `build/check/short1.jpg`..`short5.jpg`.
+Shorts: 7 per episode, one a day, by default levels 10, 7, 4, 9, 5, 8 and 6 (they post Thursday evening, then Friday
+through Wednesday after the episode; Short 1 first, so put the strongest level first). If other levels are more visual or
+surprising, set `"shorts": ["scene_id", ...]` (7 ids) in script.json. Each must be 16-60 s; a long scene is cut at the
+last line that fits. Read `build/check/short1.jpg`..`short7.jpg`.
 Add an `sfx.py` with 8-15 cues that match the action (splashes, alarms, clunks, beeps, rumbles); see ep01.
 
 ## 10. `meta.json`

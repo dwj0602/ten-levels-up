@@ -75,7 +75,7 @@ title = M['title'].replace('<', '').replace('>', '')[:100]
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
-    slots = [(1, 15), (2, 12), (3, 15), (4, 15), (6, 15)]
+    slots = [(0, 19), (1, 15), (2, 12), (3, 15), (4, 15), (5, 15), (6, 15)]
     floor = dt.datetime.now(NY) + dt.timedelta(hours=3)
     for sh, (days, hour) in zip(json.load(open(sj)), slots):
         d = (publish_at + dt.timedelta(days=days)).date()
