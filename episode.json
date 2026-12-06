@@ -1,0 +1,54 @@
+{
+ "episode": 1,
+ "slug": "astronaut",
+ "title": "You Live Every Level of Being an Astronaut",
+ "description": "You start as a 9-year-old with a $40 telescope. You end up on Mars. This is your life at every level of being an astronaut, from 8,000 applicants down to 10, through launch day, a year in orbit, and the far side of the Moon.\n\nWhich level would you stop at? Tell me in the comments.\n\nCHAPTERS\n0:00 Cold open\n0:21 Level 1: The Dreamer\n0:55 Level 2: The Applicant\n1:29 Level 3: The Candidate\n2:05 Level 4: Launch Day\n2:39 Level 5: Space Station Resident\n3:18 Level 6: Spacewalker\n3:53 Level 7: A Year in Space\n4:29 Level 8: Moonfarer\n5:09 Level 9: Moonwalker\n5:39 Level 10: First on Mars\n6:16 Which level would you stop at?\n\nSOURCES\nNASA 2025 astronaut class (8,000+ applicants, 10 selected): https://www.nasa.gov/news-release/nasa-selects-all-american-2025-class-of-astronaut-candidates\nNeutral Buoyancy Lab specs: https://www.nasa.gov/johnson/neutral-buoyancy-laboratory/\nISS speed, orbit and altitude: https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station/\nISS water recovery (98%): https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station\nBone loss and height change in space: https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/\nSpacewalk temperatures: https://www.space.com/spacewalk-history.html\nPre-launch quarantine: https://www.nasa.gov/blogs/commercialcrew/2023/02/13/crew-6-enters-quarantine-for-mission-to-space-station/\nUS single-flight record (Rubio, 371 days): https://www.nasa.gov/feature/nasa-station-astronaut-record-holders\nSLS thrust (8.8 million lbs): https://www.nasa.gov/humans-in-space/space-launch-system/the-great-escape-sls-provides-power-for-missions-to-the-moon-duzxi/\nArtemis II distance record (252,756 miles): https://www.nasa.gov/gallery/artemis-ii-splashdown-and-return/\nArtemis III and IV plan: https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/\nBlue sunsets on Mars: https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity\nMars travel time and radio delay: https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission and https://www.nasa.gov/hrp/hazard-distance-from-earth/\n\n#space #astronaut #nasa #everylevel\n\nNarrated with a computer-generated voice.",
+ "tags": [
+  "every level",
+  "astronaut",
+  "space",
+  "nasa",
+  "mars",
+  "moon",
+  "artemis",
+  "iss",
+  "space station",
+  "levels"
+ ],
+ "publish_at": "2026-12-03T20:00:00Z",
+ "publish_at_local": "Thu Dec 03 2026 03:00 PM ET",
+ "duration_s": 384.8,
+ "created_at": "2026-12-06T10:19:58Z",
+ "shorts": [
+  {
+   "file": "short4.mp4",
+   "scene": "moonwalker",
+   "level": 9,
+   "duration_s": 30.03,
+   "title": "Level 9 of Being an Astronaut: Moonwalker #shorts",
+   "description": "Level 9 of 10: Moonwalker. This is one level from \"You Live Every Level of Being an Astronaut\".",
+   "tags": [
+    "shorts",
+    "every level",
+    "astronaut"
+   ],
+   "publish_at": "2026-12-08T17:00:00Z",
+   "publish_at_local": "Tue Dec 08 12:00 PM ET"
+  },
+  {
+   "file": "short5.mp4",
+   "scene": "station",
+   "level": 5,
+   "duration_s": 38.37,
+   "title": "Level 5 of Being an Astronaut: Space Station Resident #shorts",
+   "description": "Level 5 of 10: Space Station Resident. This is one level from \"You Live Every Level of Being an Astronaut\".",
+   "tags": [
+    "shorts",
+    "every level",
+    "astronaut"
+   ],
+   "publish_at": "2026-12-10T17:00:00Z",
+   "publish_at_local": "Thu Dec 10 12:00 PM ET"
+  }
+ ]
+}
