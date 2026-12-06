@@ -71,11 +71,11 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: Saturday 12 PM, Monday 3 PM, Wednesday 3 PM after the episode (never in the past)
+# Shorts: Fri 3 PM, Sat 12 PM, Sun 3 PM, Mon 3 PM, Wed 3 PM after the Thursday episode (never in the past)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
-    slots = [(2, 12), (4, 15), (6, 15)]
+    slots = [(1, 15), (2, 12), (3, 15), (4, 15), (6, 15)]
     floor = dt.datetime.now(NY) + dt.timedelta(hours=3)
     for sh, (days, hour) in zip(json.load(open(sj)), slots):
         d = (publish_at + dt.timedelta(days=days)).date()

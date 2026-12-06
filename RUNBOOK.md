@@ -35,6 +35,12 @@ shapes, family friendly, no real people, brands, teams or franchises).
 
 Episode number = last episode in `episodes.json` + 1. Folder: `episodes/epNN-<slug>/` (NN two digits).
 
+**Timely topics first.** Before taking the first `todo`, spend 3-5 WebSearches on what people are watching and
+searching this week (news, viral stories, new films or shows, anniversaries, seasons) that touches any `todo` topic
+or a new topic that fits this channel's format and rules. If one is clearly timely, move it to the front (or add it)
+and write one line in its `"why"` field saying why now. Otherwise keep the order. Never pick a topic only because it
+is trending if it breaks the content rules.
+
 ## 3. Research (WebSearch, 10-20 searches)
 
 Find 15-25 real, checkable facts across the 10 levels: numbers (depths, speeds, costs, odds, temperatures, record
@@ -58,6 +64,13 @@ Copy the shape of `episodes/ep01-astronaut/script.json`:
   {"id": "close", "level": 11, "name": "Close", "fact": null, "fact_at": null, "lines": [...]}
  ]}
 ```
+
+**Hook rules (the first 30 seconds decide whether YouTube shows the video to more people):**
+- Line 1 is a concrete, high-stakes image or a surprising real number, spoken within the first 3 seconds. No
+  greeting, no channel name, no "in this video".
+- By line 3 the viewer knows what they will get by the end (an open question the video answers).
+- Keep cold-open lines under 12 words; no line in the first 30 seconds explains background.
+- Pay off the opening question in the last chapter, so the hook is honest.
 
 Writing rules (these made Episode 1 work):
 - Second person, present tense: "You're nine." Short punchy sentences. One idea per line.
@@ -148,14 +161,19 @@ line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
 python3 engine/mix.py episodes/epNN-slug        # optional extra cues in episodes/epNN-slug/sfx.py (see ep01)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..3.mp4 + shorts.json (vertical, one level each)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4 + shorts.json (vertical, one level each)
 ```
-Shorts: by default levels 10, 7 and 4 (Short 1 posts Saturday, 2 Monday, 3 Wednesday after the episode). If other
-levels are more visual or surprising, set `"shorts": ["scene_id", "scene_id", "scene_id"]` in script.json. Each must be
-under 60 s; a long scene is cut at the last line that fits. Read `build/check/short1.jpg`..`short3.jpg`.
+Shorts: 5 per episode, by default levels 10, 7, 4, 9 and 5 (they post Friday, Saturday, Sunday, Monday and
+Wednesday after the episode; Short 1 first, so put the strongest level first). If other levels are more visual or
+surprising, set `"shorts": ["scene_id", ...]` (5 ids) in script.json. Each must be 16-60 s; a long scene is cut at the
+last line that fits. Read `build/check/short1.jpg`..`short5.jpg`.
 Add an `sfx.py` with 8-15 cues that match the action (splashes, alarms, clunks, beeps, rumbles); see ep01.
 
 ## 10. `meta.json`
+
+**Title rules:** keep the channel's title format so the series is recognizable, choose the most specific and
+high-stakes wording people would search for, stay under 60 characters, and never promise something the video
+doesn't deliver. Write 3 candidate titles in your notes, pick the strongest and say why in the final message.
 
 ```json
 {"title": "You Live Every Level of Being a Deep-Sea Diver",
