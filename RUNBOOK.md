@@ -55,7 +55,7 @@ Copy the shape of `episodes/ep01-astronaut/script.json`:
 
 ```json
 {"episode": 2, "slug": "deep-sea-diver", "topic": "Deep-Sea Diver", "title": "You Live Every Level of Being a Deep-Sea Diver",
- "next_topic": "Billionaire", "highlight": ["Ever"], "voice": "af_heart", "speed": 0.94,
+ "next_topic": "Billionaire", "highlight": ["Ever"], "voice": "af_heart", "speed": 1.0,
  "thumb": {"left": ["level1_scene_id", 6.0], "right": ["level10_scene_id", 8.0], "word": "DEEP-SEA DIVER"},
  "scenes": [
   {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [["...", "..."]]},
@@ -86,6 +86,38 @@ Writing rules (these made Episode 1 work):
 - `highlight`: extra caption words to show in yellow (numbers are automatic).
 - Total runtime target 6-8 minutes. Family friendly. No gore, no real people, no brand names or logos.
 - Avoid medical, legal or financial advice.
+
+**Engagement rules (added Dec 7, 2026: Daniel asked for more engaging, more entertaining videos).**
+Episode 1's hook and facts were strong. It lacked pull between levels and personality. Apply every rule:
+- **End every level on a pull, never on a statistic.** The last line of levels 1-9 is a cliffhanger, a turn or a
+  question the next level answers (Episode 1's best: "Then your phone lights up with a Houston number."). If a level
+  ends on a number, add one more line.
+- **Plant one open loop early and pay it off late.** In the cold open or Level 1, promise something specific the
+  viewer only gets near the end ("At Level 10, there's a number nobody has ever reached."). It must be true, and the
+  video must pay it off.
+- **Re-hook at the halfway point.** One line around Level 5 or 6 says the best part is still coming and why ("Level 7
+  is where most careers end. Yours doesn't."). Only if it is true.
+- **Turn 1-2 surprising numbers into a guess.** Ask, pause on a short line, then reveal: "Guess how many applied." /
+  "Higher." / "More than eight thousand." Use it on the most surprising number, not every number.
+- **Never stack numbers.** No two lines in a row that each carry a statistic. Every big number gets a comparison or a
+  gut reaction right after it ("Ten got in.").
+- **Personality.** A dry, relatable joke or wry observation every 2-3 levels, from the viewer's point of view (Episode
+  1's best: "doctors check parts of you that you didn't know had names", "close the laptop like it might bite").
+  Never mean, never about real people or groups.
+- **One choice moment.** In levels 6-9, put the viewer in a real dilemma ("Would you take the seat?"). The close's
+  comment question refers back to it, so commenting is easy.
+- **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per level, saved for its
+  hardest beat.
+- **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
+  asked for goes. Never pad to reach the runtime; add a better real detail instead.
+- **Every level must work as a Short** (7 of the 10 become Shorts, watched by people who never saw the episode). Line 1
+  of each level is a vivid image, a stake or a surprising number, under 10 words, that makes sense with no context:
+  "You're nine." alone is not enough; "You're nine, and you've picked a job almost nobody gets." is. The level's last
+  line also lands on its own, so the Short ends on a punch, not mid-thought.
+- **Close:** the comment question names the choice moment or the levels ("Would you have taken the seat at Level 8,
+  or stopped at 5?"), then the next-topic tease with one concrete hook ("Next time: a job where the air you breathe
+  makes your voice squeak. Every level of a deep-sea diver."). Like every example here, check the fact first.
+- **Voice speed 1.0** (was 0.94) for a brisker read. If the total falls under 5:30, add a real detail, not filler.
 
 ## 5. Voice
 
@@ -121,7 +153,9 @@ helmet, back, flip, rot, body colour, backpack; poses `pose_walk(t)`, `pose_run(
 `shake`, `pill` (label), `pop`. Space props (rockets, ISS, capsule, jet) exist; for a new topic draw new props as
 small functions in your `scenes.py` (submarine, helmet, boat, building...) using paths, rects and gradients.
 
-Every level scene needs at least 2 shots with motion (camera push, moving character, particles, counters).
+Every level scene needs at least 3 shots with motion (camera push, moving character, particles, counters), and
+something new on screen every 4-6 seconds: a cut, a camera move, a counter, a label popping in. No static hold
+longer than 6 seconds. Give the guess beats and the choice moment their own shot (big counter or two options on screen).
 Visualise the numbers: counters ticking up, gauges, maps with dotted routes, size comparisons.
 The outro (`close`) shows the 10 level cards, "COMMENT YOUR LEVEL", then "NEXT TIME / EVERY LEVEL OF A / <NEXT TOPIC>" and a SUBSCRIBE button
 (copy and edit the ep01 close scene).
@@ -167,7 +201,8 @@ Shorts: 7 per episode, one a day, by default levels 10, 7, 4, 9, 5, 8 and 6 (the
 through Wednesday after the episode; Short 1 first, so put the strongest level first). If other levels are more visual or
 surprising, set `"shorts": ["scene_id", ...]` (7 ids) in script.json. Each must be 16-60 s; a long scene is cut at the
 last line that fits. Read `build/check/short1.jpg`..`short7.jpg`.
-Add an `sfx.py` with 8-15 cues that match the action (splashes, alarms, clunks, beeps, rumbles); see ep01.
+Add an `sfx.py` with 15-25 cues that match the action (splashes, alarms, clunks, beeps, rumbles): one on most shot
+cuts, every number reveal and every punch line, never louder than the voice; see ep01.
 
 ## 10. `meta.json`
 
