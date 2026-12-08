@@ -8,5 +8,14 @@
   "duration_s": 384.8,
   "created_at": "2026-12-05T01:04:11Z",
   "youtube": "https://youtu.be/W__fo_tG3cc"
+ },
+ {
+  "episode": 2,
+  "slug": "deep-sea-diver",
+  "title": "You Live Every Level of a Deep-Sea Diver",
+  "publish_at": "2026-12-10T20:00:00Z",
+  "publish_at_local": "Thu Dec 10 2026 03:00 PM ET",
+  "duration_s": 434.7,
+  "created_at": "2026-12-08T02:48:19Z"
  }
 ]

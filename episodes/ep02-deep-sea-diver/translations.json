@@ -1,0 +1,27 @@
+{
+ "es": {
+  "title": "Vives cada nivel de un buzo de aguas profundas",
+  "intro": "Empiezas a los 10 años, con miedo a la parte honda de la piscina. Terminas a casi 7 millas (11 km) de profundidad, en el lugar más profundo de la Tierra. Esta es tu vida en cada nivel de ser buzo de aguas profundas: escuela de buceo con casco, 28 días viviendo bajo presión, un submarino de titanio de unos 2 metros de ancho y una fosa que ha visitado menos gente que el espacio.\n\n¿En qué nivel te detendrías? Cuéntamelo en los comentarios.",
+  "chapters": ["Introducción", "Nivel 1: La parte honda", "Nivel 2: Aguas abiertas", "Nivel 3: Buzo profundo", "Nivel 4: Escuela de buceo", "Nivel 5: Buzo en alta mar", "Nivel 6: Buzo de saturación", "Nivel 7: El límite humano", "Nivel 8: Piloto de submarino", "Nivel 9: La zona hadal", "Nivel 10: El abismo Challenger", "¿En qué nivel te detendrías?"]
+ },
+ "pt": {
+  "title": "Você vive cada nível de um mergulhador de águas profundas",
+  "intro": "Você começa aos 10 anos, com medo da parte funda da piscina. Termina a quase 7 milhas (11 km) de profundidade, no lugar mais fundo da Terra. Esta é a sua vida em cada nível de ser mergulhador de águas profundas: escola de mergulho com capacete, 28 dias vivendo sob pressão, um submarino de titânio com cerca de 2 metros de largura e uma fossa que menos pessoas visitaram do que o espaço.\n\nEm qual nível você pararia? Conte nos comentários.",
+  "chapters": ["Abertura", "Nível 1: A parte funda", "Nível 2: Águas abertas", "Nível 3: Mergulhador profundo", "Nível 4: Escola de mergulho", "Nível 5: Mergulhador offshore", "Nível 6: Mergulhador de saturação", "Nível 7: O limite humano", "Nível 8: Piloto de submarino", "Nível 9: A zona hadal", "Nível 10: A Depressão Challenger", "Em qual nível você pararia?"]
+ },
+ "hi": {
+  "title": "डीप-सी डाइवर का हर लेवल आप खुद जीते हैं",
+  "intro": "आप 10 साल की उम्र में शुरू करते हैं, पूल के गहरे हिस्से से डरते हुए। और पहुँचते हैं लगभग 7 मील (11 किमी) नीचे, धरती की सबसे गहरी जगह पर। यह है डीप-सी डाइवर के हर लेवल पर आपकी ज़िंदगी: हेलमेट डाइविंग स्कूल, 28 दिन दबाव में रहना, लगभग 2 मीटर चौड़ी टाइटेनियम पनडुब्बी, और एक ऐसी खाई जहाँ अंतरिक्ष से भी कम लोग पहुँचे हैं।\n\nआप किस लेवल पर रुकेंगे? कमेंट में बताइए।",
+  "chapters": ["शुरुआत", "लेवल 1: पूल का गहरा हिस्सा", "लेवल 2: खुला समुद्र", "लेवल 3: डीप डाइवर", "लेवल 4: डाइविंग स्कूल", "लेवल 5: ऑफशोर डाइवर", "लेवल 6: सैचुरेशन डाइवर", "लेवल 7: इंसानी सीमा", "लेवल 8: पनडुब्बी पायलट", "लेवल 9: हेडल ज़ोन", "लेवल 10: चैलेंजर डीप", "आप किस लेवल पर रुकेंगे?"]
+ },
+ "fr": {
+  "title": "Tu vis chaque niveau d'un plongeur des grands fonds",
+  "intro": "Tu commences à 10 ans, effrayé par le grand bain de la piscine. Tu finis à près de 7 miles (11 km) de profondeur, à l'endroit le plus profond de la Terre. Voici ta vie à chaque niveau d'un plongeur des grands fonds : école de plongée au casque, 28 jours à vivre sous pression, un sous-marin en titane d'environ 2 mètres de large, et une fosse que moins de gens ont visitée que l'espace.\n\nÀ quel niveau t'arrêterais-tu ? Dis-le-moi en commentaire.",
+  "chapters": ["Introduction", "Niveau 1 : Le grand bain", "Niveau 2 : Eaux libres", "Niveau 3 : Plongeur profond", "Niveau 4 : École de plongée", "Niveau 5 : Plongeur offshore", "Niveau 6 : Plongeur en saturation", "Niveau 7 : La limite humaine", "Niveau 8 : Pilote de sous-marin", "Niveau 9 : La zone hadale", "Niveau 10 : Challenger Deep", "À quel niveau t'arrêterais-tu ?"]
+ },
+ "de": {
+  "title": "Du erlebst jedes Level eines Tiefseetauchers",
+  "intro": "Du fängst mit 10 an, mit Angst vor dem tiefen Ende des Schwimmbeckens. Am Ende bist du fast 7 Meilen (11 km) tief, am tiefsten Ort der Erde. Das ist dein Leben auf jedem Level als Tiefseetaucher: Helmtaucherschule, 28 Tage Leben unter Druck, ein Titan-U-Boot von etwa 2 Metern Breite und ein Graben, den weniger Menschen besucht haben als das Weltall.\n\nBei welchem Level würdest du aufhören? Schreib es in die Kommentare.",
+  "chapters": ["Einstieg", "Level 1: Das tiefe Ende", "Level 2: Freiwasser", "Level 3: Tieftaucher", "Level 4: Tauchschule", "Level 5: Offshore-Taucher", "Level 6: Sättigungstaucher", "Level 7: Die menschliche Grenze", "Level 8: U-Boot-Pilot", "Level 9: Die Hadalzone", "Level 10: Das Challengertief", "Bei welchem Level würdest du aufhören?"]
+ }
+}

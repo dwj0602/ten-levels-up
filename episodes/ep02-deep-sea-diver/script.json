@@ -1,0 +1,518 @@
+{
+ "episode": 2,
+ "slug": "deep-sea-diver",
+ "topic": "Deep-Sea Diver",
+ "article": "a",
+ "title": "You Live Every Level of a Deep-Sea Diver",
+ "next_topic": "Pro Gamer",
+ "highlight": [
+  "Longer",
+  "Fewer",
+  "Rude",
+  "stop",
+  "plastic",
+  "bag",
+  "Ever",
+  "ever"
+ ],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "thumb": {
+  "left": [
+   "pool",
+   17.6
+  ],
+  "right": [
+   "bottom",
+   27.9
+  ],
+  "word": "7 MILES DOWN"
+ },
+ "shorts": [
+  "bottom",
+  "sat",
+  "alvin",
+  "deep",
+  "hadal",
+  "limit",
+  "school"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're almost seven miles under the sea.",
+     "You're almost 7 miles under the sea."
+    ],
+    [
+     "Fewer people have been this deep than have been to space."
+    ],
+    [
+     "Your lights are about to find something that shouldn't be here."
+    ],
+    [
+     "Nearly eight tons press on every square inch of your window.",
+     "Nearly 8 tons press on every square inch of your window."
+    ],
+    [
+     "Twenty-five years ago, you were ten, scared of the deep end.",
+     "25 years ago, you were 10, scared of the deep end."
+    ],
+    [
+     "This is your life, at every level of being a deep-sea diver."
+    ]
+   ]
+  },
+  {
+   "id": "pool",
+   "level": 1,
+   "name": "The Deep End",
+   "fact": "Scuba card from age 10. Kids' depth limit: 12 m",
+   "fact_at": 8,
+   "lines": [
+    [
+     "You're ten, and you're about to breathe underwater.",
+     "You're 10, and you're about to breathe underwater."
+    ],
+    [
+     "The mask is too big, and the fins are borrowed."
+    ],
+    [
+     "Every instinct in your body says: don't breathe."
+    ],
+    [
+     "You breathe anyway."
+    ],
+    [
+     "It sounds like a dragon snoring inside your head."
+    ],
+    [
+     "At the bottom of the deep end, your ears start to ache."
+    ],
+    [
+     "That's pressure. Every ten meters down, the ocean adds the weight of the whole sky.",
+     "That's pressure. Every 10 meters down, the ocean adds the weight of the whole sky."
+    ],
+    [
+     "You pinch your nose, blow, and pop. The ache is gone."
+    ],
+    [
+     "Kids can get a real scuba card at ten, but only for shallow water.",
+     "Kids can get a real scuba card at 10, but only for shallow water."
+    ],
+    [
+     "That's fine. You're already thinking about deeper."
+    ],
+    [
+     "Then your instructor says: next time, we do this in the ocean."
+    ]
+   ]
+  },
+  {
+   "id": "reef",
+   "level": 2,
+   "name": "Open Water",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You roll backward off a boat, into bottomless blue."
+    ],
+    [
+     "Below you, the reef drops away into darker and darker water."
+    ],
+    [
+     "The first thing the ocean steals is color."
+    ],
+    [
+     "Red goes first. Your red fins slowly turn brown."
+    ],
+    [
+     "A sea turtle drifts past, and doesn't even look at you. Rude."
+    ],
+    [
+     "Your new scuba card lets you dive to eighteen meters, about six floors down.",
+     "Your new scuba card lets you dive to 18 meters, about 6 floors down."
+    ],
+    [
+     "Your air gauge becomes your new best friend."
+    ],
+    [
+     "At that depth, your tank empties almost three times faster than at the surface.",
+     "At that depth, your tank empties almost 3 times faster than at the surface."
+    ],
+    [
+     "Which is a weird thing to learn while you're breathing from it."
+    ],
+    [
+     "On the way up, you look back at the edge of the reef, where the blue turns black."
+    ],
+    [
+     "Something in you needs to know what's down there."
+    ]
+   ]
+  },
+  {
+   "id": "deep",
+   "level": 3,
+   "name": "Deep Diver",
+   "fact": "Helium doesn't cause narcosis the way nitrogen does",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Thirty meters down, the ocean messes with your brain.",
+     "30 meters down, the ocean messes with your brain."
+    ],
+    [
+     "The nitrogen in your air can make you giddy, foggy, and careless."
+    ],
+    [
+     "Some divers have swum deeper, while sure they were heading up."
+    ],
+    [
+     "So you train for years, and switch to special gas mixes with helium."
+    ],
+    [
+     "You carry so many tanks, you clank when you walk."
+    ],
+    [
+     "The deepest scuba dive ever reached three hundred and thirty-two meters.",
+     "The deepest scuba dive ever reached 332 meters."
+    ],
+    [
+     "That's about a hundred-story building, underwater.",
+     "That's about a 100-story building, underwater."
+    ],
+    [
+     "Going down took twelve minutes. Guess how long coming back up took.",
+     "Going down took 12 minutes. Guess how long coming back up took."
+    ],
+    [
+     "Longer."
+    ],
+    [
+     "Almost fifteen hours, stopping again and again to let the gas leave his blood.",
+     "Almost 15 hours, stopping again and again to let the gas leave his blood."
+    ],
+    [
+     "Then you find out some divers go deep every single day, for a paycheck."
+    ]
+   ]
+  },
+  {
+   "id": "school",
+   "level": 4,
+   "name": "Dive School",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're welding underwater, in water as dark as coffee."
+    ],
+    [
+     "Welcome to commercial diving school."
+    ],
+    [
+     "No more fins and reefs. You wear a heavy helmet, and your air comes down a hose from the surface."
+    ],
+    [
+     "A voice in your helmet tells you every move to make."
+    ],
+    [
+     "Harbor water can be so murky, you work by touch."
+    ],
+    [
+     "And yes, you learn to weld. Underwater. With sparks."
+    ],
+    [
+     "Your first real job isn't diving, though. It's holding the hose for someone who is."
+    ],
+    [
+     "They call it being a tender."
+    ],
+    [
+     "Months of hauling hoses, coiling ropes, and watching other people's bubbles."
+    ],
+    [
+     "Then one morning, the supervisor points at you and says: suit up."
+    ]
+   ]
+  },
+  {
+   "id": "offshore",
+   "level": 5,
+   "name": "Offshore Diver",
+   "fact": "The bends: gas bubbles forming in blood and tissue",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Your office is the seafloor under an oil platform."
+    ],
+    [
+     "A helicopter drops you on a steel island in the middle of the sea."
+    ],
+    [
+     "You live out here for weeks, working shifts around the clock."
+    ],
+    [
+     "Every deep dive ends with a slow climb up, stopping at set depths."
+    ],
+    [
+     "Come up too fast, and the gas in your blood fizzes, like a shaken soda."
+    ],
+    [
+     "Divers call it the bends."
+    ],
+    [
+     "So after the deepest dives, you sit in a steel chamber on deck while the pressure is slowly let out."
+    ],
+    [
+     "Snacks are allowed. Leaving is not."
+    ],
+    [
+     "But the deepest jobs need divers who don't come up at all."
+    ],
+    [
+     "At Level six, you move into the pressure. For a month.",
+     "At Level 6, you move into the pressure. For a month."
+    ]
+   ]
+  },
+  {
+   "id": "sat",
+   "level": 6,
+   "name": "Saturation Diver",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're about to live under pressure for twenty-eight days.",
+     "You're about to live under pressure for 28 days."
+    ],
+    [
+     "Home is a steel chamber on a ship, shared with your crew."
+    ],
+    [
+     "It's squeezed to the same pressure as the seafloor you're working on."
+    ],
+    [
+     "Once your body is full of gas, staying longer doesn't make the trip home any longer."
+    ],
+    [
+     "Coming home takes about one day for every thirty meters of depth, however long you stayed.",
+     "Coming home takes about 1 day for every 30 meters of depth, however long you stayed."
+    ],
+    [
+     "Every shift, a diving bell lowers you to the job, then hauls you back."
+    ],
+    [
+     "You breathe helium and oxygen, so your voice comes out high and squeaky."
+    ],
+    [
+     "Every call home sounds like you just inhaled a party balloon."
+    ],
+    [
+     "Meals come in through an airlock."
+    ],
+    [
+     "Twenty-eight days, sealed in a steel tube. Would you sign up?",
+     "28 days, sealed in a steel tube. Would you sign up?"
+    ]
+   ]
+  },
+  {
+   "id": "limit",
+   "level": 7,
+   "name": "The Human Limit",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "There's a depth where your own body says: stop."
+    ],
+    [
+     "You've spent years in saturation, going a little deeper every job."
+    ],
+    [
+     "Below about a hundred and fifty meters, the pressure starts scrambling your nerves.",
+     "Below about 150 meters, the pressure starts scrambling your nerves."
+    ],
+    [
+     "Hands tremble. Stomach flips. The room spins."
+    ],
+    [
+     "But in nineteen eighty-eight, a team off the coast of France pushed to five hundred and thirty-four meters.",
+     "But in 1988, a team off the coast of France pushed to 534 meters."
+    ],
+    [
+     "In the open sea. A world record."
+    ],
+    [
+     "That's more than five football fields, straight down.",
+     "That's more than 5 football fields, straight down."
+    ],
+    [
+     "To go any deeper, you'll need walls around you."
+    ]
+   ]
+  },
+  {
+   "id": "alvin",
+   "level": 8,
+   "name": "Sub Pilot",
+   "fact": "Vent water: up to 400°C. The pressure stops it boiling.",
+   "fact_at": 6,
+   "lines": [
+    [
+     "You're inside a titanium ball, sinking for two hours.",
+     "You're inside a titanium ball, sinking for 2 hours."
+    ],
+    [
+     "Three people share it, knees touching."
+    ],
+    [
+     "It's a real research sub called Alvin, and it has made more than five thousand dives.",
+     "It's a real research sub called Alvin, and it has made more than 5,000 dives."
+    ],
+    [
+     "It gets cold, so you bring a hat, a sweater, and hot coffee."
+    ],
+    [
+     "There's no bathroom. There's a bottle."
+    ],
+    [
+     "Out the window, the last sunlight disappeared a thousand meters ago.",
+     "Out the window, the last sunlight disappeared 1,000 meters ago."
+    ],
+    [
+     "Then your lights hit a chimney gushing black water, hot enough to melt lead."
+    ],
+    [
+     "It doesn't boil, because the pressure won't let it."
+    ],
+    [
+     "Around it, worms as tall as you sway in the dark."
+    ],
+    [
+     "Nobody knew places like this existed until nineteen seventy-seven.",
+     "Nobody knew places like this existed until 1977."
+    ],
+    [
+     "But Alvin stops at six and a half kilometers. The ocean doesn't.",
+     "But Alvin stops at 6.5 kilometers. The ocean doesn't."
+    ]
+   ]
+  },
+  {
+   "id": "hadal",
+   "level": 9,
+   "name": "The Hadal Zone",
+   "fact": "All the trenches together: about the size of Australia",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Welcome to the hadal zone, named after the underworld."
+    ],
+    [
+     "It starts six kilometers down, and only exists inside ocean trenches.",
+     "It starts 6 kilometers down, and only exists inside ocean trenches."
+    ],
+    [
+     "Your new sub has a titanium hull, built to survive the very bottom."
+    ],
+    [
+     "The ride down takes hours, in total darkness."
+    ],
+    [
+     "You pass eight kilometers, and something moves in your lights.",
+     "You pass 8 kilometers, and something moves in your lights."
+    ],
+    [
+     "A small, pale fish, gliding like a ghost."
+    ],
+    [
+     "It's a snailfish. The deepest fish ever filmed was one, at eight thousand three hundred and thirty-six meters.",
+     "It's a snailfish. The deepest fish ever filmed was one, at 8,336 meters."
+    ],
+    [
+     "No fish has ever been seen deeper."
+    ],
+    [
+     "From here down, it's you, the dark, and a few tiny shrimp-like critters."
+    ],
+    [
+     "Then the pilot taps the depth gauge and asks: want to see the bottom?"
+    ]
+   ]
+  },
+  {
+   "id": "bottom",
+   "level": 10,
+   "name": "Challenger Deep",
+   "fact": "Real find: a plastic bag, 10,975 m down",
+   "fact_at": 9,
+   "lines": [
+    [
+     "The final level: the deepest place on Earth."
+    ],
+    [
+     "Almost eleven kilometers of water sits above your head.",
+     "Almost 11 kilometers of water sits above your head."
+    ],
+    [
+     "Drop the tallest mountain on Earth in here, and its peak wouldn't even reach the surface."
+    ],
+    [
+     "Two people first got here in nineteen sixty. Then nobody came back for fifty-two years.",
+     "Two people first got here in 1960. Then nobody came back for 52 years."
+    ],
+    [
+     "Guess how many people have been here, ever."
+    ],
+    [
+     "Fewer."
+    ],
+    [
+     "Twenty-seven, as of twenty twenty-two. More than seven hundred have been to space.",
+     "27, as of 2022. More than 700 have been to space."
+    ],
+    [
+     "You touch down, and the mud puffs up like smoke in your lights."
+    ],
+    [
+     "And right in front of your window is the thing that shouldn't be here."
+    ],
+    [
+     "A plastic bag."
+    ],
+    [
+     "You reached the deepest place on Earth, and someone's trash beat you to it."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 11,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you have signed up for twenty-eight days in the chamber at Level six, or stopped at the reef?",
+     "Would you have signed up for 28 days in the chamber at Level 6, or stopped at the reef?"
+    ],
+    [
+     "Comment your level."
+    ],
+    [
+     "Next time: a job you can start in your bedroom, and finish on stage in a sold-out arena. Every level of a pro gamer."
+    ]
+   ]
+  }
+ ]
+}
