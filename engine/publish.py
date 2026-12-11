@@ -6,7 +6,7 @@ Usage: python engine/publish.py EP [--dry-run]
 The Make scenario "Ten Levels Up - Weekly YouTube Upload" reads
   https://raw.githubusercontent.com/dwj0602/ten-levels-up/media/episode.json
 once a day. When the episode number is new, it downloads episode.mp4 and uploads it to YouTube as a
-scheduled video that goes public at publish_at (next Thursday 3:00 PM New York time, unless meta.json sets publish_at).
+scheduled video that goes public at publish_at (next Monday or Thursday 3:00 PM New York time, unless meta.json sets publish_at).
 """
 import argparse
 import datetime as dt
@@ -36,18 +36,31 @@ if subprocess.run([sys.executable, os.path.join(ENGINE, 'validate.py'), EP]).ret
     sys.exit('Not publishing: validation failed.')
 
 
-def next_thursday_3pm(now=None):
+PUBLISH_WEEKDAYS = (0, 3)   # Monday and Thursday
+PUBLISH_HOUR = 15
+
+
+def next_slot(now=None):
+    """Next free publish slot: a publish weekday at publish_hour, at least 3 h from now and after the last
+    episode already queued in episodes.json (2 videos a week since Dec 11, 2026)."""
     now = now or dt.datetime.now(NY)
+    days = PUBLISH_WEEKDAYS
+    after = now + dt.timedelta(hours=3)
+    epj = os.path.join(REPO, 'episodes.json')
+    log = [e for e in (json.load(open(epj)) if os.path.exists(epj) else []) if e.get('episode') != S.get('episode')]
+    if log:
+        last = dt.datetime.fromisoformat(log[-1]['publish_at'].replace('Z', '+00:00'))
+        after = max(after, last + dt.timedelta(hours=12))
     d = now.date()
-    for i in range(0, 8):
+    for i in range(0, 15):
         day = d + dt.timedelta(days=i)
-        cand = dt.datetime(day.year, day.month, day.day, 15, 0, tzinfo=NY)
-        if day.weekday() == 3 and cand > now + dt.timedelta(hours=3):
+        cand = dt.datetime(day.year, day.month, day.day, PUBLISH_HOUR, 0, tzinfo=NY)
+        if day.weekday() in days and cand > after:
             return cand
     return now + dt.timedelta(days=7)
 
 
-publish_at = dt.datetime.fromisoformat(M['publish_at']) if M.get('publish_at') else next_thursday_3pm()
+publish_at = dt.datetime.fromisoformat(M['publish_at']) if M.get('publish_at') else next_slot()
 publish_utc = publish_at.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 # 2. description with chapters built from the real timings
@@ -71,11 +84,11 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: Fri 3 PM, Sat 12 PM, Sun 3 PM, Mon 3 PM, Wed 3 PM after the Thursday episode (never in the past)
+# Shorts: 10 slots, (days after the video, hour) New York time, about 3 a day until the next video (never in the past)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
-    slots = [(0, 19), (1, 15), (2, 12), (3, 15), (4, 15), (5, 15), (6, 15)]
+    slots = [(0, 19), (1, 9), (1, 13), (1, 19), (2, 9), (2, 13), (2, 19), (3, 9), (3, 12), (4, 12)]
     floor = dt.datetime.now(NY) + dt.timedelta(hours=3)
     for sh, (days, hour) in zip(json.load(open(sj)), slots):
         d = (publish_at + dt.timedelta(days=days)).date()

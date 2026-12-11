@@ -6,7 +6,8 @@ If you cannot reach the bar, **do not publish**: end with a clear message saying
 
 How the video reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg` and `episode.json`
 to the `media` branch. A Make.com scenario polls `media/episode.json` daily; when the episode number is new it uploads
-the video to the Ten Levels Up channel, scheduled to go public at `publish_at` (next Thursday 3:00 PM New York time).
+the video to the Ten Levels Up channel, scheduled to go public at `publish_at` (the next free slot, Monday or Thursday
+3:00 PM New York time: 2 episodes a week since Dec 11, 2026).
 
 Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
 
@@ -16,7 +17,7 @@ Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
 cd ten-levels-up   # wherever the repo is cloned
 python3 -c "import json;print(json.load(open('episodes.json'))[-1])"
 ```
-If the last episode's `publish_at` is in the future (an episode is already waiting for this Thursday), **stop now**
+If the last episode's `publish_at` is in the future (the next episode is already queued), **stop now**
 and reply "Episode N is already queued for <date>; nothing to do." Make sure your clone is current first
 (`git fetch --depth=1 origin main && git reset --hard origin/main` only if the clone is fresh and clean).
 
@@ -110,7 +111,7 @@ Episode 1's hook and facts were strong. It lacked pull between levels and person
   hardest beat.
 - **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
   asked for goes. Never pad to reach the runtime; add a better real detail instead.
-- **Every level must work as a Short** (7 of the 10 become Shorts, watched by people who never saw the episode). Line 1
+- **Every level must work as a Short** (all 10 become Shorts, watched by people who never saw the episode). Line 1
   of each level is a vivid image, a stake or a surprising number, under 10 words, that makes sense with no context:
   "You're nine." alone is not enough; "You're nine, and you've picked a job almost nobody gets." is. The level's last
   line also lands on its own, so the Short ends on a punch, not mid-thought.
@@ -195,12 +196,12 @@ line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
 python3 engine/mix.py episodes/epNN-slug        # optional extra cues in episodes/epNN-slug/sfx.py (see ep01)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..7.mp4 + shorts.json (vertical, one level each)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..10.mp4 + shorts.json (vertical, one level each)
 ```
-Shorts: 7 per episode, one a day, by default levels 10, 7, 4, 9, 5, 8 and 6 (they post Thursday evening, then Friday
-through Wednesday after the episode; Short 1 first, so put the strongest level first). If other levels are more visual or
-surprising, set `"shorts": ["scene_id", ...]` (7 ids) in script.json. Each must be 16-60 s; a long scene is cut at the
-last line that fits. Read `build/check/short1.jpg`..`short7.jpg`.
+Shorts: one per level (all 10), by default levels 10, 7, 4, 9, 5, 8, 6, 3, 2 and 1. They post about 3 a day (7 PM the day
+the episode goes public, then 9 AM, 1 PM and 7 PM) until the next episode; Short 1 first, so put the strongest level first.
+To change the order, set `"shorts": ["scene_id", ...]` (all 10 ids) in script.json. Each must be 16-60 s; a long scene is
+cut at the last line that fits. Read every `build/check/short<k>.jpg`.
 Add an `sfx.py` with 15-25 cues that match the action (splashes, alarms, clunks, beeps, rumbles): one on most shot
 cuts, every number reveal and every punch line, never louder than the voice; see ep01.
 
