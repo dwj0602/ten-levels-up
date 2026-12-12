@@ -1,0 +1,151 @@
+{
+ "episode": 3,
+ "slug": "pro-gamer",
+ "topic": "Pro Gamer",
+ "article": "a",
+ "title": "You Live Every Level of a Pro Gamer",
+ "next_topic": "Billionaire",
+ "highlight": ["Younger", "Higher", "go", "wasn't"],
+ "voice": "af_heart",
+ "speed": 1.0,
+ "thumb": {"left": ["bedroom", 3.7], "right": ["final", 28.42], "word": "60,000 FANS"},
+ "shorts": ["final", "worlds", "scholarship", "clock", "house", "stage", "lan", "ranked", "tryout", "bedroom"],
+ "scenes": [
+  {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [
+   ["Sixty thousand fans are screaming. Your headset makes them a whisper.", "60,000 fans are screaming. Your headset makes them a whisper."],
+   ["One more win, and you're the best in the world."],
+   ["Your hands are freezing. Your heart is pounding."],
+   ["And your reflexes have an expiration date. Level nine reveals it.", "And your reflexes have an expiration date. Level 9 reveals it."],
+   ["Seventeen years ago, you were seven, with a hand-me-down controller.", "17 years ago, you were 7, with a hand-me-down controller."],
+   ["This is your life, at every level of being a pro gamer."]
+  ]},
+  {"id": "bedroom", "level": 1, "name": "The Hand-Me-Down", "fact": null, "fact_at": null, "lines": [
+   ["You're seven, and you finally beat your big sister.", "You're 7, and you finally beat your big sister."],
+   ["She says the controller was broken."],
+   ["It wasn't."],
+   ["It's a hand-me-down, with sticky buttons and a stick that drifts left."],
+   ["You play until your thumbs ache, and then a little more."],
+   ["About three point seven billion people play video games. That's almost half the planet.", "About 3.7 billion people play video games. That's almost half the planet."],
+   ["Almost none of them ever get paid for it."],
+   ["At dinner, you announce you're going pro."],
+   ["Your mom says: finish your peas."],
+   ["Then you find a mode where every match moves a number next to your name."]
+  ]},
+  {"id": "ranked", "level": 2, "name": "The Ranked Grind", "fact": null, "fact_at": null, "lines": [
+   ["You're twelve, and you just lost ten straight games.", "You're 12, and you just lost 10 straight games."],
+   ["Welcome to ranked. Win, and you climb. Lose, and you fall."],
+   ["You blame your internet, your teammates, and your chair."],
+   ["Then you do the painful thing: you watch replays of your own mistakes."],
+   ["At the very top, players can make up to ten moves every second.", "At the very top, players can make up to 10 moves every second."],
+   ["You try it. You manage three. One of them was a sneeze.", "You try it. You manage 3. One of them was a sneeze."],
+   ["So you practice before school, after school, and during dinner."],
+   ["Slowly, you climb: bronze, silver, gold, and higher."],
+   ["By fourteen, your name is on the first page of the leaderboard.", "By 14, your name is on the first page of the leaderboard."],
+   ["Then your friend's team needs a fifth player, for a real tournament. In person."]
+  ]},
+  {"id": "lan", "level": 3, "name": "The LAN", "fact": "Record LAN party: 22,810 people (Sweden, 2013)", "fact_at": 4, "lines": [
+   ["You're fourteen, carrying your whole computer across town.", "You're 14, carrying your whole computer across town."],
+   ["Your mom drives. You hold the monitor like a newborn baby."],
+   ["It's a lan tournament: a hall full of players, every computer wired together.", "It's a LAN tournament: a hall full of players, every computer wired together."],
+   ["It's loud, it's hot, and it smells like pizza and energy drinks."],
+   ["The biggest one ever, in Sweden, drew more than twenty-two thousand people.", "The biggest one ever, in Sweden, drew more than 22,000 people."],
+   ["That's a small town, all gaming at once."],
+   ["Your team wins three matches, then loses the fourth in the final second.", "Your team wins 3 matches, then loses the 4th in the final second."],
+   ["Your prize: a plastic medal and a gift card."],
+   ["You've never been happier."],
+   ["A week later, your school starts an esports team, and you're the captain."]
+  ]},
+  {"id": "scholarship", "level": 4, "name": "The Scholarship", "fact": "First esports scholarships: up to half of tuition", "fact_at": 3, "lines": [
+   ["A college will pay you to play video games."],
+   ["You read the letter three times, just to be sure."],
+   ["Your school team made the state finals, and somebody noticed."],
+   ["In twenty fourteen, a Chicago university became the first to give esports scholarships, like any other sport.", "In 2014, a Chicago university became the first to give esports scholarships, like any other sport."],
+   ["Your grandpa still thinks this is a prank."],
+   ["Today, hundreds of colleges have esports teams, with coaches and jerseys."],
+   ["Yours has your gamer tag on the back."],
+   ["Your parents finally stop asking about a real job. Almost."],
+   ["Then, a week before you sign, a pro team messages you."],
+   ["They want you for a tryout."]
+  ]},
+  {"id": "tryout", "level": 5, "name": "The Tryout", "fact": null, "fact_at": null, "lines": [
+   ["You have two weeks to make a pro team.", "You have 2 weeks to make a pro team."],
+   ["It's called a trial. You practice with them, eat with them, and they watch everything."],
+   ["Every mistake gets paused, rewound, and discussed. Out loud."],
+   ["In one top league, you can't even play until you're eighteen.", "In one top league, you can't even play until you're 18."],
+   ["You turned eighteen last month. Perfect timing.", "You turned 18 last month. Perfect timing."],
+   ["The other player trying out is faster than you."],
+   ["But you never stop talking: every enemy, every timer, every plan."],
+   ["Turns out, teams win with their mouths too."],
+   ["On day fourteen, the coach calls you into a small room.", "On day 14, the coach calls you into a small room."],
+   ["You got the spot."],
+   ["One catch: the team is on the other side of the world."]
+  ]},
+  {"id": "house", "level": 6, "name": "The Team House", "fact": "Top teams hire physical therapists and psychologists", "fact_at": 7, "lines": [
+   ["A pro team across the world wants you."],
+   ["Going means giving up the scholarship, your friends, and your mom's cooking."],
+   ["Would you go?"],
+   ["You go."],
+   ["Home is now a team house: five players, a coach, and one very tired fridge.", "Home is now a team house: 5 players, a coach, and one very tired fridge."],
+   ["Practice runs twelve to fourteen hours a day, six days a week.", "Practice runs 12 to 14 hours a day, 6 days a week."],
+   ["That's about two full-time jobs.", "That's about 2 full-time jobs."],
+   ["A physical therapist checks your wrists like they're made of glass."],
+   ["Because, for a pro, they kind of are."],
+   ["Most pro careers are over in three or four years.", "Most pro careers are over in 3 or 4 years."],
+   ["Yours is just getting started: next week, a real stage."]
+  ]},
+  {"id": "stage", "level": 7, "name": "The Stage", "fact": null, "fact_at": null, "lines": [
+   ["First match on stage, and your hands are shaking."],
+   ["The arena is freezing, so you sit on your hands between games."],
+   ["Your headset blocks the crowd, but you can feel them through the floor."],
+   ["Most pros are eighteen to twenty years old.", "Most pros are 18 to 20 years old."],
+   ["Half the stage looks like it has homework due Monday."],
+   ["First big fight, you panic and press every button at once."],
+   ["It works. Nobody needs to know."],
+   ["You win, and your name trends for one glorious afternoon."],
+   ["Then you make a rookie mistake: you read the comments."],
+   ["Then your team does what nobody predicted: it qualifies for the world championship."]
+  ]},
+  {"id": "worlds", "level": 8, "name": "Going Global", "fact": "2023: esports' first medals at the Asian Games", "fact_at": 1, "lines": [
+   ["Your first world championship. Far, far from home."],
+   ["Teams from every corner of the planet, chasing one trophy."],
+   ["The jet lag is so bad, you fall asleep in the makeup chair."],
+   ["The biggest single tournament ever had a prize pool of over forty million dollars.", "The biggest single tournament ever had a prize pool of over $40 million."],
+   ["Most of it came from fans, buying stuff inside the game."],
+   ["The winning team took home eighteen million.", "The winning team took home $18 million."],
+   ["For one tournament."],
+   ["Your team makes the quarterfinals, and loses, three games to two.", "Your team makes the quarterfinals, and loses, 3 games to 2."],
+   ["You sit in the booth long after the lights come up."],
+   ["But there's one opponent you can't practice against: time."]
+  ]},
+  {"id": "clock", "level": 9, "name": "The Clock", "fact": "Study: 3,305 players, ages 16 to 44", "fact_at": 6, "lines": [
+   ["You're twenty-four, and a seventeen-year-old just beat you.", "You're 24, and a 17-year-old just beat you."],
+   ["In pro gaming, you're basically a grandparent."],
+   ["Remember that expiration date? Guess when reflexes start slowing."],
+   ["Younger."],
+   ["Twenty-four. Right about now.", "24. Right about now."],
+   ["You feel it: a split second late, in every fight."],
+   ["Scientists studied more than three thousand players, and found something else too.", "Scientists studied more than 3,000 players, and found something else too."],
+   ["Older players win with simpler plans, and fewer wasted moves."],
+   ["So you stop playing faster. You start playing smarter."],
+   ["This could be your last shot, and your team just made the world final."]
+  ]},
+  {"id": "final", "level": 10, "name": "The World Final", "fact": "Record esports crowd: 62,196 in one stadium", "fact_at": 1, "lines": [
+   ["The world final. Sixty thousand seats. One trophy.", "The world final. 60,000 seats. One trophy."],
+   ["Every seat is full, and your mom made a sign."],
+   ["Guess how many people are watching online."],
+   ["Higher."],
+   ["Almost seven million, at the same time. Not even counting China.", "Almost 7 million, at the same time. Not even counting China."],
+   ["All of them, watching your hands."],
+   ["Two wins each. One game left.", "2 wins each. 1 game left."],
+   ["Your hands are slower than at nineteen. Your plan is better.", "Your hands are slower than at 19. Your plan is better."],
+   ["Final fight. This time, you don't press every button."],
+   ["You win."],
+   ["Your phone buzzes. Your big sister: okay, the controller wasn't broken."]
+  ]},
+  {"id": "close", "level": 11, "name": "Close", "fact": null, "fact_at": null, "lines": [
+   ["Would you have moved across the world at Level six, or stopped at the scholarship at Level four?", "Would you have moved across the world at Level 6, or stopped at the scholarship at Level 4?"],
+   ["Comment your level."],
+   ["Next time: from a lemonade stand to a club of about thirty-four hundred people. Every level of a billionaire.", "Next time: from a lemonade stand to a club of about 3,400 people. Every level of a billionaire."]
+  ]}
+ ]
+}
