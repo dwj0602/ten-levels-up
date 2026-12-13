@@ -56,7 +56,7 @@ Copy the shape of `episodes/ep01-astronaut/script.json`:
 
 ```json
 {"episode": 2, "slug": "deep-sea-diver", "topic": "Deep-Sea Diver", "title": "You Live Every Level of Being a Deep-Sea Diver",
- "next_topic": "Billionaire", "highlight": ["Ever"], "voice": "af_heart", "speed": 1.0,
+ "next_topic": "Billionaire", "highlight": ["Ever"], "voice": "af_heart", "speed": 1.05,
  "thumb": {"left": ["level1_scene_id", 6.0], "right": ["level10_scene_id", 8.0], "word": "DEEP-SEA DIVER"},
  "scenes": [
   {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [["...", "..."]]},
@@ -118,7 +118,33 @@ Episode 1's hook and facts were strong. It lacked pull between levels and person
 - **Close:** the comment question names the choice moment or the levels ("Would you have taken the seat at Level 8,
   or stopped at 5?"), then the next-topic tease with one concrete hook ("Next time: a job where the air you breathe
   makes your voice squeak. Every level of a deep-sea diver."). Like every example here, check the fact first.
-- **Voice speed 1.0** (was 0.94) for a brisker read. If the total falls under 5:30, add a real detail, not filler.
+- **Voice speed 1.05** (1.0 until Dec 13, 2026) for a brisker, more energetic read. If the total falls under 5:30, add a real detail, not filler.
+
+**Story rules (added Dec 13, 2026: Daniel asked for videos that tell a story and are entertaining, not just facts).**
+These sit on top of the hook and engagement rules; the content rules above still win over every rule here.
+- **One story, one main character: you.** Before writing lines, write the story in 3 sentences in your notes: what
+  you want, what goes wrong or gets harder, how it ends. If you can't, the video is a list of facts; rethink it.
+- **Shape:** the cold open drops the viewer into the most intense moment, then rewinds. Chapters climb: each one
+  raises the stakes or adds a new problem. Around two thirds in comes a turn (a setback, a surprise, a hard choice).
+  The last chapter is the climax and pays off the cold open.
+- **Every chapter is a scene, not a topic.** Open on a specific moment (where you are, what is happening, what you
+  want right now), put something at risk (time, money, safety, pride, a choice), let the facts happen to you inside
+  that moment, and end on a turn or a punch. "The reactor splits uranium" is a topic; "Your first watch in the
+  reactor room. One gauge flickers." is a scene that can then explain the reactor.
+- **Every Short is a complete micro-story** (each chapter becomes a Short): hook in the first line, a problem by
+  line 3, a turn in the middle, and a last line that pays off or leaves a sharp question. Read each chapter alone and
+  ask: would a stranger watch to the end?
+- **Recurring people and objects.** Give the story 1-2 recurring, fictional, ordinary characters or objects (a
+  sister, a crewmate, a coach, an old controller) that come back and pay off at the end. Never real individuals.
+- **Show the feeling, then the fact.** A sensory beat (cold air, shaking hands, a buzzing phone) before the number,
+  then a reaction after it. Short quoted lines of dialogue are welcome ("Your coach just says: again.").
+- **Narrator energy:** confident, conversational, contractions, present tense. Never "In this chapter", "Let's look
+  at", "It's important to note".
+- **Music is part of the story** (see step 9): punch lines of 3 words or fewer get the beat cut out under them, so
+  save them for the moments that should hit hardest.
+- **Ten Levels Up: one continuous life, not ten separate jobs.** Levels follow the same person, with people and
+  objects that come back (the sister, the rival, the first coach, the old controller) and pay off at Level 10. Give
+  one level in 4-8 a real setback (a loss, an injury, a rejection) so the climb has a low point before the top.
 
 ## 5. Voice
 
@@ -198,6 +224,9 @@ python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
 python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..10.mp4 + shorts.json (vertical, one level each)
 ```
+
+Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
+
 Shorts: one per level (all 10), by default levels 10, 7, 4, 9, 5, 8, 6, 3, 2 and 1. They post about 3 a day (7 PM the day
 the episode goes public, then 9 AM, 1 PM and 7 PM) until the next episode; Short 1 first, so put the strongest level first.
 To change the order, set `"shorts": ["scene_id", ...]` (all 10 ids) in script.json. Each must be 16-60 s; a long scene is
