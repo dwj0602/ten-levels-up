@@ -1,4 +1,4 @@
-# Weekly episode runbook
+# Episode runbook
 
 You are making the next episode of **Ten Levels Up**, a faceless YouTube channel ("You Live Every Level of Being a ___").
 Nobody reviews the video before it goes public, so the quality bar is yours. Work through every step in order.
@@ -6,8 +6,11 @@ If you cannot reach the bar, **do not publish**: end with a clear message saying
 
 How the video reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg` and `episode.json`
 to the `media` branch. A Make.com scenario polls `media/episode.json` daily; when the episode number is new it uploads
-the video to the Ten Levels Up channel, scheduled to go public at `publish_at` (the next free slot, Monday or Thursday
-3:00 PM New York time: 2 episodes a week since Dec 11, 2026).
+the video to the Ten Levels Up channel, scheduled to go public at `publish_at`: one episode every other day at
+3:00 PM New York time since Dec 13, 2026 (Dec 14, 16, 18 ..., shared with What Happens When You Quit; What If It Was
+You and Inside Out post on the days in between; see `engine/schedule.py`). The Shorts are spread evenly from 8 AM to
+9 PM over the two days until the next episode, so the channel posts Shorts every day. This task runs every night;
+step 0 makes it a no-op while the last episode is still queued, so it builds on the evening an episode goes public.
 
 Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
 
@@ -227,8 +230,8 @@ python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..10.mp4 + shor
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
 
-Shorts: one per level (all 10), by default levels 10, 7, 4, 9, 5, 8, 6, 3, 2 and 1. They post about 3 a day (7 PM the day
-the episode goes public, then 9 AM, 1 PM and 7 PM) until the next episode; Short 1 first, so put the strongest level first.
+Shorts: one per level (all 10), by default levels 10, 7, 4, 9, 5, 8, 6, 3, 2 and 1. They post about 5 a day, spread
+evenly from 8 AM to 9 PM over the two days until the next episode; Short 1 first, so put the strongest level first.
 To change the order, set `"shorts": ["scene_id", ...]` (all 10 ids) in script.json. Each must be 16-60 s; a long scene is
 cut at the last line that fits. Read every `build/check/short<k>.jpg`.
 Add an `sfx.py` with 15-25 cues that match the action (splashes, alarms, clunks, beeps, rumbles): one on most shot
