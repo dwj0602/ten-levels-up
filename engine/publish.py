@@ -27,6 +27,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument('ep')
 ap.add_argument('--dry-run', action='store_true')
 ap.add_argument('--force', action='store_true', help='replace the media branch even if Make has not checked it yet')
+ap.add_argument('--manual-make-run', action='store_true',
+                help='publish_at may be before Make\'s next daily check, because the Make scenario will be run by hand right after')
 A = ap.parse_args()
 EP, BUILD, S = episode(A.ep)
 T = timeline(BUILD)
@@ -58,7 +60,9 @@ publish_at = (dt.datetime.fromisoformat(M['publish_at']).astimezone(NY) if M.get
               else schedule.next_slot(NOW, LOG, S['episode'], CYCLE_ANCHOR, MAKE_CHECK,
                                       PUBLISH_HOUR))
 publish_utc = publish_at.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
-if publish_at < next_check(NOW + dt.timedelta(minutes=20)):
+if publish_at < NOW + dt.timedelta(minutes=30):
+    sys.exit('Not publishing: publish_at %s leaves YouTube under 30 minutes to process the upload.' % publish_at)
+if not A.manual_make_run and publish_at < next_check(NOW + dt.timedelta(minutes=20)):
     sys.exit('Not publishing: publish_at %s is before Make\'s next check, so Make could not upload it in time.' % publish_at)
 
 # never replace a video Make has not picked up yet (it would never reach YouTube)
