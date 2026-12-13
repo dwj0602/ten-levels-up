@@ -75,11 +75,12 @@ for k, sid in enumerate(pick[:N], 1):
          '-movflags', '+faststart', out])
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % min(dur / 2, 6), '-i', out, '-frames:v', '1',
                     '-vf', 'scale=540:-2', os.path.join(BUILD, 'check', 'short%d.jpg' % k)])
-    title = 'Level %d of Being %s %s: %s #shorts' % (sc['level'], art, topic, sc['name'])
+    title = (S['shorts_title'] % (sc['level'], sc['name']) if S.get('shorts_title')
+             else 'Level %d of Being %s %s: %s #shorts' % (sc['level'], art, topic, sc['name']))
     shorts.append({'file': 'short%d.mp4' % k, 'scene': sid, 'level': sc['level'], 'duration_s': dur,
                    'title': title[:100],
                    'description': 'Level %d of %d: %s. This is one level from "%s".' % (
-                       sc['level'], 10, sc['name'], S.get('title', '')),
+                       sc['level'], 10, sc['name'], S.get('title', '')) + (' ' + S['shorts_note'] if S.get('shorts_note') else ''),
                    'tags': ['shorts', 'every level', topic.lower()]})
     print(out, '%.1fs' % dur)
 json.dump(shorts, open(os.path.join(BUILD, 'shorts.json'), 'w'), indent=1, ensure_ascii=False)

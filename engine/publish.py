@@ -83,9 +83,9 @@ for s in T['scenes']:
     elif s['level'] <= 10:
         name = 'Level %d: %s' % (s['level'], s['name'])
     else:
-        name = 'Which level would you stop at?'
+        name = M.get('close_chapter', 'Which level would you stop at?')
     chap.append('%s %s' % (fmt_ts(0 if not chap else s['start']), name))
-desc = M['description'].strip() + '\n\nWhich level would you stop at? Tell me in the comments.\n\nCHAPTERS\n' + '\n'.join(chap)
+desc = M['description'].strip() + '\n\n' + M.get('comment_prompt', 'Which level would you stop at? Tell me in the comments.') + '\n\nCHAPTERS\n' + '\n'.join(chap)
 if M.get('sources'):
     desc += '\n\nSOURCES\n' + '\n'.join(M['sources'])
 if M.get('hashtags'):
