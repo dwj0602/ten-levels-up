@@ -18,11 +18,13 @@ Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
 
 ```bash
 cd ten-levels-up   # wherever the repo is cloned
-python3 -c "import json;print(json.load(open('episodes.json'))[-1])"
+python3 -c "import json;e=json.load(open('episodes.json'));print(max(e,key=lambda x:x['publish_at']) if e else 'no episodes yet')"
 ```
-If the last episode's `publish_at` is in the future (the next episode is already queued), **stop now**
+If the latest `publish_at` in `episodes.json` is in the future (the next episode is already queued), **stop now**
 and reply "Episode N is already queued for <date>; nothing to do." Make sure your clone is current first
 (`git fetch --depth=1 origin main && git reset --hard origin/main` only if the clone is fresh and clean).
+Use the latest date, not the last entry: entries can be out of order after a same-day post (Dec 13, 2026), and the
+build task runs on consecutive nights, so the last entry alone can trigger a second build while one is still queued.
 
 ## 1. Setup
 
