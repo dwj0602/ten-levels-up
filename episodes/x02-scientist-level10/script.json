@@ -1,0 +1,122 @@
+{
+ "episode": 902,
+ "slug": "scientist-level10",
+ "topic": "Scientist",
+ "title": "You Live Every Level of Being a Scientist",
+ "next_topic": "Scientist",
+ "short_kicker": "YOU LIVE EVERY LEVEL OF BEING A SCIENTIST",
+ "short_cta": "FULL VIDEO SOON - SUBSCRIBE",
+ "highlight": [
+  "Level",
+  "Sweden",
+  "microscope"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "shorts": [
+  "c1"
+ ],
+ "shorts_count": 1,
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "What does the very top of science look like?"
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 10,
+   "name": "The Call",
+   "fact": "2026 prize: 12 million Swedish kronor",
+   "fact_at": 9,
+   "lines": [
+    [
+     "Your phone rings at two in the morning. The number is from Sweden.",
+     "Your phone rings at 2 AM. The number is from Sweden."
+    ],
+    [
+     "This is Level ten of being a scientist.",
+     "This is Level 10 of being a scientist."
+    ],
+    [
+     "One winner slept right through this call. You almost do too."
+    ],
+    [
+     "A calm voice says you've won. The world finds out in minutes."
+    ],
+    [
+     "Guess the average age of a science Nobel winner."
+    ],
+    [
+     "Fifty-eight.",
+     "58."
+    ],
+    [
+     "Decades of failed experiments, since your first plastic microscope."
+    ],
+    [
+     "In December, in Stockholm, about fifteen hundred people watch you bow.",
+     "In December, in Stockholm, about 1,500 people watch you bow."
+    ],
+    [
+     "They hand you a gold medal and a diploma."
+    ],
+    [
+     "The prize money tops a million dollars. If you don't have to share it."
+    ],
+    [
+     "This week, the Nobel Prize turned one hundred twenty-five.",
+     "This week, the Nobel Prize turned 125."
+    ],
+    [
+     "And that plastic microscope? It's in your pocket."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 11,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you spend decades for that call? Tell me in the comments."
+    ]
+   ]
+  }
+ ],
+ "extra_title": "You Live Level 10 of Being a Scientist: The Nobel Prize Call",
+ "extra_description": "The Nobel Prizes turned 125 this week: the first were handed out in 1901, and on December 10, 2026 this year's laureates received theirs in Stockholm. This is the very top of a life in science: a call that can come at 2 a.m., an average age of 58 for science winners, a gold medal, and prize money of 12 million Swedish kronor per prize, shared by up to three people.\n\nWould you spend decades for that call? Tell me in the comments.\n\nFull video soon: every level of being a scientist.",
+ "hashtags": [
+  "#science",
+  "#nobelprize",
+  "#scientist"
+ ],
+ "tags": [
+  "scientist",
+  "nobel prize",
+  "every level",
+  "ten levels up",
+  "science career",
+  "nobel prize 125",
+  "level 10",
+  "shorts"
+ ],
+ "sources": [
+  "EFE via Diario de Yucatan, Dec 10 2026, Nobel ceremony at 125: https://www.yucatan.com.mx/imagen/2026/12/10/el-rey-de-suecia-entrega-los-nobel-a-siete-premiados-en-el-125-aniversario-de-los-galardones.html",
+  "Nobel Prize, award ceremony 2026: https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/",
+  "Nobel Foundation, prize raised to SEK 12 million (Sep 18 2026): https://www.nobelprize.org/press-release/the-nobel-prize-is-increased-by-sek-1-million/",
+  "Nobel Prize, the Nobel call: https://www.nobelprize.org/prizes/themes/the-nobel-call/",
+  "Nobel Prize, the Nobel medals: https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
+  "Nobel Prize, facts (up to three laureates per prize): https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
+  "AIP Inside Science, the average science Nobel winner: https://www.aip.org/inside-science/the-face-of-the-average-science-nobel-prize-winner"
+ ]
+}
