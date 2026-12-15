@@ -35,5 +35,14 @@
   "publish_at_local": "Sun Dec 13 2026 12:00 PM ET",
   "duration_s": 347.8,
   "created_at": "2026-12-13T06:40:36Z"
+ },
+ {
+  "episode": 5,
+  "slug": "billionaire",
+  "title": "You Live Every Level of a Billionaire",
+  "publish_at": "2026-12-16T20:00:00Z",
+  "publish_at_local": "Wed Dec 16 2026 03:00 PM ET",
+  "duration_s": 381.6,
+  "created_at": "2026-12-15T02:35:07Z"
  }
 ]

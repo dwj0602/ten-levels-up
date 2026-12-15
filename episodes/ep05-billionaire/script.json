@@ -1,0 +1,151 @@
+{
+ "episode": 5,
+ "slug": "billionaire",
+ "topic": "Billionaire",
+ "article": "a",
+ "title": "You Live Every Level of a Billionaire",
+ "next_topic": "Lucid Dreamer",
+ "highlight": ["Gone", "unicorn", "public", "trillion", "Longer", "no"],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "thumb": {"left": ["lemonade", 1.0], "right": ["top", 7.0], "word": "FROM 50 CENTS"},
+ "shorts": ["offer", "top", "lemonade", "bell", "pitch", "crash", "unicorn", "dorm", "team", "bikes"],
+ "scenes": [
+  {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [
+   ["Your phone buzzes. You're now worth one hundred billion dollars.", "Your phone buzzes. You're now worth $100 billion."],
+   ["Not a billionaire. A hundred billionaires."],
+   ["Forty years ago, you sold lemonade for fifty cents a cup.", "40 years ago, you sold lemonade for 50 cents a cup."],
+   ["Your first dollar is still taped to your desk."],
+   ["Above you is a number only one human has ever reached."],
+   ["Level ten reveals it.", "Level 10 reveals it."],
+   ["This is your life, at every level of being a billionaire."]
+  ]},
+  {"id": "lemonade", "level": 1, "name": "The Lemonade Stand", "fact": "Billionaires: fewer than 1 in 2 million people", "fact_at": 5, "lines": [
+   ["You're eight, and your lemonade stand is losing money.", "You're 8, and your lemonade stand is losing money."],
+   ["Fifty cents a cup. The lemons cost more than that.", "50 cents a cup. The lemons cost more than that."],
+   ["Your best friend Jo holds the sign. You hold the cash box. It's empty."],
+   ["So you switch to powder, add lots of ice, and move the table next to the soccer field."],
+   ["By sunset, you've sold forty cups, and you're sticky up to the elbows.", "By sunset, you've sold 40 cups, and you're sticky up to the elbows."],
+   ["You tape your first dollar of profit above your bed."],
+   ["Then you do the math on a billion."],
+   ["Even at a dollar a cup, selling one every second, day and night,", "Even at $1 a cup, selling one every second, day and night,"],
+   ["it would take you thirty-one years.", "it would take you 31 years."],
+   ["Jo shrugs. Then we need a bigger table."]
+  ]},
+  {"id": "bikes", "level": 2, "name": "The Bike Garage", "fact": null, "fact_at": null, "lines": [
+   ["You're thirteen, and your garage is full of broken bikes.", "You're 13, and your garage is full of broken bikes."],
+   ["You bought them at yard sales, ten dollars each. Now they have to sell.", "You bought them at yard sales, $10 each. Now they have to sell."],
+   ["Problem: nobody wants a bike that squeaks like a haunted door."],
+   ["So Jo learns to fix chains from videos, and you learn to take really good photos."],
+   ["Your first sale: ninety dollars, for a bike that cost you ten.", "Your first sale: $90, for a bike that cost you $10."],
+   ["That's eighty dollars of profit. Eleven hours at the federal minimum wage.", "That's $80 of profit. 11 hours at the federal minimum wage."],
+   ["You count the money three times, just to be sure."],
+   ["By summer, you've sold sixty bikes, and your mom parks on the street.", "By summer, you've sold 60 bikes, and your mom parks on the street."],
+   ["But every sale eats hours: photos, messages, haggling, no-shows."],
+   ["Selling stuff online is a total mess. Somebody should fix it. Why not you?"]
+  ]},
+  {"id": "dorm", "level": 3, "name": "The Dorm Room", "fact": null, "fact_at": null, "lines": [
+   ["You're nineteen, writing code at three in the morning.", "You're 19, writing code at 3 in the morning."],
+   ["Your app: snap a photo of anything, and it's for sale in ten seconds.", "Your app: snap a photo of anything, and it's for sale in 10 seconds."],
+   ["Problem: nobody downloads it."],
+   ["Fifty users in the first month. Forty-two of them are your relatives.", "50 users in the first month. 42 of them are your relatives."],
+   ["And you're young for this. Really young."],
+   ["One big study found the average founder of the fastest-growing startups is forty-five.", "One big study found the average founder of the fastest-growing startups is 45."],
+   ["So you're either early, or wrong."],
+   ["Then one video about your app takes off overnight."],
+   ["Ten thousand sign-ups by breakfast. Your servers melt.", "10,000 sign-ups by breakfast. Your servers melt."],
+   ["To keep it running, you need money. Real money. From strangers."]
+  ]},
+  {"id": "pitch", "level": 4, "name": "The Pitch", "fact": null, "fact_at": null, "lines": [
+   ["Ten minutes to ask strangers for two million dollars.", "10 minutes to ask strangers for $2 million."],
+   ["Your slides are perfect. Your hands are not."],
+   ["Investor one says no. Investor two checks her phone the whole time."],
+   ["By the end of the month: forty meetings, and forty people said no.", "By the end of the month: 40 meetings, and 40 people said no."],
+   ["Guess how many companies an investor looks at, for every one they fund."],
+   ["Ten? Twenty?", "10? 20?"],
+   ["Try a hundred.", "Try 100."],
+   ["So every no just means you haven't found your one yet."],
+   ["Meeting forty-one. One question: who's actually using this?", "Meeting 41. One question: who's actually using this?"],
+   ["You show her the ten thousand users. She asks for the paperwork.", "You show her the 10,000 users. She asks for the paperwork."],
+   ["Two million dollars lands in your account. Then the scary part starts.", "$2 million lands in your account. Then the scary part starts."]
+  ]},
+  {"id": "team", "level": 5, "name": "The First Team", "fact": "Only about half of new businesses last 5 years", "fact_at": 6, "lines": [
+   ["You're twenty-two, and twelve people's rent depends on you.", "You're 22, and 12 people's rent depends on you."],
+   ["Payday comes every two weeks. It never forgets.", "Payday comes every 2 weeks. It never forgets."],
+   ["You sleep under your desk, next to a box of instant noodles."],
+   ["Jo buys a ping-pong table. You both pretend it's for the team."],
+   ["About one in five new businesses close in their first year.", "About 1 in 5 new businesses close in their first year."],
+   ["You make it to year two. Then year three.", "You make it to year 2. Then year 3."],
+   ["A million people use your app. Then two million.", "1 million people use your app. Then 2 million."],
+   ["Enjoy it. At Level seven, you almost lose everything.", "Enjoy it. At Level 7, you almost lose everything."],
+   ["But first, a giant company calls. They want to buy you."]
+  ]},
+  {"id": "offer", "level": 6, "name": "The Offer", "fact": null, "fact_at": null, "lines": [
+   ["Someone offers you fifty million dollars for your company.", "Someone offers you $50 million for your company."],
+   ["Your share would be about twenty million. Cash.", "Your share would be about $20 million. Cash."],
+   ["Jo is already looking at boats."],
+   ["But you think this thing could be worth a billion one day."],
+   ["One study found just one software startup in about fifteen hundred ever got there.", "One study found just 1 software startup in about 1,500 ever got there."],
+   ["Those are lottery odds."],
+   ["Would you sell?"],
+   ["You say no."],
+   ["Jo stares at you like you just set twenty million dollars on fire.", "Jo stares at you like you just set $20 million on fire."],
+   ["Three months later, the market crashes.", "3 months later, the market crashes."]
+  ]},
+  {"id": "crash", "level": 7, "name": "The Crash", "fact": "Top reason startups fail: they run out of cash", "fact_at": 5, "lines": [
+   ["You have ninety days of money left.", "You have 90 days of money left."],
+   ["The market crashed, and investors stopped calling back."],
+   ["The fifty million dollar offer? Gone.", "The $50 million offer? Gone."],
+   ["You let half your team go, one by one, in a tiny glass room."],
+   ["Then Jo packs a box, and says just one thing: I told you to sell."],
+   ["You move back into your childhood bedroom."],
+   ["Above the bed, your first dollar is still taped to the wall."],
+   ["You stare at it every night, and you keep building."],
+   ["On day eighty-nine, an email arrives from a huge company.", "On day 89, an email arrives from a huge company."],
+   ["It says: we want your app in every one of our stores."]
+  ]},
+  {"id": "unicorn", "level": 8, "name": "The Unicorn", "fact": "US unicorns: 39 in 2013, 532 ten years later", "fact_at": 5, "lines": [
+   ["Your company is now worth one billion dollars.", "Your company is now worth $1 billion."],
+   ["That one email turned into the biggest deal you've ever signed."],
+   ["Investors have a word for a company like yours: a unicorn."],
+   ["When an investor coined that word in twenty thirteen, she counted only thirty-nine of them.", "When an investor coined that word in 2013, she counted only 39 of them."],
+   ["As rare as a horse with a horn."],
+   ["On paper, you own a quarter of it. On paper."],
+   ["In real life, you still drive a used car and eat cereal for dinner."],
+   ["Your phone buzzes. It's Jo, for the first time in four years.", "Your phone buzzes. It's Jo, for the first time in 4 years."],
+   ["Jo writes: okay. Maybe you were right."],
+   ["Then your bankers say the word that changes everything: public."]
+  ]},
+  {"id": "bell", "level": 9, "name": "The Bell", "fact": null, "fact_at": null, "lines": [
+   ["Tomorrow, anyone can buy a piece of your company."],
+   ["It's called going public, and it starts with a bell."],
+   ["You haven't slept. Your new suit itches. Your mom is in the front row."],
+   ["Nine thirty. You ring the bell, and the price starts moving.", "9:30. You ring the bell, and the price starts moving."],
+   ["On average, a brand-new stock jumps about nineteen percent on its first day.", "On average, a brand-new stock jumps about 19% on its first day."],
+   ["Yours jumps forty.", "Yours jumps 40."],
+   ["By lunch, your shares are worth more than a billion dollars.", "By lunch, your shares are worth more than $1 billion."],
+   ["You're officially a billionaire, and you haven't even had lunch."],
+   ["Your phone has two hundred messages. You open one. It's from Jo.", "Your phone has 200 messages. You open one. It's from Jo."],
+   ["Four words: still have our first dollar?", "4 words: Still have our first dollar?"]
+  ]},
+  {"id": "top", "level": 10, "name": "The Top", "fact": "2026: billionaires top 3,000 for the first time", "fact_at": 2, "lines": [
+   ["You're forty-eight, and you're one of the richest people alive.", "You're 48, and you're one of the richest people alive."],
+   ["Your fortune: one hundred billion dollars.", "Your fortune: $100 billion."],
+   ["That's more than twice the yearly economy of Iceland."],
+   ["Sorry, Iceland."],
+   ["Now, that number only one human has ever reached?"],
+   ["A trillion dollars. This year, one person's fortune crossed it, for the first time ever.", "$1 trillion. This year, one person's fortune crossed it, for the first time ever."],
+   ["Guess how long a trillion lasts, if you spend a million dollars every day.", "Guess how long a trillion lasts, if you spend $1 million every day."],
+   ["Longer."],
+   ["About twenty-seven hundred years.", "About 2,700 years."],
+   ["You answer Jo with a photo: your first dollar, still taped to your desk."],
+   ["Jo replies: told you we needed a bigger table."]
+  ]},
+  {"id": "close", "level": 11, "name": "Close", "fact": null, "fact_at": null, "lines": [
+   ["Would you have sold for fifty million at Level six, or held on all the way to Level ten?", "Would you have sold for $50 million at Level 6, or held on all the way to Level 10?"],
+   ["Comment your level."],
+   ["Next time: scientists ask you a math problem while you're asleep. You answer with your eyes."],
+   ["Every level of a lucid dreamer."]
+  ]}
+ ]
+}

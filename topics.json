@@ -37,7 +37,9 @@
   "topic": "Billionaire",
   "article": "a",
   "angle": "lemonade stand -> first startup -> unicorn -> one of the richest people on Earth (no real people named)",
-  "status": "todo"
+  "status": "done",
+  "why": "Timely: UBS's report (AP, Dec 3, 2026) says billionaires passed 3,000 for the first time, worth a record $19.7 trillion, and Forbes named the first trillionaire in June 2026. Also promised by the ep03 and ep04 outros.",
+  "episode": 5
  },
  {
   "slug": "lucid-dreamer",
