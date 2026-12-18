@@ -47,6 +47,13 @@ or a new topic that fits this channel's format and rules. If one is clearly time
 and write one line in its `"why"` field saying why now. Otherwise keep the order. Never pick a topic only because it
 is trending if it breaks the content rules.
 
+**Pick subjects people already search for (added Dec 18, 2026; Shorts views showed it).** The topic is a real,
+named thing, event or habit with search demand this month: check with 2-3 WebSearches that people are talking about it
+now. An invented scenario is fine only when it is tied to a real, named subject in the title and in line 1 of each
+chapter. The content rules above still win.
+For this channel: a job or role people dream about or fear (astronaut, NFL quarterback, Navy SEAL, surgeon, F1
+driver). No conspiracy or political topics: after the Dec 13 political episode, Shorts views fell to 0-5.
+
 ## 3. Research (WebSearch, 10-20 searches)
 
 Find 15-25 real, checkable facts across the 10 levels: numbers (depths, speeds, costs, odds, temperatures, record
@@ -116,10 +123,16 @@ Episode 1's hook and facts were strong. It lacked pull between levels and person
   hardest beat.
 - **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
   asked for goes. Never pad to reach the runtime; add a better real detail instead.
-- **Every level must work as a Short** (all 10 become Shorts, watched by people who never saw the episode). Line 1
+- **Every level must work as a Short** (the best 5 become Shorts, watched by people who never saw the episode; write
+  every level so it could be one). Line 1
   of each level is a vivid image, a stake or a surprising number, under 10 words, that makes sense with no context:
   "You're nine." alone is not enough; "You're nine, and you've picked a job almost nobody gets." is. The level's last
   line also lands on its own, so the Short ends on a punch, not mid-thought.
+- **Line 1 of every level names the subject in plain words** (added Dec 18, 2026), so a viewer who lands on its Short
+  knows what the video is about within 2 seconds. Use the word a person would search for ("billionaire", "astronaut", "surgeon"), not a pronoun
+  or a scene detail alone. Example: "You're eight, and you want to be a billionaire. Your lemonade stand is losing money." not "You're
+  eight, and your lemonade stand is losing money." Before drawing scenes, count the levels whose line 1 contains the topic
+  word; every one must pass.
 - **Close:** the comment question names the choice moment or the levels ("Would you have taken the seat at Level 8,
   or stopped at 5?"), then the next-topic tease with one concrete hook ("Next time: a job where the air you breathe
   makes your voice squeak. Every level of a deep-sea diver."). Like every example here, check the fact first.
@@ -234,7 +247,7 @@ line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
 python3 engine/mix.py episodes/epNN-slug        # optional extra cues in episodes/epNN-slug/sfx.py (see ep01)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..10.mp4 + shorts.json (vertical, one level each)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4 + shorts.json (vertical, the best 5 levels)
 ```
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
@@ -245,10 +258,11 @@ so it sits at `../channel-music`. mix.py prints `music tracks ...` when it uses 
 `no tracks found, generated score`, the episode fell back to the generated music: say so in your end summary. Never copy
 tracks into this public repo, and never add or remove tracks yourself.
 
-Shorts: one per level (all 10), by default levels 10, 7, 4, 9, 5, 8, 6, 3, 2 and 1. They post about 5 a day, spread
-evenly from 8 AM to 9 PM over the two days until the next episode; Short 1 first, so put the strongest level first.
-To change the order, set `"shorts": ["scene_id", ...]` (all 10 ids) in script.json. Each must be 16-60 s; a long scene is
-cut at the last line that fits. Read every `build/check/short<k>.jpg`.
+Shorts: the best 5 levels only (Dec 18, 2026, Daniel's choice: fewer, stronger Shorts), by default levels 10, 7, 4, 9
+and 5. They post about 2-3 a day, spread evenly from 8 AM to 9 PM over the two days until the next episode; Short 1
+first, so put the strongest level first. To choose, set `"shorts": ["scene_id", ...]` in script.json, strongest first
+(the first 5 are made; `"shorts_count"` changes the number). Pick levels whose line 1 names the subject and that land
+alone. Each must be 16-60 s; a long scene is cut at the last line that fits. Read every `build/check/short<k>.jpg`.
 Add an `sfx.py` with 15-25 cues that match the action (splashes, alarms, clunks, beeps, rumbles): one on most shot
 cuts, every number reveal and every punch line, never louder than the voice; see ep01.
 

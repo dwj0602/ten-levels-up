@@ -23,7 +23,7 @@ if not os.path.exists(final):
     sys.exit('Missing build/final.mp4. Run engine/assemble.py first.')
 by_id = {s['id']: s for s in T['scenes']}
 by_level = {s['level']: s for s in T['scenes']}
-N = int(S.get('shorts_count') or 99)  # every level of 16 s or more (Dec 11, 2026)
+N = int(S.get('shorts_count') or 5)  # the best 5 levels (Dec 18, 2026, Daniel's choice)
 pick = S.get('shorts') or [by_level[n]['id'] for n in (10, 7, 4, 9, 5, 8, 6, 3, 2, 1) if n in by_level
                            and by_level[n]['end'] - by_level[n]['start'] >= 16]
 topic = S.get('topic', '')
