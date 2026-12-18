@@ -225,7 +225,7 @@ empty frames, things that don't make sense. Fix and re-run. For a single moment:
 ```bash
 cd episodes/epNN-slug && nohup python3 ../../engine/render.py . --jobs 2 > build/render.log 2>&1 &
 ```
-Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 minutes, so poll in steps). Every scene
+Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usage) (shell calls time out after 10 minutes, so poll in steps). Every scene
 line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
 
 ## 9. Sound, assembly, thumbnail
