@@ -1,0 +1,515 @@
+{
+ "episode": 6,
+ "slug": "lucid-dreamer",
+ "topic": "Lucid Dreamer",
+ "article": "a",
+ "title": "You Live Every Level of a Lucid Dreamer",
+ "next_topic": "Scientist",
+ "highlight": [
+  "lucid",
+  "dreaming",
+  "door",
+  "Lower",
+  "eyes",
+  "Awake",
+  "fly"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "thumb": {
+  "left": [
+   "first",
+   4.0
+  ],
+  "right": [
+   "talk",
+   14.0
+  ],
+  "word": "MATH ASLEEP"
+ },
+ "shorts": [
+  "talk",
+  "door",
+  "first",
+  "fly",
+  "lab"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're fast asleep, and a scientist just asked you a math problem."
+    ],
+    [
+     "Eight minus six.",
+     "8 minus 6."
+    ],
+    [
+     "Your body can't move. Your mouth can't talk."
+    ],
+    [
+     "So you answer with the only thing you still control: your eyes."
+    ],
+    [
+     "Left, right. Left, right."
+    ],
+    [
+     "Two.",
+     "2."
+    ],
+    [
+     "Twenty years ago, you couldn't even tell you were dreaming.",
+     "20 years ago, you couldn't even tell you were dreaming."
+    ],
+    [
+     "This is your life, at every level of being a lucid dreamer."
+    ]
+   ]
+  },
+  {
+   "id": "first",
+   "level": 1,
+   "name": "The Accident",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're nine, and you have your first lucid dream by accident."
+    ],
+    [
+     "You're in your school hallway, and the floor is made of pudding."
+    ],
+    [
+     "At the very end, there's a dark door you've never seen before."
+    ],
+    [
+     "Wait. Pudding floors aren't normal."
+    ],
+    [
+     "This is a dream. I'm dreaming."
+    ],
+    [
+     "The second you think it, the hallway melts, and you wake up."
+    ],
+    [
+     "Your little brother Kit is snoring in the bottom bunk."
+    ],
+    [
+     "At breakfast, you ask him: do you know when you're dreaming? He says: obviously not."
+    ],
+    [
+     "But about half of all adults have had at least one dream like yours.",
+     "But about half of all adults have had at least 1 dream like yours."
+    ],
+    [
+     "Almost nobody learns to do it on purpose. You decide you will."
+    ]
+   ]
+  },
+  {
+   "id": "journal",
+   "level": 2,
+   "name": "The Dream Journal",
+   "fact": "REM: about 25% of adult sleep",
+   "fact_at": 5,
+   "lines": [
+    [
+     "You're eleven, and you want lucid dreams on purpose."
+    ],
+    [
+     "Step one: a red notebook next to your pillow, pen tied on with string."
+    ],
+    [
+     "Night one, you remember: a dog. Maybe."
+    ],
+    [
+     "Here's what nobody told you: you dream all night long."
+    ],
+    [
+     "Your sleep runs in cycles of about ninety minutes, four to six a night.",
+     "Your sleep runs in cycles of about 90 minutes, 4 to 6 a night."
+    ],
+    [
+     "Each one ends in REM sleep, where the vivid dreams live."
+    ],
+    [
+     "And those dream stretches get longer toward morning."
+    ],
+    [
+     "So the best dreams hide right before your alarm."
+    ],
+    [
+     "By week three, the notebook is full, and one dream keeps coming back.",
+     "By week 3, the notebook is full, and one dream keeps coming back."
+    ],
+    [
+     "The hallway. The dark door. And every time, you run."
+    ]
+   ]
+  },
+  {
+   "id": "checks",
+   "level": 3,
+   "name": "The Reality Check",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're fourteen, and you learn the lucid dreamer's favorite test."
+    ],
+    [
+     "A reality check. Yours is a cheap digital watch."
+    ],
+    [
+     "Look at it. Look away. Look back."
+    ],
+    [
+     "Awake, the time stays put. In dreams, numbers often won't hold still."
+    ],
+    [
+     "So you check in class. At lunch. On the bus. Twenty times a day.",
+     "So you check in class. At lunch. On the bus. 20 times a day."
+    ],
+    [
+     "Kit sees you staring at your wrist and asks if the watch owes you money."
+    ],
+    [
+     "Then you find a big study that tested reality checks."
+    ],
+    [
+     "Over one week, the checks alone barely helped."
+    ],
+    [
+     "You keep doing them anyway. Stubborn is a skill too."
+    ],
+    [
+     "But you need a better trick, and it starts with an alarm at three in the morning.",
+     "But you need a better trick, and it starts with an alarm at 3 a.m."
+    ]
+   ]
+  },
+  {
+   "id": "alarm",
+   "level": 4,
+   "name": "The 3 A.M. Alarm",
+   "fact": "MILD: picture the dream, repeat the intention",
+   "fact_at": 3,
+   "lines": [
+    [
+     "You're fifteen, and you set a lucid dream alarm for three a.m.",
+     "You're 15, and you set a lucid dream alarm for 3 a.m."
+    ],
+    [
+     "Freezing floor. Dark house. Everyone else asleep."
+    ],
+    [
+     "You wake up after five hours, stay up a few minutes, then lie back down.",
+     "You wake up after 5 hours, stay up a few minutes, then lie back down."
+    ],
+    [
+     "And you repeat one sentence: next time I'm dreaming, I'll remember I'm dreaming."
+    ],
+    [
+     "Researchers in Australia tested this exact combo on forty-seven people.",
+     "Researchers in Australia tested this exact combo on 47 people."
+    ],
+    [
+     "Over one week, the success rate was seventeen percent.",
+     "Over 1 week, the success rate was 17%."
+    ],
+    [
+     "Not great. Unless you fell asleep fast."
+    ],
+    [
+     "People who fell asleep within five minutes got a lucid dream almost half the time.",
+     "People who fell asleep within 5 minutes got a lucid dream almost half the time."
+    ],
+    [
+     "So you train falling asleep like it's a sport."
+    ],
+    [
+     "Night eleven. The hallway. The dark door. And this time, you know.",
+     "Night 11. The hallway. The dark door. And this time, you know."
+    ]
+   ]
+  },
+  {
+   "id": "fly",
+   "level": 5,
+   "name": "The First Flight",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're sixteen: your first fully lucid dream. And you fly."
+    ],
+    [
+     "You turn your back on the door, and you jump."
+    ],
+    [
+     "Straight up, through the ceiling, into a purple sky."
+    ],
+    [
+     "It feels more real than real. Cold wind. Your stomach drops."
+    ],
+    [
+     "And your real body hasn't moved an inch."
+    ],
+    [
+     "In REM sleep, your muscles switch off, except your eyes and your breathing."
+    ],
+    [
+     "You get so excited that you yell."
+    ],
+    [
+     "Awake."
+    ],
+    [
+     "Lesson one: stay calm, or the dream kicks you out.",
+     "Lesson 1: stay calm, or the dream kicks you out."
+    ],
+    [
+     "You lie there grinning in the dark. You can fly. You just have to keep it quiet."
+    ]
+   ]
+  },
+  {
+   "id": "director",
+   "level": 6,
+   "name": "The Director",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're nineteen, and in lucid dreams, you're the director now."
+    ],
+    [
+     "Bored of the beach? Turn around. Now it's a snowy mountain."
+    ],
+    [
+     "Spin in place, and a whole new world loads in."
+    ],
+    [
+     "But time works differently in here."
+    ],
+    [
+     "In a German lab study, lucid dreamers walked a set number of steps in their dreams."
+    ],
+    [
+     "Walking took them about fifty percent longer than it does awake.",
+     "Walking took them about 50% longer than it does awake."
+    ],
+    [
+     "Dream legs, it turns out, are lazy."
+    ],
+    [
+     "You haven't seen the hallway in a year."
+    ],
+    [
+     "Level seven is the worst night of your dream life. Level ten is the best.",
+     "Level 7 is the worst night of your dream life. Level 10 is the best."
+    ],
+    [
+     "Then exam week hits, and the dark door comes back. This time, it's open a crack."
+    ]
+   ]
+  },
+  {
+   "id": "door",
+   "level": 7,
+   "name": "The Door",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're twenty, and your lucid dreams turn into a nightmare."
+    ],
+    [
+     "Exam stress. Bad sleep. The hallway, every single night."
+    ],
+    [
+     "Something behind the door is breathing."
+    ],
+    [
+     "You get lucid, you panic, and you wake up gasping."
+    ],
+    [
+     "Three nights in a row. Your red notebook just says: door, door, door.",
+     "3 nights in a row. Your red notebook just says: door, door, door."
+    ],
+    [
+     "Researchers do test lucid dreaming against nightmares. So far, the results are mixed."
+    ],
+    [
+     "Kit, now taller than you, shrugs: so open it."
+    ],
+    [
+     "Would you open the door?"
+    ],
+    [
+     "Next night, you're lucid. You walk toward it. Your dream hand is shaking."
+    ],
+    [
+     "You open it. Behind it is your old bedroom, and five-year-old Kit, asleep in the bottom bunk.",
+     "You open it. Behind it is your old bedroom, and 5-year-old Kit, asleep in the bottom bunk."
+    ]
+   ]
+  },
+  {
+   "id": "practice",
+   "level": 8,
+   "name": "Practice Mode",
+   "fact": "In 2 field studies, dream practice improved coin tosses",
+   "fact_at": 5,
+   "lines": [
+    [
+     "You're twenty-two, and you practice basketball in your lucid dreams.",
+     "You're 22, and you practice basketball in your lucid dreams."
+    ],
+    [
+     "Your free throws are so bad, your rec league team has a nickname for you."
+    ],
+    [
+     "So at night, you get lucid, make a hoop appear, and shoot."
+    ],
+    [
+     "Swish. Miss. Swish."
+    ],
+    [
+     "Sounds fake. But researchers in Germany tested a simple throw: tossing coins into a cup."
+    ],
+    [
+     "Lucid dreamers who practiced it in their dreams did better the next morning."
+    ],
+    [
+     "Small studies. But real."
+    ],
+    [
+     "Saturday, you go five for five at the line. The nickname quietly dies.",
+     "Saturday, you go 5 for 5 at the line. The nickname quietly dies."
+    ],
+    [
+     "Then an email: a university sleep lab is looking for lucid dreamers."
+    ],
+    [
+     "Overnight. Wires on your head. Strangers watching you sleep."
+    ]
+   ]
+  },
+  {
+   "id": "lab",
+   "level": 9,
+   "name": "The Sleep Lab",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're twenty-five, lucid dreaming in a real sleep lab.",
+     "You're 25, lucid dreaming in a real sleep lab."
+    ],
+    [
+     "Wires on your scalp. A camera in the corner. Sheets that crinkle."
+    ],
+    [
+     "The rule: the moment you're lucid, signal with your eyes. Left, right, left, right."
+    ],
+    [
+     "Night one: you're so nervous, you barely sleep."
+    ],
+    [
+     "Night four: you're lucid. Left, right. Left, right.",
+     "Night 4: you're lucid. Left, right. Left, right."
+    ],
+    [
+     "On the screen, your sleeping eyes swing back and forth."
+    ],
+    [
+     "In a brain scanner study, parts of the front of the brain lit up within seconds of a dreamer going lucid."
+    ],
+    [
+     "The part you use to think about your own thinking."
+    ],
+    [
+     "In the morning, the researcher has a strange question."
+    ],
+    [
+     "Can we talk to you while you're asleep?"
+    ]
+   ]
+  },
+  {
+   "id": "talk",
+   "level": 10,
+   "name": "The Conversation",
+   "fact": "Published in 2021 in Current Biology",
+   "fact_at": 2,
+   "lines": [
+    [
+     "You're thirty, and scientists talk to you during your lucid dream.",
+     "You're 30, and scientists talk to you during your lucid dream."
+    ],
+    [
+     "It's a real experiment. Four labs. Four countries. Thirty-six dreamers.",
+     "It's a real experiment. 4 labs. 4 countries. 36 dreamers."
+    ],
+    [
+     "You're asleep. A voice comes through, like it's from the sky."
+    ],
+    [
+     "Eight minus six.",
+     "8 minus 6."
+    ],
+    [
+     "Left, right. Left, right. Two.",
+     "Left, right. Left, right. 2."
+    ],
+    [
+     "Guess how often dreamers in that study got it right."
+    ],
+    [
+     "Lower."
+    ],
+    [
+     "Twenty-nine correct answers out of a hundred and fifty-eight tries. Most of the time, dreamers didn't answer at all.",
+     "29 correct answers out of 158 tries. Most of the time, dreamers didn't answer at all."
+    ],
+    [
+     "But it worked. For the first time, people talked back from inside a dream."
+    ],
+    [
+     "In the morning, you text Kit: I did math in my sleep."
+    ],
+    [
+     "Kit replies: you can't even do math awake."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 11,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you have opened the door at Level seven, or stopped at Level five and just kept flying?",
+     "Would you have opened the door at Level 7, or stopped at Level 5 and just kept flying?"
+    ],
+    [
+     "Comment your level."
+    ],
+    [
+     "Next time: your phone rings before sunrise, and it's Stockholm."
+    ],
+    [
+     "Every level of a scientist."
+    ]
+   ]
+  }
+ ]
+}
