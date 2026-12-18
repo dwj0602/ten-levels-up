@@ -246,7 +246,7 @@ line must end `rc=0`. Re-render only failed scenes with `--scenes id1,id2`.
 ```bash
 python3 engine/mix.py episodes/epNN-slug        # optional extra cues in episodes/epNN-slug/sfx.py (see ep01)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
-python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg  (Read it; pick better "thumb" moments if weak)
+python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg + thumbnail_b.jpg  (Read both; pick better "thumb" moments if weak)
 python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4 + shorts.json (vertical, the best 5 levels)
 ```
 
@@ -276,6 +276,10 @@ doesn't deliver. Write 3 candidate titles in your notes, pick the strongest and 
 - Front-load the searchable phrase. The first 40 characters must make sense on their own, because mobile cuts titles off.
 - Thumbnail words add to the title and never repeat it: 1 to 3 words of emotion or stakes (e.g. title "What If You Were Drafted?", thumbnail "YOUR BIRTHDAY").
 - Curiosity is fine only when the video pays it off in the first 30 seconds. YouTube's title tests pick winners by watch time share, not clicks, so a title that over-promises loses.
+- Thumbnail layout (Dec 18, 2026, from the channel's 1.8% thumbnail click-through, Nov 19 to Dec 16): thumb.py keeps the
+  words out of the bottom-right corner, where YouTube's duration badge hid them (e.g. "FROM 50 CE[NTS]"), gives Level 10
+  60% of the width, and also makes thumbnail_b.jpg (one full-frame Level 10 picture) for Studio "Test & compare". In
+  "thumb", pick a Level 10 moment where one big, bright subject fills the middle, since both thumbnails use it.
 - Write 3 titles into meta.json as "title_tests": [...] (best first). Once the channel has advanced features, Studio's "Test & compare" can use them.
 
 

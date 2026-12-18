@@ -137,6 +137,8 @@ if A.dry_run:
 tmp = tempfile.mkdtemp(prefix='tlu-media-')
 shutil.copy(os.path.join(BUILD, 'final.mp4'), os.path.join(tmp, 'episode.mp4'))
 shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(tmp, 'thumbnail.jpg'))
+if os.path.exists(os.path.join(BUILD, 'thumbnail_b.jpg')):  # second thumbnail for Studio Test & compare (Dec 18, 2026)
+    shutil.copy(os.path.join(BUILD, 'thumbnail_b.jpg'), os.path.join(tmp, 'thumbnail_b.jpg'))
 shutil.copy(os.path.join(BUILD, 'episode.json'), os.path.join(tmp, 'episode.json'))
 tr_path = os.path.join(EP, 'translations.json')
 if os.path.exists(tr_path):
