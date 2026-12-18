@@ -1,0 +1,619 @@
+{
+  "episode": 7,
+  "slug": "arbys-bag",
+  "topic": "Arby's Worker Doing Bag",
+  "article": "an",
+  "title": "You Live Every Level of Doing Bag at Arby's",
+  "next_topic": "Scientist",
+  "highlight": [
+    "bag",
+    "ferda",
+    "Arby's",
+    "Marcus",
+    "phone",
+    "sold",
+    "Guess",
+    "call"
+  ],
+  "voice": "af_heart",
+  "speed": 1.05,
+  "thumb": {
+    "left": [
+      "fryer",
+      9.0
+    ],
+    "right": [
+      "call",
+      20.5
+    ],
+    "word": "NOT FERDA"
+  },
+  "shorts": [
+    "call",
+    "couch",
+    "paycheck",
+    "booth",
+    "writeup"
+  ],
+  "scenes": [
+    {
+      "id": "open",
+      "level": 0,
+      "name": "Cold open",
+      "fact": null,
+      "fact_at": null,
+      "lines": [
+        [
+          "It's three in the morning, and you're asleep in a booth at Arby's.",
+          "3 A.M. Asleep in a booth at Arby's."
+        ],
+        [
+          "Your pillow is your work hat.",
+          "Your pillow is your work hat."
+        ],
+        [
+          "Your car is gone. Your shoes are gone. Your apartment is gone.",
+          "Your car is gone. Your shoes are gone. Your apartment is gone."
+        ],
+        [
+          "You sold everything, one bag at a time.",
+          "You sold everything, one bag at a time."
+        ],
+        [
+          "Everything except one thing.",
+          "Everything except one thing."
+        ],
+        [
+          "By the end, you'll know what it was, and what you do with it.",
+          "By the end, you'll know what it was, and what you do with it."
+        ],
+        [
+          "Two years ago, you thought one little bag made you ferda.",
+          "2 years ago, you thought one little bag made you ferda."
+        ],
+        [
+          "This is your life, at every level of doing bag at Arby's.",
+          "This is your life, at every level of doing bag at Arby's."
+        ]
+      ]
+    },
+    {
+      "id": "fryer",
+      "level": 1,
+      "name": "The Fryer",
+      "fact": null,
+      "fact_at": null,
+      "lines": [
+        [
+          "You're nineteen, your first job is at Arby's, and somebody just offered you bag.",
+          "You're 19, your first job is at Arby's, and somebody just offered you bag."
+        ],
+        [
+          "Rewind six hours. You're working the fryer.",
+          "Rewind 6 hours. You're working the fryer."
+        ],
+        [
+          "Your trainer is Marcus. He's been here three years and he's never late once.",
+          "Your trainer is Marcus. 3 years here, never late once."
+        ],
+        [
+          "He shows you the curly fry timer. You burn the first basket anyway.",
+          "He shows you the curly fry timer. You burn the first basket anyway."
+        ],
+        [
+          "Closing shift. Your feet hurt. Your hair smells like a fryer.",
+          "Closing shift. Your feet hurt. Your hair smells like a fryer."
+        ],
+        [
+          "Out back, a guy from the night crew holds up a tiny bag of white powder.",
+          "Out back, a guy from the night crew holds up a tiny bag of white powder."
+        ],
+        [
+          "Just a dime bag, he says. You'll be ferda.",
+          "\"Just a dime bag. You'll be ferda.\""
+        ],
+        [
+          "You say no. Marcus is watching from the door.",
+          "You say no. Marcus is watching from the door."
+        ],
+        [
+          "Friday, after a double, Marcus isn't there.",
+          "Friday, after a double, Marcus isn't there."
+        ],
+        [
+          "This time, you say yes.",
+          "This time, you say yes."
+        ]
+      ]
+    },
+    {
+      "id": "ferda",
+      "level": 2,
+      "name": "The First Night",
+      "fact": "The high can fade in 15 to 30 minutes",
+      "fact_at": 6,
+      "lines": [
+        [
+          "You're nineteen, and your first night on bag feels like being ferda.",
+          "You're 19, and your first night on bag feels like being ferda."
+        ],
+        [
+          "Your heart's racing. You talk faster than the drive-thru speaker.",
+          "Your heart's racing. You talk faster than the drive-thru speaker."
+        ],
+        [
+          "You text the group chat a paragraph. Nobody answers.",
+          "You text the group chat a paragraph. Nobody answers."
+        ],
+        [
+          "You feel like the smartest guy in the parking lot.",
+          "You feel like the smartest guy in the parking lot."
+        ],
+        [
+          "The parking lot is empty.",
+          "The parking lot is empty."
+        ],
+        [
+          "Then it fades. Fast.",
+          "Then it fades. Fast."
+        ],
+        [
+          "Government researchers say that high can be gone in fifteen to thirty minutes.",
+          "Researchers say that high can be gone in 15 to 30 minutes."
+        ],
+        [
+          "What's left is the crash. Wired, empty, and awake until sunrise.",
+          "What's left is the crash. Wired, empty, and awake until sunrise."
+        ],
+        [
+          "You show up to your Saturday shift looking like a ghost.",
+          "You show up to your Saturday shift looking like a ghost."
+        ],
+        [
+          "And all you can think about is getting that feeling back.",
+          "And all you can think about is getting that feeling back."
+        ]
+      ]
+    },
+    {
+      "id": "weekends",
+      "level": 3,
+      "name": "Every Weekend",
+      "fact": "Federal survey, 2008 to 2012",
+      "fact_at": 7,
+      "lines": [
+        [
+          "You're twenty, and bag isn't one night anymore. It's every weekend at Arby's.",
+          "You're 20, and bag isn't one night anymore. It's every weekend at Arby's."
+        ],
+        [
+          "Every Friday at close, the plug pulls up to Arby's like he's ordering a combo.",
+          "Every Friday at close, the plug pulls up to Arby's like he's ordering a combo."
+        ],
+        [
+          "Saturday, again. Sunday, you sleep through your alarm.",
+          "Saturday, again. Sunday, you sleep through your alarm."
+        ],
+        [
+          "You tell yourself everybody in food service does it.",
+          "You tell yourself everybody in food service does it."
+        ],
+        [
+          "Guess which industry had the highest rate of drug use in a big federal survey.",
+          "Guess which industry had the highest rate of drug use in a big federal survey."
+        ],
+        [
+          "Restaurants and hotels.",
+          "Restaurants and hotels."
+        ],
+        [
+          "About nineteen percent of workers said they'd used an illegal drug in the past month.",
+          "About 19% of workers had used an illegal drug in the past month."
+        ],
+        [
+          "Nineteen percent.",
+          "19%"
+        ],
+        [
+          "Which means about four out of five didn't. Marcus is one of them.",
+          "Which means about 4 out of 5 didn't. Marcus is one of them."
+        ],
+        [
+          "He asks why your eyes look like that. You tell him you're tired.",
+          "He asks why your eyes look like that. You tell him you're tired."
+        ],
+        [
+          "Then you check your bank app. It's Wednesday. Payday is Friday.",
+          "Then you check your bank app. It's Wednesday. Payday is Friday."
+        ]
+      ]
+    },
+    {
+      "id": "paycheck",
+      "level": 4,
+      "name": "The Paycheck",
+      "fact": null,
+      "fact_at": null,
+      "lines": [
+        [
+          "You're twenty, and your whole Arby's paycheck is going to bag.",
+          "You're 20, and your whole Arby's paycheck is going to bag."
+        ],
+        [
+          "Friday it lands. Sunday it's gone.",
+          "Friday it lands. Sunday it's gone."
+        ],
+        [
+          "Rent is due. Your phone bill is late. Your gas light is on.",
+          "Rent is due. Your phone bill is late. Your gas light is on."
+        ],
+        [
+          "You borrow forty dollars from Marcus. He doesn't ask what for. He knows.",
+          "You borrow $40 from Marcus. He doesn't ask what for. He knows."
+        ],
+        [
+          "Then you sell your first thing. Your favorite sneakers.",
+          "Then you sell your first thing. Your favorite sneakers."
+        ],
+        [
+          "You stood in line for those for four hours.",
+          "You stood in line for those for 4 hours."
+        ],
+        [
+          "They go for a third of what you paid, to a kid who won't even wear them.",
+          "They go for a third of what you paid, to a kid who won't even wear them."
+        ],
+        [
+          "Here's the thing nobody tells you: the same amount stops feeling the same.",
+          "Here's the thing nobody tells you: the same amount stops feeling the same."
+        ],
+        [
+          "You need more to feel normal. Not ferda. Just normal.",
+          "You need more to feel normal. Not ferda. Just normal."
+        ],
+        [
+          "Monday, you lose your bag somewhere in the store. You search the fryer, the walk-in, even the trash.",
+          "Monday, you lose your bag somewhere in the store. You search the fryer, the walk-in, even the trash."
+        ],
+        [
+          "That's when your manager asks to see you in the office.",
+          "That's when your manager asks to see you in the office."
+        ]
+      ]
+    },
+    {
+      "id": "writeup",
+      "level": 5,
+      "name": "The Write-Up",
+      "fact": "Cocaine is linked to heart attacks and strokes",
+      "fact_at": 6,
+      "lines": [
+        [
+          "You're twenty-one, and Arby's writes you up for the bag you think nobody noticed.",
+          "You're 21, and Arby's writes you up for the bag you think nobody noticed."
+        ],
+        [
+          "Your manager, Tasha, slides a paper across the desk.",
+          "Your manager, Tasha, slides a paper across the desk."
+        ],
+        [
+          "Late four times. Two no-shows. Your drawer was short twenty dollars.",
+          "Late 4 times. 2 no-shows. Your drawer was short $20."
+        ],
+        [
+          "You didn't take the twenty. You're pretty sure. You don't remember.",
+          "You didn't take the $20. You're pretty sure. You don't remember."
+        ],
+        [
+          "That night, your heart won't slow down.",
+          "That night, your heart won't slow down."
+        ],
+        [
+          "You lie on your mattress counting the beats like the curly fry timer.",
+          "You lie on your mattress counting the beats like the curly fry timer."
+        ],
+        [
+          "Doctors link cocaine to heart attacks and strokes, even in young people.",
+          "Doctors link cocaine to heart attacks and strokes, even in young people."
+        ],
+        [
+          "You're twenty-one. You Google chest pain at four a.m.",
+          "You're 21. You Google chest pain at 4 a.m."
+        ],
+        [
+          "Level seven is where you lose your keys for good. Level ten is where you find out what's left.",
+          "Level 7 is where you lose your keys for good. Level 10 is where you find out what's left."
+        ],
+        [
+          "In the morning, you swear this is the last bag.",
+          "In the morning, you swear this is the last bag."
+        ]
+      ]
+    },
+    {
+      "id": "car",
+      "level": 6,
+      "name": "The Car",
+      "fact": null,
+      "fact_at": null,
+      "lines": [
+        [
+          "You're twenty-one, and you sell your car for bag money.",
+          "You're 21, and you sell your car for bag money."
+        ],
+        [
+          "It wasn't the last bag.",
+          "It wasn't the last bag."
+        ],
+        [
+          "First the game console. Then the TV. Then the speaker your mom gave you.",
+          "First the game console. Then the TV. Then the speaker your mom gave you."
+        ],
+        [
+          "Then the car. The old silver hatchback with the dent you named.",
+          "Then the car. The old silver hatchback with the dent you named."
+        ],
+        [
+          "The buyer counts cash on the hood. It's barely half what it's worth.",
+          "The buyer counts cash on the hood. It's barely half what it's worth."
+        ],
+        [
+          "You'd have said yes to anything.",
+          "You'd have said yes to anything."
+        ],
+        [
+          "Now you take two buses to Arby's. In the rain, it's an hour.",
+          "Now you take 2 buses to Arby's. In the rain, it's an hour."
+        ],
+        [
+          "The cash lasts nine days.",
+          "The cash lasts 9 days."
+        ],
+        [
+          "Your roommate stops talking to you. Now all you eat is Arby's roast beef sandwiches.",
+          "Your roommate stops talking to you. Now all you eat is Arby's roast beef sandwiches."
+        ],
+        [
+          "One night you get home, and there's a note taped to the door.",
+          "One night you get home, and there's a note taped to the door."
+        ]
+      ]
+    },
+    {
+      "id": "couch",
+      "level": 7,
+      "name": "The Couch",
+      "fact": null,
+      "fact_at": null,
+      "lines": [
+        [
+          "You're twenty-two, kicked out, and bag has you sleeping at Arby's.",
+          "You're 22, kicked out, and bag has you sleeping at Arby's."
+        ],
+        [
+          "The note says: You have till Sunday.",
+          "The note says: \"You have till Sunday.\""
+        ],
+        [
+          "You leave Saturday with one backpack. Everything else is sold.",
+          "You leave Saturday with one backpack. Everything else is sold."
+        ],
+        [
+          "After your closing shift, you hide in the break room and sleep on the floor.",
+          "After your closing shift, you hide in the break room and sleep on the floor."
+        ],
+        [
+          "The walk-in cooler hums all night.",
+          "The walk-in cooler hums all night."
+        ],
+        [
+          "Marcus finds you there at five a.m. opening.",
+          "Marcus finds you there at 5 a.m. opening."
+        ],
+        [
+          "He doesn't yell. He just says: My couch is yours. If you stop.",
+          "He doesn't yell. He just says: \"My couch is yours. If you stop.\""
+        ],
+        [
+          "A couch, a shower, and one rule. Would you take that deal?",
+          "A couch, a shower, and one rule. Would you take that deal?"
+        ],
+        [
+          "You want to. You really do.",
+          "You want to. You really do."
+        ],
+        [
+          "You tell him you'll think about it. Then you text the guy from out back.",
+          "You tell him you'll think about it. Then you text the guy from out back."
+        ]
+      ]
+    },
+    {
+      "id": "fired",
+      "level": 8,
+      "name": "Fired",
+      "fact": "In 2021, 78.6% of cocaine overdose deaths involved an opioid",
+      "fact_at": 7,
+      "lines": [
+        [
+          "You're twenty-two, and Arby's fires you over bag.",
+          "You're 22, and Arby's fires you over bag."
+        ],
+        [
+          "Tasha found you asleep in the break room again. Then she found the bag.",
+          "Tasha found you asleep in the break room again. Then she found the bag."
+        ],
+        [
+          "She takes your name tag. Your hands are shaking too much to argue.",
+          "She takes your name tag. Your hands are shaking too much to argue."
+        ],
+        [
+          "Now you sell the last of it. Your jacket. Your headphones.",
+          "Now you sell the last of it. Your jacket. Your headphones."
+        ],
+        [
+          "Your grandpa's watch. That one hurts the most.",
+          "Your grandpa's watch. That one hurts the most."
+        ],
+        [
+          "Then the guy from out back stops answering. Two days later, you hear why.",
+          "Then the guy from out back stops answering. 2 days later, you hear why."
+        ],
+        [
+          "He didn't wake up.",
+          "He didn't wake up."
+        ],
+        [
+          "Bags today often aren't just what people think. Many overdose deaths involving cocaine also involve opioids like fentanyl.",
+          "Bags today often aren't just what people think. Many cocaine overdose deaths also involve opioids like fentanyl."
+        ],
+        [
+          "In one federal count, it was almost four out of five.",
+          "In one federal count, it was almost 4 out of 5."
+        ],
+        [
+          "You're scared. But you're also out of money. And out of places to sleep.",
+          "You're scared. But you're also out of money. And out of places to sleep."
+        ]
+      ]
+    },
+    {
+      "id": "booth",
+      "level": 9,
+      "name": "The Booth",
+      "fact": "31,700 cocaine-involved overdose deaths in the US in 2023",
+      "fact_at": 6,
+      "lines": [
+        [
+          "You're twenty-three, bag is all you have, and you're sleeping in an Arby's booth.",
+          "You're 23, bag is all you have, and you're sleeping in an Arby's booth."
+        ],
+        [
+          "Not as a worker anymore. As a customer with one soda cup.",
+          "Not as a worker anymore. As a customer with one soda cup."
+        ],
+        [
+          "You refill it for six hours. Nobody kicks you out. Yet.",
+          "You refill it for 6 hours. Nobody kicks you out. Yet."
+        ],
+        [
+          "Your work hat is your pillow now. The only thing you kept from the job.",
+          "Your work hat is your pillow now. The only thing you kept from the job."
+        ],
+        [
+          "At close, you sleep outside by the drive-thru speaker, where it's warm.",
+          "At close, you sleep outside by the drive-thru speaker, where it's warm."
+        ],
+        [
+          "Guess how many people in America died from overdoses involving cocaine in one year.",
+          "Guess how many people in America died from overdoses involving cocaine in one year."
+        ],
+        [
+          "Thirty-one thousand seven hundred, in twenty twenty-three.",
+          "31,700 in 2023."
+        ],
+        [
+          "That's more than twice as many as six years earlier.",
+          "That's more than twice as many as 6 years earlier."
+        ],
+        [
+          "You think about the guy from out back. You think about your heart at four a.m.",
+          "You think about the guy from out back. You think about your heart at 4 a.m."
+        ],
+        [
+          "Then, at three in the morning, a car pulls into the drive-thru. It's your plug.",
+          "Then, at 3 a.m., a car pulls into the drive-thru. It's your plug."
+        ]
+      ]
+    },
+    {
+      "id": "call",
+      "level": 10,
+      "name": "The Bridge",
+      "fact": "SAMHSA helpline: free, confidential, 24/7",
+      "fact_at": 10,
+      "lines": [
+        [
+          "You're twenty-three, out of bag and out of money, and you come up with the worst plan of your life.",
+          "You're 23, out of bag and out of money, and you come up with the worst plan of your life."
+        ],
+        [
+          "You rob your plug.",
+          "You rob your plug."
+        ],
+        [
+          "He rolls down his window at the Arby's drive-thru. You grab the whole bag and run.",
+          "He rolls down his window at the Arby's drive-thru. You grab the whole bag and run."
+        ],
+        [
+          "Now you have unlimited bag. So you quit Arby's for good. No more booth. No more soda cup.",
+          "Now you have unlimited bag. So you quit Arby's for good. No more booth. No more soda cup."
+        ],
+        [
+          "You move to a nice spot under the bridge, right next to Arby's. River view. No rent. No manager.",
+          "You move to a nice spot under the bridge, right next to Arby's. River view. No rent. No manager."
+        ],
+        [
+          "Every day, you trade a little bag at the window for roast beef sandwiches.",
+          "Every day, you trade a little bag at the window for roast beef sandwiches."
+        ],
+        [
+          "And you live happily ever after.",
+          "And you live happily ever after."
+        ],
+        [
+          "The end.",
+          "The end."
+        ],
+        [
+          "Except, remember the one thing you never sold? Your phone.",
+          "Except, remember the one thing you never sold? Your phone."
+        ],
+        [
+          "If any of this is you for real, call one eight hundred, six six two, help.",
+          "If any of this is you for real: 1-800-662-HELP (4357)"
+        ],
+        [
+          "It's a free, confidential national helpline, open every day of the year. Nobody asks for your name.",
+          "A free, confidential national helpline, open 24/7. Nobody asks for your name."
+        ],
+        [
+          "And about twenty-two million American adults say they've gotten past a serious drug or alcohol problem.",
+          "About 22 million American adults say they've gotten past a serious drug or alcohol problem."
+        ]
+      ]
+    },
+    {
+      "id": "close",
+      "level": 11,
+      "name": "Close",
+      "fact": null,
+      "fact_at": null,
+      "lines": [
+        [
+          "Would you have taken Marcus's couch at Level seven, or walked away at Level one?",
+          "Would you have taken Marcus's couch at Level 7, or walked away at Level 1?"
+        ],
+        [
+          "Comment your level. And if this is you right now, that number is in the description.",
+          "Comment your level. If this is you right now, the number is in the description."
+        ],
+        [
+          "Next time: your phone rings before sunrise, and it's Stockholm.",
+          "Next time: your phone rings before sunrise, and it's Stockholm."
+        ],
+        [
+          "Every level of a scientist.",
+          "Every level of a scientist."
+        ],
+        [
+          "Like and subscribe for a free bag.",
+          "Like and subscribe for a free bag."
+        ]
+      ]
+    }
+  ],
+  "shorts_title": "Level %d of Doing Bag at Arby's: %s #shorts",
+  "shorts_note": "If this is you, SAMHSA's National Helpline is free, confidential and open 24/7: 1-800-662-4357.",
+  "short_card": "DOING BAG AT ARBY'S"
+}
