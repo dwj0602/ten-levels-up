@@ -1,3 +1,5 @@
+> **Retired Dec 19, 2026.** The channel is now Biscuit, the talking puppy. Do not follow this file: run the check in CLAUDE.md, then follow dogs/RUNBOOK.md.
+
 # Episode runbook
 
 You are making the next episode of **Ten Levels Up**, a faceless YouTube channel ("You Live Every Level of Being a ___").

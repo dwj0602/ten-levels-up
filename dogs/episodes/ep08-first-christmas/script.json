@@ -1,0 +1,117 @@
+{
+ "episode": 8,
+ "slug": "biscuits-first-christmas",
+ "series": "Biscuit's First Christmas",
+ "title": "Talking Puppy's First Christmas With Mom (Full Story)",
+ "voices": {"biscuit": {"voice": "am_puck", "speed": 0.92, "pitch": 1.30}, "mom": {"voice": "af_heart", "speed": 0.98, "pitch": 1.0}},
+ "segments": [
+  {"id": "s01", "name": "What's a Christmas?", "scene": "living", "short_title": "My Puppy Asked Why There's a Tree in the House",
+   "lines": [
+    {"who": "biscuit", "text": "Mom. Why is there a tree in the house?", "tilt": -10, "look": "camera"},
+    {"who": "mom", "text": "It's a Christmas tree, baby."},
+    {"who": "biscuit", "text": "Is it mine? It's a very big stick.", "look": "up", "tail": "wag"},
+    {"who": "biscuit", "text": "I think it's mine.", "look": "camera", "zoom": 1.15},
+    {"who": "mom", "text": "No. Presents go under it. You give presents to the people you love."},
+    {"who": "biscuit", "text": "Presents?", "tilt": 14, "ears": "up", "zoom": 1.3},
+    {"who": "biscuit", "text": "Wait. Who do I love?", "look": "side"},
+    {"who": "biscuit", "text": "Oh. It's you. It's always you.", "look": "camera", "tail": "wag"},
+    {"who": "biscuit", "text": "I'm getting you the best present ever. Don't look.", "tail": "wag", "bounce": true, "zoom": 1.2}
+   ]},
+  {"id": "s02", "name": "The Ornament Situation", "scene": "living", "short_title": "My Puppy Thinks Christmas Ornaments Are His Toys",
+   "lines": [
+    {"who": "biscuit", "text": "Mom. The tree has balls on it.", "look": "up"},
+    {"who": "biscuit", "text": "Lots of balls. For me.", "look": "camera", "tail": "wag"},
+    {"who": "mom", "text": "Those are ornaments. They are not for you."},
+    {"who": "biscuit", "text": "Then why are they shaped like balls?", "tilt": 12},
+    {"who": "mom", "text": "Biscuit."},
+    {"who": "biscuit", "text": "I'm just looking. With my eyes.", "look": "side", "prop": "ornament"},
+    {"who": "sfx", "sfx": "crash", "dur": 1.2, "prop": "tinsel"},
+    {"who": "biscuit", "text": "The tree did that.", "look": "camera", "prop": "tinsel", "ears": "down", "zoom": 1.25},
+    {"who": "mom", "text": "The tree did that?", "prop": "tinsel"},
+    {"who": "biscuit", "text": "It was a very windy day. Inside.", "prop": "tinsel", "tilt": -8}
+   ]},
+  {"id": "s03", "name": "Gift Hunting", "scene": "living", "short_title": "My Puppy Picked Out My Christmas Present",
+   "lines": [
+    {"who": "biscuit", "text": "Okay, Mom. I have present ideas.", "look": "camera"},
+    {"who": "biscuit", "text": "Idea one. A stick. Everybody loves a stick.", "prop": "stick", "tail": "wag"},
+    {"who": "mom", "text": "That's very thoughtful.", "prop": "stick"},
+    {"who": "biscuit", "text": "Idea two. A leaf. It's crunchy.", "prop": "leaf", "tilt": 10},
+    {"who": "biscuit", "text": "Idea three. A sock. It smells like you, so you'll love it.", "prop": "sock", "zoom": 1.2},
+    {"who": "mom", "text": "Biscuit, is that my good sock?", "prop": "sock"},
+    {"who": "biscuit", "text": "It was. Now it's a present.", "prop": "sock", "look": "camera", "tail": "wag", "zoom": 1.3}
+   ]},
+  {"id": "s04", "name": "The Christmas Song", "scene": "living", "short_title": "My Puppy Tried to Sing a Christmas Song",
+   "lines": [
+    {"who": "mom", "text": "Want to hear a Christmas song?"},
+    {"who": "biscuit", "text": "Is it about me?", "tilt": 12, "ears": "up"},
+    {"who": "mom", "text": "It's about bells.", "music": "jingle"},
+    {"who": "biscuit", "text": "Oh. Oh no. I have to sing.", "look": "side", "music": "jingle"},
+    {"who": "biscuit", "text": "Ahwooo. Ahwoooo!", "howl": true, "music": "jingle", "zoom": 1.25},
+    {"who": "mom", "text": "That was beautiful, baby."},
+    {"who": "biscuit", "text": "I know. I'm going on tour.", "look": "camera", "tail": "wag", "zoom": 1.2}
+   ]},
+  {"id": "s05", "name": "The Santa Cookies", "scene": "kitchen", "short_title": "My Puppy Found Santa's Cookies",
+   "lines": [
+    {"who": "mom", "text": "These cookies are for Santa. Not for puppies.", "prop": "cookies"},
+    {"who": "biscuit", "text": "Who's Santa?", "tilt": 12, "prop": "cookies"},
+    {"who": "mom", "text": "He brings presents to good boys.", "prop": "cookies"},
+    {"who": "biscuit", "text": "I'm a good boy. I'm the goodest boy.", "tail": "wag", "prop": "cookies"},
+    {"who": "biscuit", "text": "So technically...", "look": "side", "prop": "cookies"},
+    {"who": "mom", "text": "No.", "prop": "cookies"},
+    {"who": "biscuit", "text": "What if Santa wants to share?", "look": "camera", "tilt": -10, "prop": "cookies"},
+    {"who": "sfx", "sfx": "crunch", "dur": 1.0, "prop": "cookies_eaten"},
+    {"who": "biscuit", "text": "I only smelled them. With my mouth.", "prop": "cookies_eaten", "crumbs": true, "zoom": 1.3}
+   ]},
+  {"id": "s06", "name": "The Sky Is Broken", "scene": "snow", "short_title": "My Puppy Saw Snow for the First Time",
+   "lines": [
+    {"who": "biscuit", "text": "Mom! Something's wrong with the sky!", "look": "up", "ears": "down"},
+    {"who": "biscuit", "text": "It's falling. In little pieces.", "look": "up"},
+    {"who": "mom", "text": "That's snow, baby. It's okay."},
+    {"who": "biscuit", "text": "Is it dangerous?", "look": "camera", "ears": "down", "tilt": 8},
+    {"who": "mom", "text": "No. Try to catch one."},
+    {"who": "biscuit", "text": "It landed on my nose.", "look": "nose", "zoom": 1.3, "snowflake": true},
+    {"who": "biscuit", "text": "I love it. Make it do it again!", "look": "camera", "tail": "wag", "bounce": true}
+   ]},
+  {"id": "s07", "name": "Wrapping Practice", "scene": "living", "short_title": "My Puppy Tried to Wrap a Present",
+   "lines": [
+    {"who": "biscuit", "text": "Mom! Don't come in here!", "look": "camera", "ears": "up", "prop": "paper"},
+    {"who": "mom", "text": "What are you doing?", "prop": "paper"},
+    {"who": "biscuit", "text": "Nothing. Wrapping. I mean, nothing.", "look": "side", "prop": "paper"},
+    {"who": "mom", "text": "Biscuit, why are you wrapped in the paper?", "prop": "wrapped", "zoom": 1.2},
+    {"who": "biscuit", "text": "I was practicing. On myself.", "prop": "wrapped", "tilt": 10},
+    {"who": "biscuit", "text": "Okay, I'm stuck. Merry Christmas.", "prop": "wrapped", "look": "camera", "ears": "down", "zoom": 1.3}
+   ]},
+  {"id": "s08", "name": "Waiting for Santa", "scene": "night", "short_title": "My Puppy Stayed Up to Catch Santa",
+   "lines": [
+    {"who": "biscuit", "text": "Mom. It's Christmas Eve. I'm staying up to see Santa.", "look": "camera"},
+    {"who": "mom", "text": "It's really late, baby."},
+    {"who": "biscuit", "text": "I'm not tired. Look how big my eyes are.", "wide": true, "zoom": 1.25},
+    {"who": "biscuit", "text": "I'm gonna catch him. And ask about the cookies.", "look": "side"},
+    {"who": "biscuit", "text": "I'm just resting my eyes. Just my eyes.", "sleepy": 0.6},
+    {"who": "mom", "text": "Goodnight, Biscuit.", "whisper": true, "sleepy": 0.8},
+    {"who": "biscuit", "text": "Tell Santa I'm a good boy.", "sleepy": 1.0, "zoom": 1.3}
+   ]},
+  {"id": "s09", "name": "Christmas Morning", "scene": "morning", "short_title": "My Puppy's First Christmas Morning",
+   "lines": [
+    {"who": "biscuit", "text": "Mom! Mom! Wake up! It's Christmas!", "bounce": true, "tail": "wag", "ears": "up"},
+    {"who": "biscuit", "text": "There are boxes. So many boxes.", "look": "side", "tail": "wag"},
+    {"who": "mom", "text": "This one says Biscuit."},
+    {"who": "biscuit", "text": "That's me! I'm Biscuit!", "bounce": true, "tail": "wag", "zoom": 1.2},
+    {"who": "sfx", "sfx": "squeak", "dur": 1.0, "prop": "bone"},
+    {"who": "mom", "text": "It's a squeaky toy, just for you.", "prop": "bone"},
+    {"who": "biscuit", "text": "This is the best day of my whole life. All four months of it.", "prop": "bone", "look": "camera", "tail": "wag", "zoom": 1.25}
+   ]},
+  {"id": "s10", "name": "Biscuit's Present for Mom", "scene": "morning", "short_title": "My Puppy Gave Me His Favorite Toy for Christmas",
+   "lines": [
+    {"who": "biscuit", "text": "Okay, Mom. Your turn. Close your eyes.", "look": "camera"},
+    {"who": "mom", "text": "They're closed."},
+    {"who": "biscuit", "text": "Open them!", "prop": "gift", "bounce": true, "tail": "wag"},
+    {"who": "mom", "text": "Biscuit. That's your duck.", "prop": "duck"},
+    {"who": "biscuit", "text": "It's my best one. Nobody touches it. Not even Santa.", "prop": "duck", "ears": "down", "tilt": 8},
+    {"who": "mom", "text": "You're giving me your duck?", "prop": "duck"},
+    {"who": "biscuit", "text": "Because you're my favorite person.", "prop": "duck", "look": "camera", "zoom": 1.2},
+    {"who": "biscuit", "text": "Merry Christmas, Mom. I love you.", "prop": "duck", "look": "camera", "tail": "wag", "zoom": 1.35},
+    {"who": "mom", "text": "I love you too, buddy.", "prop": "duck", "whisper": true}
+   ]}
+ ]
+}
