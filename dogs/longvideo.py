@@ -21,6 +21,8 @@ from engine import P, lin, rad, text, tw, mix  # noqa: E402
 EP = os.path.abspath(sys.argv[1])
 BUILD = os.path.join(EP, 'build')
 S = json.load(open(os.path.join(EP, 'script.json')))
+META_PATH = os.path.join(EP, 'meta.json')
+M = json.load(open(META_PATH)) if os.path.exists(META_PATH) else {}
 TL = json.load(open(os.path.join(BUILD, 'timeline.json')))
 W, H = 1920, 1080
 CX0, CX1 = 656, 1264     # centre column (the 9:16 video, 608 wide)
@@ -102,7 +104,12 @@ def endcard(path):
     arr, s, c = surf()
     c.clear(skia.Color(14, 16, 28))
     c.drawRect(skia.Rect(0, 0, W, H), P(shader=rad(W / 2, H / 2, 900, ['#2a2f52', '#0e101c'])))
-    text(c, 'MERRY CHRISTMAS FROM BISCUIT', W / 2, 300, 72, 'black', '#ffd21f')
+    default_title = 'MERRY CHRISTMAS FROM BISCUIT' if 'christmas' in S.get('slug', '') else 'THANKS FOR WATCHING BISCUIT'
+    title = (M.get('endcard_title') or default_title).upper()
+    size = 72
+    while tw(title, size, 'black') > 1680 and size > 36:
+        size -= 4
+    text(c, title, W / 2, 300, size, 'black', '#ffd21f')
     text(c, 'Subscribe so you never miss his next story', W / 2, 380, 40, 'bold', '#ffffff')
     save_png(s, path)
 
@@ -121,8 +128,9 @@ def thumbnail(path):
     c.save()
     c.translate(560, -150)
     c.scale(0.78, 0.78)
+    use_santa = M.get('santa_hat', 'christmas' in S.get('slug', ''))
     st = dict(t=0, tilt=-8, mouth=0.35, blink=0, look=(0, 0), ear_l=-6, ear_r=-6, tail=12, breathe=0.5,
-              brow=1, eye_scale=1.1, head_fx=lambda cc: SC.santa_hat(cc, 0))
+              brow=1, eye_scale=1.1, head_fx=(lambda cc: SC.santa_hat(cc, 0)) if use_santa else None)
     pp.draw(c, st)
     c.restore()
     c.save()
@@ -131,8 +139,23 @@ def thumbnail(path):
     SC.duck(c, 0)
     c.restore()
     c.drawRect(skia.Rect(0, 0, 700, 720), P(shader=lin(0, 0, 700, 0, [('#0b0d16', 0.75), ('#0b0d16', 0)])))
-    text(c, 'HIS GIFT', 330, 300, 120, 'anton', '#ffffff', stroke=10, stroke_col='#111111')
-    text(c, 'FOR MOM', 330, 430, 120, 'anton', '#ffd21f', stroke=10, stroke_col='#111111')
+    default_words = ['HIS GIFT', 'FOR MOM'] if 'christmas' in S.get('slug', '') else ['TALKING', 'PUPPY']
+    words = M.get('thumbnail_words') or default_words
+    if isinstance(words, str):
+        parts = words.strip().split()
+        mid = max(1, len(parts) // 2)
+        words = [' '.join(parts[:mid]), ' '.join(parts[mid:])] if len(parts) > 1 else [words, '']
+    line1 = (words[0] if len(words) > 0 else default_words[0]).upper()
+    line2 = (words[1] if len(words) > 1 else '').upper()
+    sz1 = 120
+    while tw(line1, sz1, 'anton') > 580 and sz1 > 56:
+        sz1 -= 6
+    text(c, line1, 330, 300, sz1, 'anton', '#ffffff', stroke=10, stroke_col='#111111')
+    if line2:
+        sz2 = 120
+        while tw(line2, sz2, 'anton') > 580 and sz2 > 56:
+            sz2 -= 6
+        text(c, line2, 330, 430, sz2, 'anton', '#ffd21f', stroke=10, stroke_col='#111111')
     s.makeImageSnapshot().save(path, skia.kJPEG, 92)
 
 
@@ -173,7 +196,8 @@ def main():
     run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-t', '8', '-framerate', '30', '-i', ep,
          '-f', 'lavfi', '-t', '8', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a'] + enc + [out])
     parts.append(out)
-    chapters.append({'start': round(t, 2), 'name': 'Merry Christmas'})
+    end_ch = M.get('endcard_chapter') or ('Merry Christmas' if 'christmas' in S.get('slug', '') else 'Outro')
+    chapters.append({'start': round(t, 2), 'name': end_ch})
     lst = os.path.join(work, 'list.txt')
     open(lst, 'w').write(''.join("file '%s'\n" % p for p in parts))
     joined = os.path.join(work, 'joined.mp4')
@@ -184,11 +208,27 @@ def main():
     m = json.loads(p1.stderr[p1.stderr.rindex('{'):p1.stderr.rindex('}') + 1])
     af = ('loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true'
           % (m['input_i'], m['input_tp'], m['input_lra'], m['input_thresh'], m['target_offset']))
+    final_mp4 = os.path.join(BUILD, 'final.mp4')
     run(['ffmpeg', '-y', '-v', 'error', '-i', joined, '-af', af, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
-         '-ar', '48000', '-movflags', '+faststart', os.path.join(BUILD, 'final.mp4')])
+         '-ar', '48000', '-movflags', '+faststart', final_mp4])
+    # GitHub refuses files over 100 MB on the media branch: 2-pass re-encode if over 95 MB
+    LIMIT_MB = 95
+    size_mb = os.path.getsize(final_mp4) / 1e6
+    if size_mb > LIMIT_MB:
+        total_dur = max(t + 8.0, 1.0)
+        vk = max(800, int((LIMIT_MB - 4) * 8e6 / total_dur / 1000 - 192 - 16))
+        print('final.mp4 is %.1f MB (GitHub limit 100 MB): re-encoding at %d kb/s, 2-pass' % (size_mb, vk))
+        v2 = os.path.join(work, 'final_2pass.mp4')
+        plog = os.path.join(work, 'x264_2pass')
+        enc2 = ['-c:v', 'libx264', '-preset', 'veryfast', '-b:v', '%dk' % vk, '-pix_fmt', 'yuv420p', '-r', '30',
+                '-passlogfile', plog]
+        run(['ffmpeg', '-y', '-v', 'error', '-i', final_mp4] + enc2 + ['-pass', '1', '-an', '-f', 'mp4', os.devnull])
+        run(['ffmpeg', '-y', '-v', 'error', '-i', final_mp4] + enc2 + ['-pass', '2', '-c:a', 'copy',
+             '-movflags', '+faststart', v2])
+        os.replace(v2, final_mp4)
     json.dump(chapters, open(os.path.join(BUILD, 'chapters.json'), 'w'), indent=1)
     thumbnail(os.path.join(BUILD, 'thumbnail.jpg'))
-    print('final.mp4 %.1f s, %d chapters' % (t + 8, len(chapters)))
+    print('final.mp4 %.1f s (%.1f MB), %d chapters' % (t + 8, os.path.getsize(final_mp4) / 1e6, len(chapters)))
 
 
 if __name__ == '__main__':
