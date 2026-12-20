@@ -1,0 +1,532 @@
+{
+ "episode": 9,
+ "slug": "new-years-eve",
+ "series": "Biscuit",
+ "title": "My Puppy Tried to Stay Up For New Year's Eve (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "Midnight Mission",
+   "scene": "night",
+   "short_title": "My Puppy Tried to Stay Up Until Midnight",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Are we waiting for the magic clock today, Mom?",
+     "tilt": -5,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "We sure are, buddy. Can you stay awake?",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "I never sleep when snacks are coming.",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Midnight snacks aren't a thing for puppies.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "Then I will invent them right now.",
+     "tilt": 10,
+     "look": "side",
+     "zoom": 1.2
+    },
+    {
+     "sfx": "squeak",
+     "who": "sfx",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Operation Midnight Biscuit starts immediately!",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Party Hat",
+   "scene": "living",
+   "short_title": "My Puppy Wore a New Year's Party Hat",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Why is this tiny cone glued to my head?",
+     "tilt": -10,
+     "look": "up",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "It makes you look festive, sweet boy.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "It smells like glitter and cardboard.",
+     "ears": "down",
+     "look": "nose",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Do you want to take it off?",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "No. I am now a fancy wizard.",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "A wizard puppy?",
+     "zoom": 1.2
+    },
+    {
+     "who": "biscuit",
+     "text": "I cast a spell for extra treats.",
+     "tilt": 5,
+     "look": "camera",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "Loud Sky Popcorn",
+   "scene": "night",
+   "short_title": "My Puppy Heard New Year's Fireworks",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "What is that giant boom outside the window?",
+     "ears": "up",
+     "look": "side",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Those are fireworks, buddy.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "Is the sky making giant popcorn?",
+     "tilt": -8,
+     "look": "camera",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Not quite, but it's very loud.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "If it drops butter, I am ready.",
+     "ears": "down",
+     "look": "down",
+     "zoom": 1.2
+    },
+    {
+     "sfx": "crash",
+     "who": "sfx",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "That popcorn is entirely too loud!",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Resolution Time",
+   "scene": "living",
+   "short_title": "My Puppy Made a New Year's Resolution",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom says I need a resolution for the new year.",
+     "tilt": 5,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "What do you want to work on next year?",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "I will be a much gooder boy.",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You're already the best boy.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "Correct, but I will be bestest-plus.",
+     "tilt": -5,
+     "look": "side",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "What does that mean?",
+     "zoom": 1.2
+    },
+    {
+     "who": "biscuit",
+     "text": "Double treats for sitting nicely.",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Clock Watch",
+   "scene": "living",
+   "short_title": "My Puppy Watched the Clock All Night",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Why does this clock hand move so slowly?",
+     "tilt": -10,
+     "look": "up",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Time flies when you're having fun.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "Time is crawling like a very tired snail.",
+     "ears": "down",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "We still have a couple of hours left.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "That is like seven years in puppy minutes.",
+     "tilt": 8,
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "sfx": "squeak",
+     "who": "sfx",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "I am protesting with my squeaky toy.",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Noisemaker Confusion",
+   "scene": "living",
+   "short_title": "My Puppy Investigated a New Year's Noisemaker",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "What kind of snake paper is this?",
+     "tilt": -5,
+     "look": "nose",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "It's a noisemaker for midnight.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "Does it bark when you blow on it?",
+     "ears": "up",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Watch this.",
+     "zoom": 1.15
+    },
+    {
+     "sfx": "squeak",
+     "who": "sfx",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Hey! That paper tube stole my voice!",
+     "tilt": 12,
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand a barking rematch.",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "name": "Counting Down",
+   "scene": "living",
+   "short_title": "My Puppy Practiced the Midnight Countdown",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom says we have to count backwards.",
+     "tilt": -8,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Ready? Ten, nine, eight...",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "Seven! Six! Five cookies?",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Not yet, buddy.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "Four! Three! Two more seconds!",
+     "tilt": 5,
+     "look": "side",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Almost there!",
+     "zoom": 1.2
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws are ready for the new year!",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "name": "Heavy Eyelids",
+   "scene": "living",
+   "short_title": "My Puppy Got Sleepy Before Midnight",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Why are my eyelids made of lead bricks?",
+     "tilt": 10,
+     "look": "down",
+     "sleepy": 0.4,
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Because it's getting very late.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "I can stay up... I am a tough puppy...",
+     "ears": "down",
+     "sleepy": 0.6,
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You look pretty sleepy.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "I am just resting my eyes... blinking slow...",
+     "tilt": -5,
+     "look": "camera",
+     "sleepy": 0.8,
+     "zoom": 1.2
+    },
+    {
+     "sfx": "crunch",
+     "who": "sfx",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Was that the midnight bell?",
+     "ears": "up",
+     "sleepy": 0.5,
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "name": "Almost Midnight",
+   "scene": "living",
+   "short_title": "My Puppy Stayed Up Almost Until Midnight",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "What time is the big clock showing?",
+     "tilt": -6,
+     "look": "up",
+     "sleepy": 0.7,
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "It's eleven-fifty-eight, buddy.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "Two minutes... I can make it...",
+     "ears": "down",
+     "sleepy": 0.85,
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You did so great trying to stay up.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "Tell the new year... I said hello...",
+     "tilt": 12,
+     "look": "down",
+     "sleepy": 0.95,
+     "zoom": 1.2
+    },
+    {
+     "sfx": "squeak",
+     "who": "sfx",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... counting sheep instead...",
+     "ears": "down",
+     "sleepy": 1.0,
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "name": "Happy New Year",
+   "scene": "morning",
+   "short_title": "My Puppy Woke Up in the New Year",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Did I miss the loud sky popcorn?",
+     "ears": "up",
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "You fell asleep right at eleven-fifty-eight.",
+     "zoom": 1.1
+    },
+    {
+     "who": "biscuit",
+     "text": "Ah. I overslept into the future.",
+     "tilt": -5,
+     "look": "side",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Happy New Year, my sweet puppy.",
+     "zoom": 1.15
+    },
+    {
+     "who": "biscuit",
+     "text": "Does the new year include breakfast?",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Of course it does.",
+     "zoom": 1.2
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Let us begin!",
+     "ears": "up",
+     "tail": "wag",
+     "zoom": 1.25
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.92,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

@@ -1,11 +1,49 @@
 [
- {"slug": "biscuits-first-christmas", "status": "done", "episode": 8, "idea": "Biscuit's first Christmas: the tree, ornaments, a carol, Santa's cookies, first snow, a present for Mom."},
- {"slug": "new-years-eve", "status": "todo", "idea": "Biscuit stays up for New Year's Eve: fireworks are 'loud sky popcorn', resolutions (be a gooder boy), a party hat, midnight countdown, falls asleep at 11:58."},
- {"slug": "first-bath", "status": "todo", "idea": "Biscuit's first real bath: negotiating, bubbles, the towel 'tornado', the zoomies after, smelling 'like a flower now'."},
- {"slug": "first-vet-visit", "status": "todo", "idea": "Biscuit goes to the vet for a checkup (no needles shown): the scale, the treats, he thinks the vet is his biggest fan, the brave-boy sticker."},
- {"slug": "snow-day", "status": "todo", "idea": "A snow day at home: building a snow-dog, a snowball that disappears, boots he refuses to wear, warming up by the window."},
- {"slug": "valentines-day", "status": "todo", "idea": "Valentine's Day: Biscuit makes Mom a card (pawprints), learns what a crush is, the neighbor's cat, gives his heart-shaped toy."},
- {"slug": "first-walk-in-the-park", "status": "todo", "idea": "First walk in the park: squirrels are 'tree puppies', other dogs, a stick that is too big, a duck he wants to meet."},
- {"slug": "mom-works-from-home", "status": "todo", "idea": "Mom works from home: Biscuit joins the video call, guards the laptop, the important meeting, office snacks, 'employee of the month'."},
- {"slug": "grocery-day", "status": "todo", "idea": "Mom unpacks groceries: Biscuit inspects every bag, the crinkly bag, the vegetable he hates, the treat aisle report."}
+ {
+  "slug": "biscuits-first-christmas",
+  "status": "done",
+  "episode": 8,
+  "idea": "Biscuit's first Christmas: the tree, ornaments, a carol, Santa's cookies, first snow, a present for Mom."
+ },
+ {
+  "slug": "new-years-eve",
+  "status": "banked",
+  "idea": "Biscuit stays up for New Year's Eve: fireworks are 'loud sky popcorn', resolutions (be a gooder boy), a party hat, midnight countdown, falls asleep at 11:58.",
+  "episode": 9
+ },
+ {
+  "slug": "first-bath",
+  "status": "todo",
+  "idea": "Biscuit's first real bath: negotiating, bubbles, the towel 'tornado', the zoomies after, smelling 'like a flower now'."
+ },
+ {
+  "slug": "first-vet-visit",
+  "status": "todo",
+  "idea": "Biscuit goes to the vet for a checkup (no needles shown): the scale, the treats, he thinks the vet is his biggest fan, the brave-boy sticker."
+ },
+ {
+  "slug": "snow-day",
+  "status": "todo",
+  "idea": "A snow day at home: building a snow-dog, a snowball that disappears, boots he refuses to wear, warming up by the window."
+ },
+ {
+  "slug": "valentines-day",
+  "status": "todo",
+  "idea": "Valentine's Day: Biscuit makes Mom a card (pawprints), learns what a crush is, the neighbor's cat, gives his heart-shaped toy."
+ },
+ {
+  "slug": "first-walk-in-the-park",
+  "status": "todo",
+  "idea": "First walk in the park: squirrels are 'tree puppies', other dogs, a stick that is too big, a duck he wants to meet."
+ },
+ {
+  "slug": "mom-works-from-home",
+  "status": "todo",
+  "idea": "Mom works from home: Biscuit joins the video call, guards the laptop, the important meeting, office snacks, 'employee of the month'."
+ },
+ {
+  "slug": "grocery-day",
+  "status": "todo",
+  "idea": "Mom unpacks groceries: Biscuit inspects every bag, the crinkly bag, the vegetable he hates, the treat aisle report."
+ }
 ]
