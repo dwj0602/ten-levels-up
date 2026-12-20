@@ -362,6 +362,10 @@ def run_vision_qa(label, prompt, image_paths):
         temperature=0.1,
         save_dir=QA_DIR,
     )
+    if isinstance(res, list):   # Gemini sometimes wraps the object in a list
+        res = next((x for x in res if isinstance(x, dict)), {})
+    if not isinstance(res, dict):
+        res = {}
     passed = bool(res.get('pass'))
     issues = res.get('issues') or []
     print('[QA] %s -> %s | %s' % (label, 'PASS' if passed else 'FAIL', res.get('summary', '')), flush=True)
@@ -595,7 +599,14 @@ def main():
     pub_cmd = [sys.executable, 'dogs/publish.py', ep_dir, '--publish-at', 'auto']
     if args.dry_run:
         pub_cmd.append('--dry-run')
-        run(pub_cmd)
+        # publish.py ends a dry run with sys.exit('Dry run: nothing pushed.'), which exits with code 1,
+        # so check its message instead of the exit code.
+        print('+', ' '.join(pub_cmd), flush=True)
+        r = subprocess.run(pub_cmd, cwd=REPO, capture_output=True, text=True)
+        sys.stdout.write(r.stdout)
+        sys.stderr.write(r.stderr)
+        if 'Dry run: nothing pushed.' not in (r.stdout + r.stderr):
+            raise SystemExit('Dry-run publish failed (rc=%d).' % r.returncode)
         print('DRY RUN COMPLETE: Episode %d "%s" passed all visual & technical QA (nothing pushed).' % (next_ep, meta['title']), flush=True)
         return
 
