@@ -58,7 +58,9 @@ python3 dogs/longvideo.py $E                 # final.mp4, thumbnail.jpg, chapter
 ```
 Look hard at the stills and at 6 frames of 3 Shorts (`ffmpeg -ss T -i $E/build/short_s04.mp4 -frames:v 1 x.jpg`):
 props where they belong, captions readable and not overlapping, nothing cut off at the frame edge, the right room.
-Read `build/thumbnail.jpg`; change its words in `dogs/longvideo.py` thumbnail() to fit this episode (2-3 words that
+To save usage (Dec 20, 2026), read ~1024px JPEG q75 inspection copies instead of full-size images: run
+`python3 engine/qa_copies.py $E/build/stills/*.jpg x.jpg $E/build/thumbnail.jpg` and read the copies it prints
+(`$E/build/qa/`). Every check above still happens. Read `build/thumbnail.jpg` (its copy); change its words in `dogs/longvideo.py` thumbnail() to fit this episode (2-3 words that
 add to the title).
 
 ## 5. Publish
@@ -74,3 +76,6 @@ Episode number, title, when it goes public, runtime, and anything you were not h
 
 ## Automated builds (GitHub Actions + Gemini)
 Routine builds can run automatically via `.github/workflows/build-video.yml` and `dogs/build_episode.py` using Google Gemini (`GEMINI_API_KEY` secret) for scriptwriting and all visual QA checks. See `GEMINI_ACTIONS.md` for maintenance details.
+
+Gemini Vision looks at the same 1024px q75 inspection copies (`build/qa/`, kept as a workflow artifact). If any check
+fails, the workflow stops without publishing and opens a GitHub Issue (title starts `[auto-build]`) for Claude or Daniel.

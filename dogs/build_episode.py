@@ -17,7 +17,6 @@ import re
 import subprocess
 import sys
 
-from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -326,6 +325,9 @@ def extract_frame(video_path, sec, out_path, scale='540:-2'):
 
 def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=360):
     """Tile images into a labeled contact sheet JPG for Gemini Vision QA."""
+    # Imported here, not at the top, so Step 0 (--check-only) runs before setup.sh installs Pillow.
+    from PIL import Image, ImageDraw
+
     imgs = []
     for p in image_paths:
         im = Image.open(p).convert('RGB')
@@ -348,12 +350,17 @@ def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=360):
     return out_path
 
 
+# Downscaled inspection copies (1024px JPEG q75) land here; the workflow uploads them as an artifact.
+QA_DIR = None
+
+
 def run_vision_qa(label, prompt, image_paths):
     print('[QA] Inspecting %s (%d image(s)) with Gemini Vision...' % (label, len(image_paths)), flush=True)
     res = gemini_client.inspect_images_json(
         prompt + '\nReturn JSON: {"pass": true/false, "issues": ["..."], "summary": "one sentence"}',
         image_paths,
         temperature=0.1,
+        save_dir=QA_DIR,
     )
     passed = bool(res.get('pass'))
     issues = res.get('issues') or []
@@ -446,6 +453,8 @@ def main():
     next_ep = max(e['episode'] for e in episodes) + 1
     ep_dir = os.path.join(HERE, 'episodes', 'ep%02d-%s' % (next_ep, story['slug']))
     build_dir = os.path.join(ep_dir, 'build')
+    global QA_DIR
+    QA_DIR = os.path.join(build_dir, 'qa')
     qa_dir = os.path.join(build_dir, 'qa')
     os.makedirs(qa_dir, exist_ok=True)
     print('Building Episode %d (%s) -> %s' % (next_ep, story['slug'], ep_dir), flush=True)

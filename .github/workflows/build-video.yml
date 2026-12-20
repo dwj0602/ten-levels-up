@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # a failed build or failed visual QA opens an Issue instead of publishing
 
 concurrency:
   group: build-video
@@ -122,3 +123,18 @@ jobs:
           EP_TITLE=$(python3 -c 'import json; e=max(json.load(open("episodes.json")), key=lambda x:x["episode"]); print("Episode %d: %s" % (e["episode"], e["title"]))')
           git commit -m "$EP_TITLE (Gemini Actions)"
           git push origin HEAD:main
+
+      - name: Open a GitHub Issue when the build or visual QA fails (nothing is published)
+        if: failure() && steps.queue.outputs.should_build == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 .github/scripts/qa_issue_body.py > /tmp/issue.md || echo "Automated build failed: $RUN_URL" > /tmp/issue.md
+          TITLE="[auto-build] Build stopped before publishing ($(date -u +%Y-%m-%d))"
+          OPEN=$(gh issue list --state open --search 'in:title "[auto-build]"' --json number --jq '.[0].number // empty')
+          if [[ -n "$OPEN" ]]; then
+            gh issue comment "$OPEN" --body-file /tmp/issue.md
+          else
+            gh issue create --title "$TITLE" --body-file /tmp/issue.md
+          fi

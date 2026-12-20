@@ -27,6 +27,13 @@ This repo can build, visually inspect, and publish Biscuit episodes automaticall
    - In `--dry-run` mode, skips pushing to `media` and skips committing to `main`.
 
 ## Notes for Claude (long-term maintenance)
-- **Avoid double-builds:** Once this workflow is merged on `main`, pause the old Claude scheduled task (`Ten Levels Up video`) so only GitHub Actions builds routine episodes. Even if both run, Step 0's `QUEUED`/`WAITING` check prevents double-publishing.
+- **Avoid double-builds:** Once this workflow is merged on `main`, pause the old Claude scheduled task (`Ten Levels Up video`) so only GitHub Actions builds routine episodes. Step 0 does NOT prevent a double build: the Claude task and this workflow start at the same time, both see BUILD, and both would publish. Pause the Claude task before merging.
 - **Manual dry-run test:** Go to **Actions -> Build & Publish Biscuit Video (Gemini) -> Run workflow** with `dry_run: true` and `force: true`, then inspect the uploaded `visual-qa-*` artifact.
 - **Creative/code edits:** All visual rendering (`dogs/puppy.py`, `dogs/scenes.py`, `dogs/render.py`, `dogs/longvideo.py`) and prompts (`dogs/build_episode.py`) live in plain Python for easy Claude edits.
+
+## Dec 20, 2026 fixes
+- Step 0 no longer imports Pillow, so `--check-only` runs on the bare runner before `setup.sh` (every scheduled run crashed on `ModuleNotFoundError: PIL` before this).
+- Gemini Vision gets ~1024px JPEG (quality 75) inspection copies (`gemini_client.inspection_copy`, saved in `build/qa/` and uploaded with the artifact). Claude builds use `python3 engine/qa_copies.py IMAGE...` for the same copies.
+- A failed build or failed visual QA opens a GitHub Issue titled `[auto-build] ...` (or comments on the open one) instead of publishing.
+- `publish.py`: the token push URL used `rstrip('.git')`, which cut the repo name for inside-out and what-happens-when-you-quit; now `removesuffix('.git')`.
+- Captions: `captions.srt` is already on the `media` branch. Make's YouTube app has no captions module; uploading it automatically needs either Make's "Make an API Call" module calling `captions.insert` (needs the `youtube.force-ssl` scope, unverified on the current connection) or a YouTube OAuth refresh token as an Actions secret. Neither is set up; until then upload it in Studio > Subtitles.
