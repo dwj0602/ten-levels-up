@@ -362,6 +362,10 @@ def run_vision_qa(label, prompt, image_paths):
         temperature=0.1,
         save_dir=QA_DIR,
     )
+    if isinstance(res, list):   # Gemini sometimes wraps the object in a list
+        res = next((x for x in res if isinstance(x, dict)), {})
+    if not isinstance(res, dict):
+        res = {}
     passed = bool(res.get('pass'))
     issues = res.get('issues') or []
     print('[QA] %s -> %s | %s' % (label, 'PASS' if passed else 'FAIL', res.get('summary', '')), flush=True)
