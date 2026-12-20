@@ -1,0 +1,487 @@
+{
+ "episode": 11,
+ "slug": "first-vet-visit",
+ "series": "Biscuit",
+ "title": "Talking Puppy Goes to the Vet (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Mystery Room",
+   "scene": "living",
+   "short_title": "My Puppy Checked Out the Vet Office",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "This room smells like very important science.",
+     "tilt": 5,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's just the vet, buddy."
+    },
+    {
+     "who": "biscuit",
+     "text": "Science smells like old band-aids.",
+     "tilt": -5,
+     "look": "down",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "You're getting a checkup today."
+    },
+    {
+     "who": "biscuit",
+     "text": "I checked it. It has shiny floors.",
+     "tail": "wag",
+     "look": "camera"
+    },
+    {
+     "who": "mom",
+     "text": "Let's step on the scale."
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws are officially floating.",
+     "zoom": 1.2,
+     "look": "down",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Magic Scale",
+   "scene": "living",
+   "short_title": "My Puppy Thought the Scale Was a Game",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The floor is telling numbers on me.",
+     "tilt": -8,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Ten pounds of pure fluff."
+    },
+    {
+     "who": "biscuit",
+     "text": "I weigh one million cookies.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Not quite, mister."
+    },
+    {
+     "who": "biscuit",
+     "text": "Can I keep the numbers?",
+     "tilt": 10,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Time to meet the doctor."
+    },
+    {
+     "who": "biscuit",
+     "text": "I brought my best tail wag.",
+     "tail": "wag",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Big Fan",
+   "scene": "living",
+   "short_title": "My Puppy Met His Biggest Fan",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "A friendly human in a white coat!",
+     "tilt": 5,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "This is Dr. Sarah."
+    },
+    {
+     "who": "biscuit",
+     "text": "She has a clipboard. She must love my work.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "She's here to check your heartbeat."
+    },
+    {
+     "who": "biscuit",
+     "text": "My heart goes thump for treats.",
+     "look": "nose",
+     "zoom": 1.2
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Did my heart just squeak?",
+     "tilt": -10,
+     "look": "side"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Cold Circle",
+   "scene": "living",
+   "short_title": "My Puppy Felt the Stethoscope",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "That round metal piece is chilly.",
+     "tilt": -5,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Just listening to your lungs, sweetie."
+    },
+    {
+     "who": "biscuit",
+     "text": "My lungs are singing a song of snow.",
+     "tail": "wag",
+     "look": "camera"
+    },
+    {
+     "who": "mom",
+     "text": "Everything sounds great."
+    },
+    {
+     "who": "biscuit",
+     "text": "I passed the listening test!",
+     "tilt": 8,
+     "look": "up",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Good boy."
+    },
+    {
+     "who": "biscuit",
+     "text": "Now where is the prize department?",
+     "look": "side",
+     "ears": "up"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Ear Check",
+   "scene": "living",
+   "short_title": "My Puppy Got His Ears Checked",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Looking in my ear is my favorite hobby.",
+     "tilt": 12,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Hold still for one second."
+    },
+    {
+     "who": "biscuit",
+     "text": "I hear the sound of peanut butter.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "That's just your imagination."
+    },
+    {
+     "who": "biscuit",
+     "text": "My imagination is very loud today.",
+     "tilt": -6,
+     "look": "nose"
+    },
+    {
+     "who": "mom",
+     "text": "All clear in there."
+    },
+    {
+     "who": "biscuit",
+     "text": "No spiders found. Excellent.",
+     "look": "camera",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Teeth Inspection",
+   "scene": "living",
+   "short_title": "My Puppy Showed His Little Teeth",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "She wants to inspect my tiny shark teeth.",
+     "tilt": -8,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Say cheese, Biscuit."
+    },
+    {
+     "who": "biscuit",
+     "text": "Cheese is my favorite word.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "White and sparkly."
+    },
+    {
+     "who": "biscuit",
+     "text": "I brush them with my tongue every morning.",
+     "tilt": 5,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "Not quite, but nice try."
+    },
+    {
+     "who": "biscuit",
+     "text": "Do I get a golden star now?",
+     "look": "up",
+     "ears": "up"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "name": "The Treat Jar",
+   "scene": "living",
+   "short_title": "My Puppy Found the Treat Jar",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I smell the holy grail of snacks.",
+     "tilt": 7,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Look what the doctor has for you."
+    },
+    {
+     "who": "biscuit",
+     "text": "A jar of pure destiny.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "For being the bravest puppy."
+    },
+    {
+     "who": "biscuit",
+     "text": "I am brave. I fought the chilly circle.",
+     "tilt": -5,
+     "look": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Crunchy victory is the best victory.",
+     "tail": "wag",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "name": "The Badge of Honor",
+   "scene": "living",
+   "short_title": "My Puppy Got a Brave Boy Sticker",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "A shiny sticker on Mom's jacket!",
+     "tilt": -10,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It says Brave Boy."
+    },
+    {
+     "who": "biscuit",
+     "text": "Does this mean I run the clinic now?",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "No, you're still the patient."
+    },
+    {
+     "who": "biscuit",
+     "text": "I diagnose everyone with need for pets.",
+     "tilt": 6,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "Time to head home, doctor."
+    },
+    {
+     "who": "biscuit",
+     "text": "My medical career was brief but successful.",
+     "look": "camera",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "name": "Car Ride Review",
+   "scene": "living",
+   "short_title": "My Puppy Reviewed His Vet Visit",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The car seat is my throne again.",
+     "tilt": 5,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Are you glad it's over?"
+    },
+    {
+     "who": "biscuit",
+     "text": "I survived the science room.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You were so well behaved."
+    },
+    {
+     "who": "biscuit",
+     "text": "I deserve another treat for my resume.",
+     "tilt": -7,
+     "look": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Nice try, little guy."
+    },
+    {
+     "who": "biscuit",
+     "text": "It never hurts to ask the boss.",
+     "tail": "wag",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "name": "Home Sweet Home",
+   "scene": "living",
+   "short_title": "My Puppy Relaxed After His Big Day",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Back on the rug where I belong.",
+     "tilt": -5,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "What a big day for my little puppy."
+    },
+    {
+     "who": "biscuit",
+     "text": "Being healthy is exhausting work.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Time for a nice long nap."
+    },
+    {
+     "who": "biscuit",
+     "text": "Wake me up if cookies happen.",
+     "tilt": 8,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "Goodnight, my sweet boy."
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom.",
+     "tail": "wag",
+     "look": "camera",
+     "zoom": 1.3,
+     "bounce": true
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.92,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

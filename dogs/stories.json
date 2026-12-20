@@ -19,8 +19,9 @@
  },
  {
   "slug": "first-vet-visit",
-  "status": "todo",
-  "idea": "Biscuit goes to the vet for a checkup (no needles shown): the scale, the treats, he thinks the vet is his biggest fan, the brave-boy sticker."
+  "status": "banked",
+  "idea": "Biscuit goes to the vet for a checkup (no needles shown): the scale, the treats, he thinks the vet is his biggest fan, the brave-boy sticker.",
+  "episode": 11
  },
  {
   "slug": "snow-day",
