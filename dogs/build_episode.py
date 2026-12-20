@@ -22,6 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, 'engine'))
 
+import bank  # noqa: E402
 import gemini_client  # noqa: E402
 
 VALID_SCENES = {'living', 'night', 'morning', 'kitchen', 'snow'}
@@ -431,11 +432,39 @@ def technical_validate(ep_dir, script, meta):
         raise SystemExit('Technical validation failed (%d): %s' % (len(fails), '; '.join(fails)))
 
 
+def publish_from_bank(dry_run=False):
+    """Publish the oldest banked episode instead of building a new one (same slot, same Make hand-off)."""
+    entry = bank.oldest()
+    print('Publishing banked episode %d "%s" instead of building a new one.' % (entry['episode'], entry['title']), flush=True)
+    ep_dir = bank.withdraw(entry)
+    if dry_run:
+        r = subprocess.run([sys.executable, 'dogs/publish.py', ep_dir, '--publish-at', 'auto'] + ['--dry-run'], cwd=REPO, capture_output=True, text=True)
+        sys.stdout.write(r.stdout)
+        sys.stderr.write(r.stderr)
+        both = r.stdout + r.stderr
+        if 'Dry run: nothing pushed.' not in both and 'Make has not checked since' not in both:
+            raise SystemExit('Dry run of banked episode %d failed (rc=%d).' % (entry['episode'], r.returncode))
+        print('DRY RUN COMPLETE: banked episode %d "%s" unpacked and passed publish checks (nothing pushed, still banked).'
+              % (entry['episode'], entry['title']), flush=True)
+        return
+    run([sys.executable, 'dogs/publish.py', ep_dir, '--publish-at', 'auto'])
+    stories_path = os.path.join(HERE, 'stories.json')
+    stories = json.load(open(stories_path))
+    for s in stories:
+        if s['slug'] == entry['slug']:
+            s['status'] = 'done'
+            s['episode'] = entry['episode']
+    json.dump(stories, open(stories_path, 'w'), indent=1, ensure_ascii=False)
+    bank.remove(entry, extra_paths=['dogs/stories.json', 'episodes.json'])
+    print('DONE: banked episode %d "%s" published (%d left in the bank).' % (entry['episode'], entry['title'], len(bank.load())), flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check-only', action='store_true', help='Run Step 0 QUEUED/WAITING check and exit')
     ap.add_argument('--dry-run', action='store_true', help='Build + full visual QA + dry-run publish (no push)')
     ap.add_argument('--force', action='store_true', help='Bypass Step 0 QUEUED/WAITING check')
+    ap.add_argument('--bank', action='store_true', help='Build + full QA, then store the episode in the video bank (engine/bank.py) instead of publishing')
     ap.add_argument('--slug', default='', help='Build a specific story slug from dogs/stories.json')
     ap.add_argument('--jobs', type=int, default=4, help='Parallel render workers for dogs/render.py')
     args = ap.parse_args()
@@ -445,16 +474,19 @@ def main():
     print(msg, flush=True)
     if args.check_only:
         sys.exit(0)
-    if status != 'BUILD' and not args.force:
+    if status != 'BUILD' and not args.force and not args.bank:
         print('Nothing to do.', flush=True)
         sys.exit(0)
+    if (status == 'BUILD' or args.force) and not args.bank and bank.load():
+        publish_from_bank(dry_run=args.dry_run)   # a dry run checks the oldest banked episode without posting it
+        return
 
     # Step 1: Pick story & compute next episode number
     stories_path = os.path.join(HERE, 'stories.json')
     stories = replenish_stories_if_needed(stories_path)
     story = pick_story(stories, args.slug or None)
     episodes = json.load(open(os.path.join(REPO, 'episodes.json')))
-    next_ep = max(e['episode'] for e in episodes) + 1
+    next_ep = bank.next_episode(episodes)   # counts banked episodes too
     ep_dir = os.path.join(HERE, 'episodes', 'ep%02d-%s' % (next_ep, story['slug']))
     build_dir = os.path.join(ep_dir, 'build')
     global QA_DIR
@@ -594,6 +626,16 @@ def main():
 
     # Step 5: Technical validation
     technical_validate(ep_dir, script, meta)
+
+    # Step 6 (bank mode): store the finished episode; a scheduled run publishes it in its normal slot
+    if args.bank:
+        for s in stories:
+            if s['slug'] == story['slug']:
+                s['status'] = 'banked'
+                s['episode'] = next_ep
+        json.dump(stories, open(stories_path, 'w'), indent=1, ensure_ascii=False)
+        bank.deposit(ep_dir, next_ep, story['slug'], meta['title'], extra_paths=['dogs/stories.json'])
+        return
 
     # Step 6: Publish (or dry-run)
     pub_cmd = [sys.executable, 'dogs/publish.py', ep_dir, '--publish-at', 'auto']
