@@ -25,8 +25,9 @@
  },
  {
   "slug": "snow-day",
-  "status": "todo",
-  "idea": "A snow day at home: building a snow-dog, a snowball that disappears, boots he refuses to wear, warming up by the window."
+  "status": "banked",
+  "idea": "A snow day at home: building a snow-dog, a snowball that disappears, boots he refuses to wear, warming up by the window.",
+  "episode": 12
  },
  {
   "slug": "valentines-day",

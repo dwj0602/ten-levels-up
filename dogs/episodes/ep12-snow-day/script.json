@@ -1,0 +1,442 @@
+{
+ "episode": 12,
+ "slug": "snow-day",
+ "series": "Biscuit the Talking Puppy",
+ "title": "Talking Puppy Explores a Snow Day (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The White World",
+   "scene": "snow",
+   "short_title": "My Puppy Saw Snow For the First Time",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The ground is made of cold vanilla ice cream!",
+     "tilt": 5,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Not quite, buddy. That's pure snow.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am going to lick the whole yard.",
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "My tongue is now a frozen popsicle.",
+     "tilt": -10,
+     "look": "nose"
+    },
+    {
+     "who": "mom",
+     "text": "Told you so.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Boot Battle",
+   "scene": "morning",
+   "short_title": "My Puppy Refused to Wear Snow Boots",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "You put tiny yellow balloons on my feet.",
+     "tilt": 8,
+     "look": "down",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "They're boots to keep your paws warm.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws are protesting by refusing to move.",
+     "tail": "wag",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Look, I am a stiff little wooden horse.",
+     "tilt": -5,
+     "look": "side",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You look ridiculous.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The First Step",
+   "scene": "snow",
+   "short_title": "My Puppy Took His First Steps in Boots",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I am walking on the moon right now.",
+     "tilt": 10,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "High steppers!",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "One boot has decided to go to Narnia.",
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Gravity is acting very suspicious today.",
+     "tilt": -12,
+     "look": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Careful, clumsy.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Snow-Dog Twin",
+   "scene": "snow",
+   "short_title": "My Puppy Built a Twin Out of Snow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I made a white puppy just like me!",
+     "tilt": -5,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "He looks very handsome.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "He is not talking back to my barks.",
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "I think my snow brother is ignoring me.",
+     "tilt": 7,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "He's just shy, buddy.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Magic Snowball",
+   "scene": "snow",
+   "short_title": "My Puppy Lost a Magic Snowball",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I caught a round white ball in my teeth!",
+     "tilt": 6,
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Drop it nicely.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Where did my ball go? It vanished!",
+     "tail": "wag",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "My mouth just tasted magic and it's gone.",
+     "tilt": -8,
+     "look": "nose"
+    },
+    {
+     "who": "mom",
+     "text": "You ate it, silly.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Stick Search",
+   "scene": "snow",
+   "short_title": "My Puppy Hunted for Sticks in the Snow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Every good stick is hiding under the blanket.",
+     "tilt": -10,
+     "look": "down",
+     "prop": "stick",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Found one?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I found a giant branch for my collection.",
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "It is bigger than my entire body.",
+     "tilt": 9,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "Maybe leave that outside.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "name": "The Zoomie Track",
+   "scene": "snow",
+   "short_title": "My Puppy Made Race Tracks in the Snow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I am painting figure-eights with my paws!",
+     "tilt": 12,
+     "look": "camera",
+     "zoom": 1.35
+    },
+    {
+     "who": "mom",
+     "text": "Look at those fast zoomies!",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am faster than the cold wind!",
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Oops, I slid right into the porch step.",
+     "tilt": -15,
+     "look": "nose"
+    },
+    {
+     "who": "mom",
+     "text": "Brake failure?",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "name": "The Ice Beard",
+   "scene": "snow",
+   "short_title": "My Puppy Grew a Frosty Ice Beard",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, I am suddenly a wise wizard dog.",
+     "tilt": -6,
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You have icicles on your chin whiskers!",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Do I have magic spell powers now?",
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "I command all treats to appear instantly.",
+     "tilt": 8,
+     "look": "nose"
+    },
+    {
+     "who": "mom",
+     "text": "Nice try, wizard.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "name": "Melting Inside",
+   "scene": "living",
+   "short_title": "My Puppy Melted By the Warm Window",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "We have retreated to the warm fuzzy rug.",
+     "tilt": 5,
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Time to warm up those chilly toes.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am turning from a popsicle back to a puppy.",
+     "tail": "wag",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "My fur is a giant fuzzy golden cloud.",
+     "tilt": -7,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "So cozy.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "name": "Cozy Naptime",
+   "scene": "living",
+   "short_title": "My Puppy Shared a Sweet Snow Day Wrap-Up",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Outside was fun, but inside is for dreaming.",
+     "tilt": -8,
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Best snow day ever?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if we stay right here forever.",
+     "tail": "wag",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom.",
+     "tilt": 0,
+     "look": "camera"
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my sweet snow puppy.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.92,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
