@@ -13,8 +13,9 @@
  },
  {
   "slug": "first-bath",
-  "status": "todo",
-  "idea": "Biscuit's first real bath: negotiating, bubbles, the towel 'tornado', the zoomies after, smelling 'like a flower now'."
+  "status": "banked",
+  "idea": "Biscuit's first real bath: negotiating, bubbles, the towel 'tornado', the zoomies after, smelling 'like a flower now'.",
+  "episode": 10
  },
  {
   "slug": "first-vet-visit",

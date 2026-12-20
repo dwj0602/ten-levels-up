@@ -1,0 +1,484 @@
+{
+ "episode": 10,
+ "slug": "first-bath",
+ "series": "Biscuit",
+ "title": "Talking Puppy's First Bath (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Warning",
+   "scene": "morning",
+   "short_title": "My Puppy Found Out About Baths",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Why is the big water bowl inside the tiny room?",
+     "look": "camera",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "That's a bathtub, buddy. Time to get clean."
+    },
+    {
+     "who": "biscuit",
+     "text": "I am already clean. I licked my paw twice.",
+     "look": "side",
+     "ears": "down",
+     "tilt": 5
+    },
+    {
+     "who": "mom",
+     "text": "Not quite clean enough for the sofa, sweet boy."
+    },
+    {
+     "who": "biscuit",
+     "text": "The sofa is my rightful kingdom of dirt.",
+     "look": "camera",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "I brought my duck for moral support.",
+     "look": "down",
+     "prop": "duck"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Negotiation",
+   "scene": "morning",
+   "short_title": "My Puppy Negotiated His Bath",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "My paws refuse to cross this white porcelain line.",
+     "look": "down",
+     "ears": "down",
+     "zoom": 1.0
+    },
+    {
+     "who": "mom",
+     "text": "Up you go, little mud monster."
+    },
+    {
+     "who": "biscuit",
+     "text": "I accept payment in three treats and zero water.",
+     "look": "camera",
+     "tilt": -10
+    },
+    {
+     "who": "mom",
+     "text": "Best I can do is warm water and tummy rubs."
+    },
+    {
+     "who": "biscuit",
+     "text": "That is a terrible business offer, Mom.",
+     "look": "side",
+     "ears": "up",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "In we go!"
+    },
+    {
+     "who": "biscuit",
+     "text": "Betrayal is wet and surprisingly warm.",
+     "look": "camera",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Great Escape",
+   "scene": "morning",
+   "short_title": "My Puppy Tried to Escape the Tub",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I am climbing the slippery white mountain now!",
+     "look": "up",
+     "ears": "up",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Nowhere to climb, Houdini."
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws have zero traction. Send help.",
+     "look": "camera",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "Hold still while I get you wet."
+    },
+    {
+     "who": "biscuit",
+     "text": "The rain is coming from underneath me!",
+     "look": "down",
+     "zoom": 1.0
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Duck is drowning too. We share this fate.",
+     "look": "side",
+     "prop": "duck"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Bubble Beard",
+   "scene": "morning",
+   "short_title": "My Puppy Grew a Bubble Beard",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Why are fluffy clouds growing on my chin?",
+     "look": "down",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "You're a soapy polar bear now."
+    },
+    {
+     "who": "biscuit",
+     "text": "Can I eat the white fluffy mountains?",
+     "look": "camera",
+     "ears": "up",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "No eating the soap, silly boy."
+    },
+    {
+     "who": "biscuit",
+     "text": "My beard tastes like lavender disappointment.",
+     "look": "side",
+     "zoom": 1.25
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Duck has bubbles on his head too.",
+     "look": "down",
+     "prop": "duck"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Rinse Cycle",
+   "scene": "morning",
+   "short_title": "My Puppy Survived the Rinse",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The waterfall of doom has arrived.",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.0
+    },
+    {
+     "who": "mom",
+     "text": "Just rinsing off the soap, almost done."
+    },
+    {
+     "who": "biscuit",
+     "text": "I am melting into a smaller golden puddle.",
+     "look": "camera",
+     "tilt": 10
+    },
+    {
+     "who": "mom",
+     "text": "You're getting so clean and shiny."
+    },
+    {
+     "who": "biscuit",
+     "text": "I miss my mud. Mud gave me character.",
+     "look": "side",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Duck is equally traumatized.",
+     "look": "down",
+     "prop": "duck"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Towel Tornado",
+   "scene": "morning",
+   "short_title": "My Puppy Met the Towel Monster",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Freedom! Wait, what is this giant fluffy blanket?",
+     "look": "camera",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Time for a nice rubdown."
+    },
+    {
+     "who": "biscuit",
+     "text": "I am being attacked by a flying cotton cloud!",
+     "look": "side",
+     "ears": "up",
+     "tilt": -8
+    },
+    {
+     "who": "mom",
+     "text": "Dry off the little golden toes."
+    },
+    {
+     "who": "biscuit",
+     "text": "I will fight the towel with my teeth.",
+     "look": "camera",
+     "zoom": 1.0
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Towel has no bones, but I conquered it anyway.",
+     "look": "down"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "name": "The Wet Shake",
+   "scene": "morning",
+   "short_title": "My Puppy Shook Water Everywhere",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I must share my water with the entire room.",
+     "look": "camera",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, wait—not on the rug!"
+    },
+    {
+     "who": "biscuit",
+     "text": "Too late. Helicopter mode activated.",
+     "look": "side",
+     "ears": "down",
+     "tilt": 12
+    },
+    {
+     "who": "mom",
+     "text": "Well, the bathroom walls are soaked now."
+    },
+    {
+     "who": "biscuit",
+     "text": "Water droplets are my new decoration.",
+     "look": "camera",
+     "zoom": 1.0,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Duck is dry because I protected him.",
+     "look": "down",
+     "prop": "duck"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "name": "Post-Bath Zoomies",
+   "scene": "living",
+   "short_title": "My Puppy Got the Post-Bath Zoomies",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "My fur is light! I can fly now!",
+     "look": "up",
+     "ears": "up",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Look at those crazy zoomies."
+    },
+    {
+     "who": "biscuit",
+     "text": "I am a golden bullet with no brakes!",
+     "look": "camera",
+     "tilt": -10
+    },
+    {
+     "who": "mom",
+     "text": "Corner drift! Nice one."
+    },
+    {
+     "who": "biscuit",
+     "text": "The sofa is mine again, and it's spotless!",
+     "look": "side",
+     "zoom": 1.0,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crash",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "I meant to crash into the pillows.",
+     "look": "down"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "name": "Smelling Like a Flower",
+   "scene": "living",
+   "short_title": "My Puppy Smells Like a Flower Now",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, why does my nose smell weird?",
+     "look": "down",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Because you smell like fresh flowers now."
+    },
+    {
+     "who": "biscuit",
+     "text": "Am I a flower? Do bees want to pollinate me?",
+     "look": "camera",
+     "ears": "up",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "Please don't attract any bees, sweetie."
+    },
+    {
+     "who": "biscuit",
+     "text": "I would like to trade flowers for garbage smell.",
+     "look": "side",
+     "zoom": 1.2
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "biscuit",
+     "text": "Duck thinks I smell fancy too.",
+     "look": "down",
+     "prop": "duck"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "name": "Ready for More",
+   "scene": "living",
+   "short_title": "My Puppy's Bath Time Verdict",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "That was terrible and I never want to do it again.",
+     "look": "camera",
+     "zoom": 1.0
+    },
+    {
+     "who": "mom",
+     "text": "You survived your very first bath."
+    },
+    {
+     "who": "biscuit",
+     "text": "When is the next one? In five minutes?",
+     "look": "side",
+     "ears": "up",
+     "tilt": -5,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Oh, probably next week."
+    },
+    {
+     "who": "biscuit",
+     "text": "I will prepare by hiding under the bed.",
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Even when you use water.",
+     "look": "camera",
+     "ears": "down",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my squeaky clean puppy."
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.92,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
