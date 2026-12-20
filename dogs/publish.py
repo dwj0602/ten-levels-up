@@ -43,8 +43,14 @@ CH = json.load(open(os.path.join(BUILD, 'chapters.json')))
 NOW = dt.datetime.now(NY)
 
 
+def _safe_arg(a):
+    if 'x-access-token:' in a:
+        return REMOTE
+    return a
+
+
 def run(cmd):
-    print('+', ' '.join(cmd), flush=True)
+    print('+', ' '.join(_safe_arg(c) for c in cmd), flush=True)
     return subprocess.run(cmd, check=True)
 
 
@@ -88,7 +94,7 @@ for k, (seg, when) in enumerate(zip(S['segments'], times), 1):
                    'description': ('Part %d of %d of "%s": %s. A talking puppy and his mom. '
                                    'Animated and voiced with computer-generated voices. %s'
                                    % (k, len(S['segments']), S['series'], seg['name'], ' '.join(M.get('hashtags', [])[:3]))),
-                   'tags': ['shorts', 'talking puppy', 'talking dog', 'golden retriever puppy', 'christmas'],
+                   'tags': list(dict.fromkeys(['shorts', 'talking puppy', 'talking dog', 'golden retriever puppy'] + M.get('tags', [])[:6]))[:10],
                    'publish_at': when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ') if when else '',
                    'publish_at_local': when.strftime('%a %b %d %I:%M %p ET') if when else 'private'})
 
@@ -119,6 +125,12 @@ if live and int(live.get('episode', -1)) != info['episode'] and live.get('create
     if seen > NOW:
         sys.exit('Not publishing: episode %s on the media branch is not uploaded yet.' % live.get('episode'))
 
+# GitHub refuses files >= 100 MB on the media branch
+for check_path in [os.path.join(BUILD, 'final.mp4')] + [os.path.join(work, sh['file']) for sh in shorts]:
+    sz_mb = os.path.getsize(check_path) / 1e6
+    if sz_mb >= 99.0:
+        sys.exit('Not publishing: %s is %.1f MB (over 99 MB GitHub media-branch limit).' % (os.path.basename(check_path), sz_mb))
+
 json.dump(info, open(os.path.join(work, 'episode.json'), 'w'), indent=1, ensure_ascii=False)
 shutil.copy(os.path.join(BUILD, 'final.mp4'), os.path.join(work, 'episode.mp4'))
 shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(work, 'thumbnail.jpg'))
@@ -130,8 +142,12 @@ run(g + ['checkout', '-q', '--orphan', 'media'])
 run(g + ['-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com', 'add', '-A'])
 run(g + ['-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com', 'commit', '-qm',
          'Episode %d: %s' % (info['episode'], info['title'])])
+push_remote = REMOTE
+gh_token = os.environ.get('GITHUB_TOKEN', '').strip()
+if gh_token and REMOTE.startswith('https://'):
+    push_remote = 'https://x-access-token:%s@%s.git' % (gh_token, REMOTE[len('https://'):].rstrip('.git'))
 for attempt in range(3):
-    if subprocess.run(g + ['push', '-f', REMOTE, 'media:media']).returncode == 0:
+    if subprocess.run(g + ['push', '-f', push_remote, 'media:media']).returncode == 0:
         break
     time.sleep(20)
 else:

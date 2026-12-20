@@ -17,3 +17,4 @@ Rules for this repo:
 - Generated files go in `dogs/episodes/*/build/` (git-ignored). Never commit video, audio or model files to `main`.
 - The `media` branch holds only the latest episode and is force-pushed by `dogs/publish.py`. Make.com reads it.
 - Never put passwords, API keys or tokens in this public repo. No paid tools: everything is drawn and voiced locally.
+- Automated GitHub Actions + Gemini builds live in `.github/workflows/build-video.yml` and `dogs/build_episode.py` (see `GEMINI_ACTIONS.md`).

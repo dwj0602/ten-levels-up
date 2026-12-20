@@ -30,8 +30,10 @@ Content rules (YouTube's monetization rules depend on these):
   grapes or other foods that are bad for dogs shown as eaten).
 
 Writing rules:
-- Every segment works alone: line 1 is a hook a stranger understands with no context ("Mom. Why is there a tree in
-  the house?"), a small problem by line 3, a turn, and a last line that pays off (a joke or a warm beat). 6-10 lines.
+- Every segment works alone:
+  - **First 5-10 seconds (line 1):** open immediately on the hook/stakes a stranger understands with no context ("Mom. Why is there a tree in the house?"), skipping any slow setup.
+  - **Pacing:** add a visual or audio change every 15-20 seconds (every 2-3 lines: `zoom`, `tilt`, `look`, `bounce`, `ears`, `tail`, `prop`, or `sfx`) to hold retention.
+  - **Structure & bridge to long-form:** a small problem by line 3, a turn, and a last line that pays off or ends on a playful cliffhanger/tease pointing viewers to the full episode (Related video). 6-10 lines.
 - One through-line across the 10 segments (a day, a goal, a holiday), so the full video is a story.
 - Biscuit's voice: a 4-month-old who takes everything literally, sure of himself, sweet. Short lines (under 12
   words). Mom: warm, amused, short.
@@ -69,3 +71,6 @@ with `PUBLISHED`. Then commit the episode folder (script.json, meta.json), `epis
 
 ## 6. Final message
 Episode number, title, when it goes public, runtime, and anything you were not happy with.
+
+## Automated builds (GitHub Actions + Gemini)
+Routine builds can run automatically via `.github/workflows/build-video.yml` and `dogs/build_episode.py` using Google Gemini (`GEMINI_API_KEY` secret) for scriptwriting and all visual QA checks. See `GEMINI_ACTIONS.md` for maintenance details.
