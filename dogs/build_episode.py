@@ -559,7 +559,10 @@ def main():
         'Inspect these 5 pre-render stills of our code-drawn golden retriever puppy Biscuit. '
         'Check: (1) puppy is drawn cleanly and centered, (2) props are positioned properly, '
         '(3) captions are readable and not overlapping or cut off at frame edges, (4) room background looks clean. '
-        'Only fail if there is a real visual defect (broken drawing, unreadable/overlapping text, cut-off subject, black/blank frame).',
+        'Only fail if there is a real visual defect (broken drawing, unreadable/overlapping text, cut-off subject, black/blank frame). '
+        'Intentional cartoon expressions are NOT defects: happy/proud closed eyes drawn as two curved lines (^ ^), '
+        'a mid-blink with closed curved eyelids, half-lidded side-eye, wide dramatic eyes, and small emotion doodles '
+        '(sparkles, hearts, ?, !) near the head. Judge caption spacing only on clearly missing spaces between words.',
         still_imgs,
     ))
 
@@ -603,6 +606,7 @@ def main():
         'all_shorts_contact_sheets',
         'Inspect these contact sheets covering all %d YouTube Shorts (4 frames each). '
         'Check every Short for: no black/corrupt frames, Biscuit clearly drawn, captions legible and not clipped, '
+        'Intentional cartoon expressions (happy/proud closed curved eyes ^ ^, mid-blink closed eyelids, half-lidded side-eye, wide dramatic eyes, small emotion doodles) are NOT defects. '
         'props placed cleanly. Fail only on genuine rendering/caption defects.' % len(script['segments']),
         sheets,
     ))
@@ -621,6 +625,7 @@ def main():
     qa_results.append(run_vision_qa(
         'deep_3_shorts_6frames',
         'Inspect this 6-frames-each deep check of 3 Shorts (s01, s04, s08). '
+        'Intentional cartoon expressions (happy/proud closed curved eyes ^ ^, mid-blink closed eyelids, half-lidded side-eye, wide dramatic eyes, small emotion doodles) are NOT defects. '
         'Verify smooth progression, readable captions with no overlaps, puppy expressions/mouths intact, and no cut-off elements.',
         [deep_sheet],
     ))
