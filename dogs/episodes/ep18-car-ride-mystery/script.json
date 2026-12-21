@@ -1,0 +1,434 @@
+{
+ "episode": 18,
+ "slug": "car-ride-mystery",
+ "series": "Biscuit Says",
+ "title": "My Puppy Investigated Mom's Suspicious Car Keys (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Jingle of Destiny",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Audited My Car Keys",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Those jingling metal triangles are a direct threat.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "leash",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "We are just going for a little drive, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law Section Four! Key jingles require immediate destination disclosure!",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "It's a surprise. Get your little paws in gear.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A surprise? That is legal code for the dreaded thermometer place!",
+     "emotion": "side_eye",
+     "zoom": 1.1
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand a preliminary sniff of the center console right now.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Nice try, inspector. Car door is open.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This case is unsolved, but I am entering the vehicle under protest!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Street Sign Inspection",
+   "scene": "car",
+   "music_mood": "playful",
+   "short_title": "My Puppy Checked Every Street Sign",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Okay Mom, nose is out the cracked window. Air speed is optimal.",
+     "emotion": "excited",
+     "zoom": 1.12,
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Enjoying the breeze, little detective?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Quiet Mom! I am scanning the neighborhood scents for veterinary antiseptic.",
+     "emotion": "side_eye",
+     "zoom": 1.2,
+     "tilt": -8
+    },
+    {
+     "who": "biscuit",
+     "text": "If I smell rubbing alcohol on this corner, I am pressing the hazard lights.",
+     "emotion": "dramatic",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "There is zero antiseptic within a three-mile radius.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Wait. I smell grilled burgers two blocks east! Recalculate route immediately!",
+     "emotion": "proud",
+     "zoom": 1.22,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "We are not stopping for french fries, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A procedural error! You will hear from my paw-torney!",
+     "emotion": "dramatic",
+     "zoom": 1.18
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Terrifying Left Turn",
+   "scene": "car",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Panicked At A Left Turn",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Why did you signal left at Elm Street?!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "tilt": 12,
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Because it's a shortcut, silly.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is the exact turn we made before the temperature stick happened!",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "It is just a shortcut to somewhere wonderful.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Wonderful? Or needle-ful? My emotional support tennis ball is inadequate for this!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I am officially launching emergency backseat panic gymnastics!",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "bounce": true,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Buckle up, dramatic potato. Look out the front window.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Opening eyes now. Preparing for the absolute worst-case scenario.",
+     "emotion": "side_eye",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Green Grass Scent",
+   "scene": "car",
+   "music_mood": "playful",
+   "short_title": "My Puppy Caught The Park Scent",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Hold on. The air particles are changing density...",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Wait a second. Is that... damp mulch and old tennis ball fuzz?",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Take a deep breath and tell me what you smell.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I smell squirrels! I smell freedom! I smell un-leashed territory!",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Ding ding ding! Case closed, Mr. Detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The vet theory has been officially thrown out of court!",
+     "emotion": "happy",
+     "zoom": 1.18,
+     "tail": "wag"
+    },
+    {
+     "who": "biscuit",
+     "text": "Quick, lower my window another two inches for maximum intake!",
+     "emotion": "excited",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "Prepare your paws, we are pulling in right now.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Sunny Park Reveal",
+   "scene": "park",
+   "music_mood": "playful",
+   "short_title": "My Puppy Lost His Mind At The Park",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "MOM! THE SACRED GROUNDS! IT IS THE PARK!",
+     "emotion": "zoomies",
+     "zoom": 1.32,
+     "bounce": true,
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Who is the best boy for enduring the mystery drive?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I take back every legal accusation against your driving choices!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "stick"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Look at all those dandelion victims waiting to be conquered!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Ready to run off all that courtroom drama?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Release the leash immediately! Every second counts in dog years!",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Go wild, my little legal eagle.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Squirrels of the world, beware! Biscuit is on the scene!",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Greatest Co-Pilot",
+   "scene": "park",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Made Me Promise More Park Trips",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Phew. Running is exhausting work after a stressful investigation.",
+     "emotion": "sleepy",
+     "zoom": 1.12,
+     "sleepy": 0.5,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Come sit on the grass with me, sweet boy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if my reward for being right includes belly scratches.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.2,
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You get all the scratches in the universe.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Acceptable settlement. Next time, let's skip the vet suspicion entirely.",
+     "emotion": "side_eye",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Deal. Park trips only from now on.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are the best chauffeur in the whole wide world.",
+     "emotion": "heartwarming",
+     "zoom": 1.28,
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my favorite little detective.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
