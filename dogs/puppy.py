@@ -439,6 +439,21 @@ class Puppy:
         elif emo == 'puppy_eyes':
             ly = -0.25
 
+        # Fully closed eyes (blink peak / deep sleepy): draw a soft closed eyelid curve instead of
+        # leaving the dark eye rim as an empty outlined circle.
+        if bl >= 0.7:
+            for side, (ex, ey) in ((-1, EYE_L), (1, EYE_R)):
+                s = skia.Path()
+                s.moveTo(ex - 34, ey - 4)
+                s.quadTo(ex, ey + 18, ex + 34, ey - 4)
+                c.drawPath(s, P('#3a200e', 0.35, stroke=12, blur=3))
+                c.drawPath(s, P('#1c0f07', 0.95, stroke=7))
+                for k in (-1, 0, 1):   # tiny lashes on the closed lid
+                    lx0 = ex + k * 16
+                    ly0 = ey + 8 - abs(k) * 4
+                    c.drawLine(lx0, ly0, lx0 + k * 5, ly0 + 11, P('#1c0f07', 0.8, stroke=3))
+            return
+
         for side, (ex, ey) in ((-1, EYE_L), (1, EYE_R)):
             es = st.get('eye_scale', 1.0)
             if emo == 'puppy_eyes':
