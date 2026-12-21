@@ -1,0 +1,477 @@
+{
+ "episode": 17,
+ "slug": "mom-works-from-home",
+ "series": "Biscuit Says",
+ "title": "My Puppy Appointed Himself CEO of My Home Office",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Assistant Arrival",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Insisted On Being My Office Assistant",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, your official human supervisor has arrived for work!",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "prop": "laptop",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oh really? And what are your qualifications, little guy?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I excel at keyboard warming and extreme morale boosting!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "prop": "laptop",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "The salary is strictly unpaid belly rubs and kibble.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That violates union guidelines under Furry Labor Law!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": 10
+    },
+    {
+     "who": "mom",
+     "text": "Take it or leave it, junior executive.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I accept, but only with full dental and afternoon treats!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "mom",
+     "text": "Deal. Now let's open up that spreadsheet.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Video Call Hijack",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Hijacked My Important Work Zoom Call",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, your glowing rectangle is talking to strangers again!",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "prop": "laptop"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, stay down, I'm on a client meeting!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Hello humans! As Vice President of Paws, quarterly revenue is belly rubs!",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "prop": "laptop",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oh no, everyone loves him instantly.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "They are saying aww in the chat box, Mom! I'm closing the deal!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "laptop"
+    },
+    {
+     "who": "mom",
+     "text": "You just interrupted our biggest marketing pitch.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Marketing requires cuteness synergy. I am standard industry practice!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "tilt": -8
+    },
+    {
+     "who": "mom",
+     "text": "Fine, you can sign off the next memo with a paw print.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Excellent. We just closed a major client in record time!",
+     "emotion": "happy",
+     "zoom": 1.2,
+     "prop": "laptop"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Mug and Snack Audit",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Audited My Coffee Mug and Snacks",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Time for a mandatory safety inspection of your desk snacks, Mom.",
+     "emotion": "side_eye",
+     "zoom": 1.15,
+     "prop": "coffee_mug"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Leave my coffee mug alone, it's strictly caffeinated for adults.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I detect zero chicken or cheese molecules in this brown liquid.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "coffee_mug"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Because it's coffee! You cannot drink coffee.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then what is the legal purpose of keeping this ceramic cylinder?",
+     "emotion": "confused",
+     "zoom": 1.25,
+     "tilt": 12
+    },
+    {
+     "who": "mom",
+     "text": "It keeps me awake so I can buy your expensive kibble.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Acceptable justification. Proceed with your bean juice consumption.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "prop": "coffee_mug"
+    },
+    {
+     "who": "mom",
+     "text": "Thank you for the official office clearance, inspector.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "You are welcome. Now let us inspect the cookie drawer.",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "prop": "cookies",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Under Desk Footrest Duty",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Napped Dramatically On My Feet",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "My assistant duties are exhausting. I require a heavy footrest nap.",
+     "emotion": "sleepy",
+     "zoom": 1.15,
+     "prop": "blanket",
+     "sleepy": 0.9
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Right across my slippers? How am I supposed to walk?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Walking is prohibited while the Chief Dog is anchoring your ankles.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "blanket"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "My circulation has officially left the chat room.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Sacrifices must be made for remote work synergy, Mom.",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "sleepy": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "You look entirely too comfortable down there.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Foot warmth is my primary constitutional obligation.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "prop": "blanket",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Well, I guess I'm stuck at this desk forever now.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Correct. Do not even think about standing up without a snack.",
+     "emotion": "sleepy",
+     "zoom": 1.18,
+     "sleepy": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Missing Treats Grievance",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Demanded Employee of the Month Treats",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Attention Mom! My shift is over and my treat bowl is tragic.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You got three treats already during my conference call!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That was breakfast! This is overtime hazard pay!",
+     "emotion": "excited",
+     "zoom": 1.24,
+     "prop": "treat_bag",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You are the worst negotiator in corporate history.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am the cutest negotiator, which legally outweighs all evidence!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "tilt": -10
+    },
+    {
+     "who": "mom",
+     "text": "Fine, one extra crunchy biscuit for the hard worker.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Employee of the Month status has finally been achieved!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Don't choke on your success, little buddy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Success tastes remarkably like chicken liver and glory.",
+     "emotion": "happy",
+     "zoom": 1.25,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Ultimate Home Office Wrap",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Made Me Promise to Always Work From Home",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The workday is finished, Mom. Time to close the glowing rectangle.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "prop": "laptop",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "What a day. Are you going to rehire me tomorrow?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if you promise infinite belly rubs and zero leaving shoes.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "heart_card"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Deal. I'll always be right here in our home office.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Good choice, because remote work is strictly mandatory for us.",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You really are the best little coworker in the world.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Now let us resume napping on the couch!",
+     "emotion": "heartwarming",
+     "zoom": 1.32,
+     "prop": "blanket",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Couch duty it is, my little CEO.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Meeting adjourned! Bring the blanket!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "prop": "blanket",
+     "tail": "wag"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
