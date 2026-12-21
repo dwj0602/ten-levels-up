@@ -76,6 +76,7 @@ if publish_at and publish_at < NOW + dt.timedelta(hours=1):
 
 desc = M['description'].strip() + '\n\n' + M.get('comment_prompt', '') + '\n\nCHAPTERS\n' + \
     '\n'.join('%s %s' % (fmt(c['start']), c['name']) for c in CH)
+desc += '\n\nMore Biscuit: https://linktr.ee/biscuitsayspuppy'
 desc += '\n\n' + ' '.join(M.get('hashtags', []))
 desc += '\n\nAnimated and voiced with computer-generated voices.'
 desc = desc.replace('<', '').replace('>', '')[:4900]
@@ -92,6 +93,7 @@ for k, (seg, when) in enumerate(zip(S['segments'], times), 1):
     title = '%s | %s Pt %d #shorts' % (seg['short_title'], S['series'], k)
     shorts.append({'file': f, 'segment': seg['id'], 'title': title[:100].replace('<', '').replace('>', ''),
                    'description': ('Part %d of %d of "%s": %s. A talking puppy and his mom. '
+                                   'More Biscuit: https://linktr.ee/biscuitsayspuppy '
                                    'Animated and voiced with computer-generated voices. %s'
                                    % (k, len(S['segments']), S['series'], seg['name'], ' '.join(M.get('hashtags', [])[:3]))),
                    'tags': list(dict.fromkeys(['shorts', 'talking puppy', 'talking dog', 'golden retriever puppy'] + M.get('tags', [])[:6]))[:10],

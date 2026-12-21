@@ -203,11 +203,14 @@ def caption(c, seg, t):
             break
     mom = sp['who'] == 'mom'
     size = 56 if mom else 86
-    # chunks of up to 4 words
+    # chunks of up to 3-4 words, capping total chars so long words stay large and well-spaced
     chunks, ch = [], []
     for i, w in enumerate(words):
+        if ch and (len(ch) >= 4 or (len(ch) >= 2 and sum(len(words[k]) for k in ch) + len(ch) + len(w) > 18)):
+            chunks.append(ch)
+            ch = []
         ch.append(i)
-        if len(ch) == 4 or (w.endswith(('.', '?', '!', ',')) and len(ch) >= 2):
+        if w.endswith(('.', '?', '!', ',')) and len(ch) >= 2:
             chunks.append(ch)
             ch = []
     if ch:
@@ -226,29 +229,35 @@ def caption(c, seg, t):
         text(c, label, 540, y - size - 16, 32, 'black', '#ffb3c7')
         text(c, line_s, 540, y, size, 'black', '#ffffff')
         return
-    gap = size * 0.42   # wide enough that the thick black outlines never make words look joined
-    widths = [tw(w, size, 'black') for w in ws]
-    total = sum(widths) + gap * (len(ws) - 1)
+    # reserve space for the active word's bouncy pop scale so neighbouring words & outlines can never touch
+    pop = 0.12 * math.sin(math.pi * min(1.0, word_p * 2.2))
+    scs = [1.0 + pop if i == cur else 1.0 for i in chunk]
+    raw_widths = [tw(w, size, 'black') for w in ws]
+    eff_widths = [rw * sc for rw, sc in zip(raw_widths, scs)]
+    gap = size * 0.46
+    total = sum(eff_widths) + gap * (len(ws) - 1)
     if total > VW - 96:
         k = (VW - 96) / total
         size *= k
-        widths = [w * k for w in widths]
+        raw_widths = [rw * k for rw in raw_widths]
+        eff_widths = [ew * k for ew in eff_widths]
         gap *= k
         total = VW - 96
+    stroke_w = max(8.0, round(15.0 * (size / 86.0), 1))
     x = 540 - total / 2
     for j, (i, w) in enumerate(zip(chunk, ws)):
         active = i == cur
         colr = '#ffd21f' if active else '#ffffff'
-        # bouncy pop scale on the active word!
-        sc = (1.0 + 0.13 * math.sin(math.pi * min(1.0, word_p * 2.2))) if active else 1.0
-        cx_w = x + widths[j] / 2
+        sc = scs[j]
+        cx_w = x + eff_widths[j] / 2
+        draw_x = cx_w - raw_widths[j] / 2
         c.save()
         c.translate(cx_w, y - size * 0.35)
         c.scale(sc, sc)
         c.translate(-cx_w, -(y - size * 0.35))
-        text(c, w, x, y, size, 'black', colr, align='left', stroke=15, stroke_col='#18100a')
+        text(c, w, draw_x, y, size, 'black', colr, align='left', stroke=stroke_w, stroke_col='#18100a')
         c.restore()
-        x += widths[j] + gap
+        x += eff_widths[j] + gap
 
 
 def title_card(c, seg, t):

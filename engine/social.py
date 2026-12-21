@@ -60,7 +60,7 @@ def instagram_caption(title, episode_title='', extra_hashtags=None):
 def facebook_caption(title, handle, extra_hashtags=None):
     hook = _clean_title(title)
     tags = ' '.join(_niche_hashtags(extra_hashtags, 3))
-    return ('%s 🐶💛\n\nBiscuit and Mom strike again! Does your dog do this too? Tell us below!\n\n%s'
+    return ('%s 🐶💛\n\nBiscuit and Mom strike again! Does your dog do this too? Tell us below!\n\nMore Biscuit: https://linktr.ee/biscuitsayspuppy\n\n%s'
             % (hook, tags)).strip()[:CAPTION_MAX]
 
 
@@ -73,7 +73,7 @@ def tiktok_caption(title, extra_hashtags=None):
 def x_caption(title, extra_hashtags=None):
     hook = _clean_title(title)
     tags = ' '.join(_niche_hashtags(extra_hashtags, 2))
-    text = '%s 🐶 %s' % (hook, tags)
+    text = '%s 🐶 https://linktr.ee/biscuitsayspuppy %s' % (hook, tags)
     return text.strip()[:240]
 
 
@@ -88,18 +88,21 @@ def reel_metadata():
     }
 
 
-def entry(episode, k, file, sh, handle, hashtags, episode_title=''):
+def entry(episode, k, file, sh, handle, hashtags, episode_title='', raw=''):
+    cover = file.replace('.mp4', '_cover.jpg')
     e = {
         'episode': episode,
         'k': k,
         'file': file,
+        'mp4_url': (raw.rstrip('/') + '/' + file) if raw else file,
         'post_at': sh['publish_at'],
         'title': sh['title'].replace(' #shorts', '').strip(),
         'caption_instagram': instagram_caption(sh['title'], episode_title, hashtags),
         'caption_facebook': facebook_caption(sh['title'], handle, hashtags),
         'caption_tiktok': tiktok_caption(sh['title'], hashtags),
         'caption_x': x_caption(sh['title'], hashtags),
-        'cover': file.replace('.mp4', '_cover.jpg'),
+        'cover': cover,
+        'cover_url': (raw.rstrip('/') + '/' + cover) if (raw and cover) else cover,
         'key': 'ep%d-short%d' % (episode, k),
     }
     e.update(reel_metadata())
@@ -120,7 +123,7 @@ def _upgrade_carried(e, handle):
 
 def build(info, shorts, raw, handle, hashtags, tmpdir):
     ep_title = info.get('title', '')
-    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title)
+    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title, raw=raw)
            for k, sh in enumerate(shorts, 1) if sh.get('publish_at')]
     try:
         prev = json.loads(urllib.request.urlopen(raw + '/social.json?nocache=%d' % time.time(), timeout=30).read())
@@ -149,6 +152,7 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
                 cover = ''
         else:
             cover = ''
-        out.append(_upgrade_carried(dict(e, file=name, cover=cover), handle))
+        carried = dict(e, file=name, cover=cover, mp4_url=raw.rstrip('/') + '/' + name, cover_url=(raw.rstrip('/') + '/' + cover) if cover else '')
+        out.append(_upgrade_carried(carried, handle))
     out.sort(key=lambda e: e['post_at'])
     return out
