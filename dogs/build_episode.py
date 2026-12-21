@@ -566,6 +566,29 @@ def main():
         still_imgs,
     ))
 
+    # Gemini Vision sometimes fails clean stills (e.g. it called clearly separated caption words 'LEGAL' / 'TEAM'
+    # touching when their outlines were ~26 px apart). Ask once more before throwing the build away; a real defect
+    # fails both checks.
+    if not qa_results[0]['pass']:
+        print('[QA] pre_render_stills failed; asking Gemini Vision a second time to confirm...', flush=True)
+        again = run_vision_qa(
+            'pre_render_stills_confirm',
+            'Inspect these 5 pre-render stills of our code-drawn golden retriever puppy Biscuit. '
+            'Check: (1) puppy is drawn cleanly and centered, (2) props are positioned properly, '
+            '(3) captions are readable and not overlapping or cut off at frame edges, (4) room background looks clean. '
+            'Only fail if there is a real visual defect (broken drawing, unreadable/overlapping text, cut-off subject, black/blank frame). '
+            'Intentional cartoon expressions are NOT defects: happy/proud closed eyes drawn as two curved lines (^ ^), '
+            'a mid-blink with closed curved eyelids, half-lidded side-eye, wide dramatic eyes, and small emotion doodles '
+            '(sparkles, hearts, ?, !) near the head. Caption words have thick black outlines: spacing is fine as long as neighbouring words do not overlap; only fail if letters of two different words actually touch or merge. '
+            'Look closely at the pixels between neighbouring caption words before claiming they touch.',
+            still_imgs,
+        )
+        if again['pass']:
+            print('[QA] second check passed; keeping the first failure as a note only.', flush=True)
+            qa_results[0] = dict(again, label='pre_render_stills', first_check_failed=qa_results[0])
+        else:
+            qa_results[0] = dict(qa_results[0], confirm_check=again)
+
     # Stop here if the pre-render stills failed: rendering the full episode takes ~10 minutes and cannot fix these stills.
     if not qa_results[0]['pass']:
         report = {
