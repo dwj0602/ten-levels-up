@@ -718,3 +718,12 @@ def main():
     # Mark story done in dogs/stories.json
     for s in stories:
         if s['slug'] == story['slug']:
+            s['status'] = 'done'
+            s['episode'] = next_ep
+            break
+    json.dump(stories, open(stories_path, 'w'), indent=1, ensure_ascii=False)
+    print('DONE: Episode %d "%s" published to media branch and stories.json updated.' % (next_ep, meta['title']), flush=True)
+
+
+if __name__ == '__main__':
+    main()
