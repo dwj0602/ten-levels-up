@@ -1,0 +1,521 @@
+{
+ "episode": 15,
+ "slug": "moms-glowing-rectangle",
+ "series": "Biscuit Says",
+ "title": "My Puppy Enforced Puppy Law Against Mom's Phone",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Glowing Rectangle",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Investigated Mom's Glowing Rectangle",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Why is your hand holding a tiny sun?",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "prop": "phone",
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It's just my phone, buddy.",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "Under Puppy Law, glowing rectangles are illegal attention thieves!",
+     "emotion": "confused",
+     "zoom": 1.05,
+     "prop": "phone",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Are they really?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Yes! They emit cold, lifeless vibes instead of warm ear scratches.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": -8
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Aha! It sings its evil song again!",
+     "emotion": "excited",
+     "zoom": 1.12,
+     "prop": "phone",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "That's just a text message.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Texts cannot scratch my itchy spot, Mom. Only you can.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.2,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Fair point.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Prepare for nose-poke interrogation!",
+     "emotion": "proud",
+     "zoom": 1.3,
+     "prop": "phone",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Nose Poke",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Tried to Poke the Screen",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating covert nose probe on the glass surface.",
+     "zoom": 1.15,
+     "prop": "phone",
+     "tilt": 3
+    },
+    {
+     "who": "mom",
+     "text": "Hey, watch your cold nose.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Boop! The glass is unresponsive to legal requests for cheese!",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "prop": "phone",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It doesn't dispense cheese, Biscuit.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then what is its purpose on this green earth?",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Wait... I smell digital treats coming from inside the screen!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "prop": "phone",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You're smelling nothing.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My sniffer is never wrong, Mom. Open the glass doors!",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Nice try.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand an immediate audit of whatever is hiding in there.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "tilt": 4
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Ultimate Betrayal",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Caught Me Watching Other Dogs",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Let me inspect your browser history at once.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "phone",
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "No peeking at my screen!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Gasp! Are those... other golden retriever puppies?!",
+     "emotion": "dramatic",
+     "zoom": 1.32,
+     "prop": "phone",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "They're just cute videos, sweetie.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This is high treason against your number one boy!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": 10,
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Can a virtual puppy high-five you? No! Can they chew your slippers?",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Only you do that.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Exactly! I am irreplaceable local talent, Mom!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You really are.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then put the imposter puppies away immediately.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28,
+     "ears": "down"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Cuteness Protest",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Staged a Cuteness Protest",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Since you refuse to listen, I am initiating a sit-in strike.",
+     "emotion": "dramatic",
+     "zoom": 1.1,
+     "tilt": -4,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "A sit-in on my lap?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Right across your phone arm so you cannot type nonsense!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "phone",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Activating maximum gravitational puppy weight.",
+     "emotion": "sleepy",
+     "zoom": 1.15,
+     "sleepy": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "You're getting heavy, little guy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is the sound of absolute victory under Puppy Law.",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "Is that so?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My chin is resting on your wrist. Resistance is futile.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Look into my big brown eyes and repent for scrolling!",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Okay, okay, you win.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Selfie Photobomb",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Photobombed Mom's Selfie",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Oh, you are lifting the glowing rectangle for a picture?",
+     "emotion": "confused",
+     "zoom": 1.12,
+     "prop": "phone",
+     "tilt": 3
+    },
+    {
+     "who": "mom",
+     "text": "Just trying to take a quick selfie.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Not without the official Chief Handsome Officer!",
+     "emotion": "excited",
+     "zoom": 1.28,
+     "prop": "phone",
+     "bounce": true,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Quick, tilt my best side toward the camera lens!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "You're hogging the whole frame, Biscuit.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Good! The frame was too small for my majestic ears anyway.",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Say cheese! Well, actually, give me cheese.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.18,
+     "prop": "cheese",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "No cheese for the camera model just yet.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A scandalous photobomb rejection! I shall appeal!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "Alright, let's wrap this up.",
+     "look": "down"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Belly Rub Victory",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Got Belly Rubs and Put the Phone Away",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mission accomplished: the glowing rectangle is finally facedown.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "prop": "phone",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "It's resting screen-down just for you.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "As required by section nine of the Puppy Law codex.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "tilt": -4,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Now, the penalty for digital distraction is mandatory belly rubs.",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Is that the final verdict?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The absolute final verdict, delivered with maximum fluff.",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Come here, you little lawyer.",
+     "look": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Ohhh yes, right there on the warm spot.",
+     "emotion": "sleepy",
+     "zoom": 1.18,
+     "sleepy": 0.8
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. No phone can ever compete with this.",
+     "emotion": "heartwarming",
+     "zoom": 1.35,
+     "ears": "down",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my sweet boy.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

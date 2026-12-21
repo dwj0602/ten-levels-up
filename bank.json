@@ -38,5 +38,15 @@
   "asset_id": 915573650,
   "size_mb": 100.7,
   "created_at": "2026-12-21T11:43:29Z"
+ },
+ {
+  "episode": 15,
+  "slug": "moms-glowing-rectangle",
+  "title": "My Puppy Enforced Puppy Law Against Mom's Phone",
+  "ep_dir": "dogs/episodes/ep15-moms-glowing-rectangle",
+  "asset": "ep15-moms-glowing-rectangle.tar.gz",
+  "asset_id": 915634110,
+  "size_mb": 100.2,
+  "created_at": "2026-12-21T11:58:39Z"
  }
 ]
