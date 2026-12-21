@@ -100,27 +100,72 @@ def sofa(c, x0, y0, x1, y1, colr='#5f7f8f'):
     c.drawRoundRect(skia.Rect(x0 + 80, y0 + 60, x0 + 260, y0 + 230), 40, 40, P('#c94b4b'))   # cushion
 
 
-def living(c, mode='day'):
+def potted_plant(c, x, base, night=False):
+    # warm terracotta pot + lush monstera leaves
+    c.drawRoundRect(skia.Rect(x - 68, base - 130, x + 68, base), 22, 22, P('#c46a45' if not night else '#6a3826'))
+    c.drawRect(skia.Rect(x - 76, base - 148, x + 76, base - 118), P('#d97d54' if not night else '#7a422c'))
+    leaf_col = '#3f7d4c' if not night else '#1e4228'
+    leaf_hi = '#5da366' if not night else '#2d5c38'
+    for ang, dx, dy, rx, ry in ((-35, -80, -250, 72, 46), (25, 75, -270, 76, 48),
+                                (-12, -25, -360, 68, 44), (42, 95, -180, 60, 38), (-48, -98, -175, 58, 36)):
+        c.drawLine(x, base - 135, x + dx, base + dy, P('#2c5934' if not night else '#16301d', stroke=10))
+        c.save()
+        c.translate(x + dx, base + dy)
+        c.rotate(ang)
+        c.drawOval(skia.Rect(-rx, -ry, rx, ry), P(leaf_col))
+        c.drawOval(skia.Rect(-rx * 0.6, -ry * 0.6, rx * 0.5, ry * 0.3), P(leaf_hi, 0.5))
+        c.restore()
+
+
+def floor_lamp(c, x, base, night=False):
+    c.drawRect(skia.Rect(x - 8, base - 640, x + 8, base), P('#4b3a2c'))
+    c.drawOval(skia.Rect(x - 54, base - 18, x + 54, base + 12), P('#3a2c22'))
+    shade = skia.Path()
+    shade.moveTo(x - 62, base - 730)
+    shade.lineTo(x + 62, base - 730)
+    shade.lineTo(x + 98, base - 580)
+    shade.lineTo(x - 98, base - 580)
+    shade.close()
+    c.drawPath(shade, P('#fff2d4' if night else '#f6ead2'))
+    if night:
+        c.drawCircle(x, base - 620, 260, P('#ffbe55', 0.28, blur=90))
+
+
+def paw_art(c, x, y, night=False):
+    c.drawRoundRect(skia.Rect(x - 110, y - 130, x + 110, y + 130), 14, 14, P('#6b482c' if not night else '#3a281c'))
+    c.drawRect(skia.Rect(x - 94, y - 114, x + 94, y + 114), P('#fbf5ea' if not night else '#4a455a'))
+    col = '#d98a4a' if not night else '#7a6450'
+    c.drawOval(skia.Rect(x - 36, y - 6, x + 36, y + 48), P(col, 0.8))
+    for dx, dy in ((-44, -26), (-16, -48), (16, -48), (44, -26)):
+        c.drawCircle(x + dx, y + dy, 15, P(col, 0.8))
+
+
+def living(c, mode='day', christmas=False):
     wall = {'day': ('#efe0c8', '#d9c2a0'), 'night': ('#3a3550', '#26223a'), 'morning': ('#f6e6cc', '#e8cda6')}[mode]
     c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=lin(0, 0, 0, 1300, list(wall))))
     window(c, 660, 260, 1020, 860, sky=('#1c2448', '#2c3a6a') if mode == 'night' else ('#cfe6ff', '#f4fbff'),
-           snow=(mode == 'morning'), night=(mode == 'night'))
+           snow=(mode == 'morning' and christmas), night=(mode == 'night'))
     if mode != 'night':
         c.drawRect(skia.Rect(560, 200, 1080, 1400), P('#ffffff', 0.18, blur=60))   # window light
     sofa(c, 520, 860, 1180, 1280, '#56707e' if mode != 'night' else '#2e3a46')
-    tree(c, 230, 1290, 900, night=(mode == 'night'))
-    if mode == 'morning':
-        rnd = random.Random(4)
-        for k in range(5):   # presents under the tree
-            x = 80 + k * 70 + rnd.uniform(-10, 10)
-            w, h = rnd.uniform(80, 120), rnd.uniform(60, 100)
-            cc = rnd.choice(['#d4202f', '#2f7bd4', '#2fa35a', '#e8b02a'])
-            c.drawRect(skia.Rect(x, 1320 - h, x + w, 1320), P(cc))
-            c.drawRect(skia.Rect(x + w / 2 - 6, 1320 - h, x + w / 2 + 6, 1320), P('#ffffff', 0.9))
+    if christmas:
+        tree(c, 230, 1290, 900, night=(mode == 'night'))
+        if mode == 'morning':
+            rnd = random.Random(4)
+            for k in range(5):   # presents under the tree
+                x = 80 + k * 70 + rnd.uniform(-10, 10)
+                w, h = rnd.uniform(80, 120), rnd.uniform(60, 100)
+                cc = rnd.choice(['#d4202f', '#2f7bd4', '#2fa35a', '#e8b02a'])
+                c.drawRect(skia.Rect(x, 1320 - h, x + w, 1320), P(cc))
+                c.drawRect(skia.Rect(x + w / 2 - 6, 1320 - h, x + w / 2 + 6, 1320), P('#ffffff', 0.9))
+    else:
+        paw_art(c, 370, 520, night=(mode == 'night'))
+        floor_lamp(c, 165, 1285, night=(mode == 'night'))
+        potted_plant(c, 330, 1290, night=(mode == 'night'))
     floor(c, 1280, *(('#6a4a36', '#3a2618') if mode == 'night' else ('#a87448', '#6a4226')))
     c.drawRect(skia.Rect(0, 1260, VW, 1290), P('#f4efe6' if mode != 'night' else '#4a4560'))   # baseboard
     if mode == 'night':
-        c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=rad(230, 900, 900, [('#ffb04a', 0.25), ('#000000', 0.0)])))
+        c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=rad(180, 720, 950, [('#ffb04a', 0.25), ('#000000', 0.0)])))
 
 
 def kitchen(c):
@@ -165,13 +210,137 @@ def snowyard(c):
 BG_BLUR = 13
 
 
-def backgrounds():
+def bedroom(c):
+    c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=lin(0, 0, 0, 1300, ['#f4e4dc', '#dfcabf'])))
+    window(c, 690, 220, 1010, 760, sky=('#ffdcb8', '#fff5e6'))
+    # fairy lights string across wall
+    p = skia.Path()
+    p.moveTo(40, 240)
+    p.quadTo(360, 340, 680, 220)
+    c.drawPath(p, P('#5a463a', 0.5, stroke=3))
+    for i in range(9):
+        u = i / 8
+        lx = 40 + 640 * u
+        ly = 240 + 100 * math.sin(math.pi * u)
+        c.drawCircle(lx, ly, 16, P('#ffe082', 0.45, blur=10))
+        c.drawCircle(lx, ly, 6, P('#fff8dc', 0.95))
+    # headboard + cozy quilted bed
+    c.drawRoundRect(skia.Rect(80, 680, 760, 1180), 42, 42, P('#8c6244'))
+    c.drawRoundRect(skia.Rect(130, 760, 410, 950), 50, 50, P('#ffffff', 0.95))
+    c.drawRoundRect(skia.Rect(430, 760, 710, 950), 50, 50, P('#fce6ea', 0.95))
+    c.drawRoundRect(skia.Rect(60, 920, 820, 1340), 56, 56, P(shader=lin(0, 920, 0, 1340, ['#d97b8c', '#b35568'])))
+    # nightstand + warm lamp
+    c.drawRoundRect(skia.Rect(840, 930, 1040, 1280), 16, 16, P('#7a5338'))
+    c.drawCircle(940, 840, 120, P('#ffd27a', 0.35, blur=50))
+    c.drawRoundRect(skia.Rect(885, 790, 995, 895), 18, 18, P('#fff4dc'))
+    floor(c, 1280, '#b5845a', '#7c5234')
+
+
+def front_door(c):
+    c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=lin(0, 0, 0, 1300, ['#f3eadc', '#ded0bc'])))
+    # wooden front door with sunlit glass panes
+    c.drawRect(skia.Rect(270, 180, 810, 1280), P('#f5f0e8'))
+    c.drawRect(skia.Rect(296, 206, 784, 1280), P(shader=lin(296, 206, 784, 1280, ['#7a5036', '#563420'])))
+    for gx in (350, 560):
+        c.drawRect(skia.Rect(gx, 270, gx + 170, 620), P(shader=lin(0, 270, 0, 620, ['#d4ecff', '#f5fbff'])))
+    c.drawCircle(730, 810, 20, P('#f0c850'))   # brass doorknob
+    # coat rack + red leash hanging on left
+    c.drawRect(skia.Rect(80, 480, 230, 520), P('#6a452b'))
+    p = skia.Path()
+    p.moveTo(155, 515)
+    p.cubicTo(110, 660, 195, 760, 145, 880)
+    c.drawPath(p, P('#d93848', stroke=14))
+    # welcome mat + shoes by the door
+    floor(c, 1280, '#a6764c', '#6e4729')
+    c.drawRoundRect(skia.Rect(280, 1310, 800, 1460), 22, 22, P('#c9a26d'))
+    c.drawRoundRect(skia.Rect(840, 1245, 960, 1305), 24, 24, P('#2c4a7a'))
+    c.drawRoundRect(skia.Rect(910, 1265, 1030, 1325), 24, 24, P('#365a94'))
+
+
+def car(c):
+    # sunny sky & rolling trees outside wide car windows
+    c.drawRect(skia.Rect(0, 0, VW, 960), P(shader=lin(0, 0, 0, 960, ['#7ec0f7', '#d8f0ff'])))
+    for cx, cy, r in ((210, 230, 75), (275, 220, 62), (760, 180, 85), (840, 195, 65)):
+        c.drawCircle(cx, cy, r, P('#ffffff', 0.88))
+    c.drawRect(skia.Rect(0, 620, VW, 980), P(shader=lin(0, 620, 0, 980, ['#6ab05a', '#3f7c3c'])))
+    for tx in (120, 340, 640, 920):
+        c.drawCircle(tx, 580, 110, P('#4f9448'))
+    # car interior frame + rear seats
+    c.drawRect(skia.Rect(0, 0, VW, 130), P('#2f3542'))
+    c.drawRect(skia.Rect(0, 0, 80, VH), P('#2f3542'))
+    c.drawRect(skia.Rect(VW - 80, 0, VW, VH), P('#2f3542'))
+    c.drawRect(skia.Rect(0, 890, VW, 970), P('#3c4352'))
+    c.drawRoundRect(skia.Rect(40, 950, VW - 40, VH), 50, 50, P(shader=lin(0, 950, 0, VH, ['#5a6272', '#383e4a'])))
+    # seatbelt diagonal strap
+    c.drawLine(90, 920, 340, 1520, P('#20242c', stroke=34))
+
+
+def park(c):
+    c.drawRect(skia.Rect(0, 0, VW, 1080), P(shader=lin(0, 0, 0, 1080, ['#68b8f8', '#d7f1ff'])))
+    # warm sun + clouds
+    c.drawCircle(890, 210, 110, P('#fff2a6', 0.65, blur=40))
+    c.drawCircle(890, 210, 62, P('#fff7c2'))
+    for cx, cy, r in ((220, 260, 72), (290, 248, 60), (610, 320, 66), (675, 310, 52)):
+        c.drawCircle(cx, cy, r, P('#ffffff', 0.9))
+    # distant rolling hills + lush trees
+    c.drawOval(skia.Rect(-200, 820, 840, 1400), P('#7bc462'))
+    c.drawOval(skia.Rect(340, 850, 1340, 1440), P('#66b050'))
+    for tx, ty, tr in ((160, 690, 155), (920, 710, 165)):
+        c.drawRect(skia.Rect(tx - 28, ty, tx + 28, 1120), P('#734d30'))
+        c.drawCircle(tx, ty, tr, P('#438c40'))
+        c.drawCircle(tx - 45, ty - 30, tr * 0.65, P('#5ca854', 0.7))
+    # park bench
+    c.drawRect(skia.Rect(610, 950, 1010, 1030), P('#9e6c42'))
+    c.drawRect(skia.Rect(610, 1050, 1010, 1100), P('#8c5d36'))
+    # sunny grass foreground
+    c.drawRect(skia.Rect(0, 1120, VW, VH), P(shader=lin(0, 1120, 0, VH, ['#6cb852', '#468a38'])))
+
+
+def vet(c):
+    c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=lin(0, 0, 0, 1280, ['#e4f4f1', '#cbe6e0'])))
+    # friendly paw-print poster
+    c.drawRoundRect(skia.Rect(110, 250, 420, 640), 20, 20, P('#ffffff'))
+    c.drawRoundRect(skia.Rect(126, 266, 404, 624), 14, 14, P('#fff4dc'))
+    paw_art(c, 265, 445)
+    # exam counter + glass treat jar
+    c.drawRect(skia.Rect(580, 740, VW, 800), P('#f7f4ee'))
+    c.drawRect(skia.Rect(580, 800, VW, 1280), P('#88b8b0'))
+    c.drawRoundRect(skia.Rect(720, 560, 880, 745), 28, 28, P('#ffffff', 0.75))
+    c.drawRoundRect(skia.Rect(736, 620, 864, 735), 18, 18, P('#d99b52', 0.85))   # treats!
+    c.drawRect(skia.Rect(745, 535, 855, 565), P('#d43f4f'))
+    floor(c, 1280, '#d8e3e0', '#aebfba')
+
+
+def bath(c):
+    c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=lin(0, 0, 0, 1280, ['#dff2fb', '#bfe2f2'])))
+    for y in range(120, 1180, 90):
+        for x in range(0, VW, 110):
+            c.drawRect(skia.Rect(x + 3, y + 3, x + 107, y + 87), P('#ffffff', 0.42))
+    # cozy white tub rim + bubbles
+    c.drawRoundRect(skia.Rect(40, 1080, VW - 40, 1340), 70, 70, P('#ffffff'))
+    c.drawRoundRect(skia.Rect(60, 1120, VW - 60, 1310), 50, 50, P('#e5f4fc'))
+    rnd = random.Random(22)
+    for _ in range(28):
+        bx, by, br = rnd.uniform(80, 1000), rnd.uniform(220, 1140), rnd.uniform(16, 48)
+        c.drawCircle(bx, by, br, P('#ffffff', 0.35))
+        c.drawCircle(bx, by, br, P('#ffffff', 0.7, stroke=2.5))
+        c.drawCircle(bx - br * 0.3, by - br * 0.3, br * 0.22, P('#ffffff', 0.85))
+    floor(c, 1280, '#c8dce6', '#9ab4c2')
+
+
+def backgrounds(christmas=False):
     return {
-        'living': _surf(lambda c: living(c, 'day'), BG_BLUR),
-        'night': _surf(lambda c: living(c, 'night'), BG_BLUR),
-        'morning': _surf(lambda c: living(c, 'morning'), BG_BLUR),
+        'living': _surf(lambda c: living(c, 'day', christmas=christmas), BG_BLUR),
+        'night': _surf(lambda c: living(c, 'night', christmas=christmas), BG_BLUR),
+        'morning': _surf(lambda c: living(c, 'morning', christmas=christmas), BG_BLUR),
         'kitchen': _surf(kitchen, BG_BLUR),
         'snow': _surf(snowyard, BG_BLUR),
+        'bedroom': _surf(bedroom, BG_BLUR),
+        'front_door': _surf(front_door, BG_BLUR),
+        'car': _surf(car, BG_BLUR),
+        'park': _surf(park, BG_BLUR),
+        'vet': _surf(vet, BG_BLUR),
+        'bath': _surf(bath, BG_BLUR),
     }
 
 
@@ -447,3 +616,263 @@ def santa_hat(c, t):
         x, y = rnd.uniform(325, 685), rnd.uniform(255, 305)
         c.drawCircle(x, y, rnd.uniform(3, 6), P(rnd.choice(['#f2f2f2', '#dcdcdc']), 0.9))
     c.drawCircle(744, 304 + 8 * math.sin(t * 2), 30, P('#ffffff'))
+
+
+# ---------------- upgraded Mom-and-Biscuit props ----------------
+def shoe(c, t):
+    x, y = 300, 1188
+    _shadow(c, x + 20, y + 48, 125)
+    p = skia.Path()
+    p.moveTo(x - 90, y + 36)
+    p.lineTo(x + 125, y + 36)
+    p.quadTo(x + 145, y + 8, x + 90, y - 6)
+    p.lineTo(x + 22, y - 56)
+    p.lineTo(x - 70, y - 56)
+    p.lineTo(x - 96, y + 18)
+    p.close()
+    c.drawPath(p, P('#2c528c'))
+    c.drawRect(skia.Rect(x - 96, y + 24, x + 132, y + 46), P('#ffffff'))
+    for k in range(3):
+        c.drawLine(x - 4 + k * 22, y - 34 + k * 10, x + 24 + k * 22, y - 42 + k * 10, P('#ffffff', stroke=5))
+
+
+def phone(c, t):
+    x, y = 740, 1110
+    _shadow(c, x, y + 86, 56)
+    c.save()
+    c.translate(x, y)
+    c.rotate(-8 + 2 * math.sin(t * 3))
+    c.drawRoundRect(skia.Rect(-48, -82, 48, 82), 18, 18, P('#1c1e26'))
+    glow = 0.75 + 0.25 * math.sin(t * 5)
+    c.drawRoundRect(skia.Rect(-40, -70, 40, 70), 12, 12, P(shader=lin(-40, -70, 40, 70, ['#66d2ff', '#a884ff'])))
+    c.drawCircle(0, 0, 88, P('#7ad8ff', 0.24 * glow, blur=30))
+    c.drawRoundRect(skia.Rect(-30, -52, 30, -28), 8, 8, P('#ffffff', 0.9))
+    c.drawRoundRect(skia.Rect(-30, -16, 22, 6), 6, 6, P('#ffffff', 0.75))
+    c.restore()
+
+
+def cheese(c, t):
+    x, y = 500, 1205
+    _shadow(c, x, y + 36, 92)
+    p = skia.Path()
+    p.moveTo(x - 86, y + 24)
+    p.lineTo(x + 86, y + 24)
+    p.lineTo(x + 60, y - 44)
+    p.lineTo(x - 62, y - 24)
+    p.close()
+    c.drawPath(p, P(shader=lin(x - 80, y - 40, x + 80, y + 24, ['#ffe359', '#f5a916'])))
+    c.drawPath(p, P('#c97c08', stroke=3))
+    for hx, hy, hr in ((-28, 2, 12), (24, -8, 14), (4, 14, 9)):
+        c.drawCircle(x + hx, y + hy, hr, P('#e08f0c', 0.75))
+    # sparkle on the sacred cheese
+    sp = 0.6 + 0.4 * math.sin(t * 7)
+    c.drawCircle(x + 48, y - 34, 10 * sp, P('#ffffff', 0.9 * sp, blur=2))
+
+
+def leash(c, t):
+    x, y = 720, 1200
+    _shadow(c, x, y + 24, 110)
+    p = skia.Path()
+    p.moveTo(x - 95, y + 10)
+    p.cubicTo(x - 40, y - 40, x + 40, y + 50, x + 95, y - 10)
+    c.drawPath(p, P('#d92c3e', stroke=18))
+    c.drawCircle(x + 102, y - 14, 16, P('#f0c230', stroke=5))
+
+
+def tennis_ball(c, t):
+    x, y = 300, 1190 - abs(math.sin(t * 4.5)) * 22
+    _shadow(c, 300, 1236, 48)
+    c.drawCircle(x, y, 48, P(shader=rad(x - 14, y - 16, 62, ['#e8ff5c', '#a8db18', '#689606'])))
+    s = skia.Path()
+    s.moveTo(x - 36, y - 24)
+    s.quadTo(x, y, x - 36, y + 24)
+    c.drawPath(s, P('#ffffff', 0.92, stroke=6))
+    s2 = skia.Path()
+    s2.moveTo(x + 36, y - 24)
+    s2.quadTo(x, y, x + 36, y + 24)
+    c.drawPath(s2, P('#ffffff', 0.92, stroke=6))
+
+
+def treat_bag(c, t):
+    x, y = 735, 1135
+    _shadow(c, x, y + 98, 78)
+    c.drawRoundRect(skia.Rect(x - 68, y - 82, x + 68, y + 94), 20, 20, P(shader=lin(x - 68, y, x + 68, y, ['#f5b83d', '#d9871c'])))
+    c.drawRect(skia.Rect(x - 68, y - 54, x + 68, y - 34), P('#c92d3a'))
+    c.drawCircle(x, y + 18, 22, P('#fff4d6', 0.9))
+    for dx, dy in ((-22, -4), (-8, -18), (8, -18), (22, -4)):
+        c.drawCircle(x + dx, y + dy, 9, P('#fff4d6', 0.9))
+
+
+def vacuum(c, t):
+    x, y = 210 + 4 * math.sin(t * 28), 1140
+    _shadow(c, x, y + 92, 110)
+    c.drawRoundRect(skia.Rect(x - 95, y - 10, x + 95, y + 72), 28, 28, P(shader=lin(x, y - 10, x, y + 72, ['#f03846', '#9e1320'])))
+    c.drawRect(skia.Rect(x - 16, y - 230, x + 16, y), P('#b8c2d0'))
+    c.drawCircle(x - 75, y + 66, 26, P('#222630'))
+    c.drawCircle(x + 75, y + 66, 26, P('#222630'))
+
+
+def laptop(c, t):
+    x, y = 500, 1215
+    _shadow(c, x, y + 26, 170)
+    c.drawRoundRect(skia.Rect(x - 150, y - 10, x + 150, y + 24), 10, 10, P('#cfd6e0'))
+    c.drawRoundRect(skia.Rect(x - 132, y - 140, x + 132, y - 6), 14, 14, P('#2c3240'))
+    c.drawRect(skia.Rect(x - 120, y - 128, x + 120, y - 18), P('#5bb5f0'))
+    c.drawCircle(x, y - 76, 26, P('#ffe0c2'))
+
+
+def bubbles(c, t):
+    rnd = random.Random(44)
+    for i in range(14):
+        bx = 160 + rnd.uniform(0, 680) + 18 * math.sin(t * 2 + i)
+        by = 280 + ((rnd.uniform(0, 760) - t * 65) % 760)
+        br = rnd.uniform(16, 40)
+        c.drawCircle(bx, by, br, P('#d8f4ff', 0.25))
+        c.drawCircle(bx, by, br, P('#ffffff', 0.85, stroke=2.5))
+        c.drawCircle(bx - br * 0.3, by - br * 0.3, br * 0.22, P('#ffffff', 0.9))
+
+
+def squirrel(c, t):
+    x, y = 805, 1140 + 6 * math.sin(t * 6)
+    _shadow(c, x, 1230, 62)
+    # fluffy curled tail
+    c.drawCircle(x + 42, y - 20, 48, P('#9e6b44'))
+    c.drawCircle(x + 56, y - 54, 34, P('#b88256'))
+    c.drawOval(skia.Rect(x - 34, y - 20, x + 30, y + 66), P('#8a5a36'))
+    c.drawCircle(x - 12, y - 34, 32, P('#9e6b44'))
+    c.drawCircle(x - 24, y - 40, 6, P('#111111'))
+    c.drawCircle(x - 38, y - 26, 6, P('#22110a'))
+
+
+def blanket(c, t):
+    p = skia.Path()
+    p.moveTo(270, 750)
+    p.quadTo(500, 710, 730, 750)
+    p.lineTo(790, 1210)
+    p.quadTo(500, 1250, 210, 1210)
+    p.close()
+    c.drawPath(p, P(shader=lin(250, 740, 750, 1230, ['#e87a8c', '#c95066'])))
+    for ky in range(820, 1180, 72):
+        c.drawLine(255, ky, 745, ky, P('#ffffff', 0.28, stroke=12))
+
+
+def delivery_box(c, t):
+    x, y = 270, 1145
+    _shadow(c, x, y + 88, 105)
+    c.drawRoundRect(skia.Rect(x - 88, y - 62, x + 88, y + 82), 10, 10, P('#c99762'))
+    c.drawRect(skia.Rect(x - 88, y - 14, x + 88, y + 6), P('#e8d2a8', 0.85))
+    c.drawRect(skia.Rect(x - 14, y - 62, x + 14, y + 82), P('#e8d2a8', 0.85))
+
+
+def heart_card(c, t):
+    x, y = 500, 1185
+    _shadow(c, x, y + 48, 86)
+    c.save()
+    c.translate(x, y)
+    c.rotate(-6)
+    c.drawRoundRect(skia.Rect(-78, -54, 78, 54), 12, 12, P('#fff6f8'))
+    c.drawRoundRect(skia.Rect(-78, -54, 78, 54), 12, 12, P('#f06c86', stroke=4))
+    c.drawCircle(-16, -6, 20, P('#e8385a'))
+    c.drawCircle(16, -6, 20, P('#e8385a'))
+    tri = skia.Path()
+    tri.moveTo(-34, 2)
+    tri.lineTo(34, 2)
+    tri.lineTo(0, 38)
+    tri.close()
+    c.drawPath(tri, P('#e8385a'))
+    c.restore()
+
+
+def coffee_mug(c, t):
+    x, y = 760, 1180
+    _shadow(c, x, y + 52, 58)
+    c.drawCircle(x + 48, y + 4, 22, P('#ffffff', stroke=10))
+    c.drawRoundRect(skia.Rect(x - 42, y - 42, x + 42, y + 48), 14, 14, P('#fff8f0'))
+    c.drawRect(skia.Rect(x - 42, y - 10, x + 42, y + 18), P('#f28b9a'))
+    for dx in (-14, 0, 14):
+        sy = y - 62 - ((t * 28 + abs(dx)) % 36)
+        c.drawCircle(x + dx + 4 * math.sin(t * 4 + dx), sy, 7, P('#ffffff', 0.45, blur=4))
+
+
+# ---------------- comic emotion overlays & warm atmosphere ----------------
+def emotion_fx(c, emotion, t):
+    """Draw expressive comic pop-ups around Biscuit's head in puppy canvas coordinates."""
+    if emotion == 'confused':
+        bob = 8 * math.sin(t * 5)
+        c.drawCircle(760, 220 + bob, 44, P('#ffffff', 0.92))
+        c.drawCircle(760, 220 + bob, 44, P('#3a2414', stroke=5))
+        from engine import text
+        text(c, '?', 760, 244 + bob, 64, 'black', '#e85d2a')
+    elif emotion == 'dramatic':
+        pop = 1.0 + 0.08 * math.sin(t * 14)
+        c.save()
+        c.translate(770, 220)
+        c.scale(pop, pop)
+        c.drawCircle(0, 0, 48, P('#ffd21f', 0.95))
+        c.drawCircle(0, 0, 48, P('#1a120a', stroke=6))
+        from engine import text
+        text(c, '!', 0, 24, 68, 'black', '#d91e2a')
+        c.restore()
+    elif emotion == 'heartwarming':
+        for i, (hx, base_y, sc) in enumerate(((240, 260, 0.9), (770, 230, 1.05), (710, 340, 0.72))):
+            yy = base_y - ((t * 42 + i * 28) % 90)
+            aa = clamp(1.0 - ((t * 42 + i * 28) % 90) / 90.0)
+            c.save()
+            c.translate(hx + 8 * math.sin(t * 3 + i), yy)
+            c.scale(sc, sc)
+            c.drawCircle(-11, -4, 14, P('#ff5c84', 0.9 * aa))
+            c.drawCircle(11, -4, 14, P('#ff5c84', 0.9 * aa))
+            tri = skia.Path()
+            tri.moveTo(-24, 2)
+            tri.lineTo(24, 2)
+            tri.lineTo(0, 28)
+            tri.close()
+            c.drawPath(tri, P('#ff5c84', 0.9 * aa))
+            c.restore()
+    elif emotion in ('excited', 'proud'):
+        for i, (sx, sy, r) in enumerate(((230, 230, 22), (775, 210, 26), (795, 340, 16))):
+            twk = 0.55 + 0.45 * math.sin(t * 8 + i * 2.1)
+            rr = r * twk
+            p = skia.Path()
+            p.moveTo(sx, sy - rr)
+            p.quadTo(sx, sy, sx + rr, sy)
+            p.quadTo(sx, sy, sx, sy + rr)
+            p.quadTo(sx, sy, sx - rr, sy)
+            p.quadTo(sx, sy, sx, sy - rr)
+            p.close()
+            c.drawPath(p, P('#ffd93b', 0.92))
+    elif emotion == 'guilty':
+        dy = (t * 48) % 44
+        c.save()
+        c.translate(740, 250 + dy)
+        p = skia.Path()
+        p.moveTo(0, -24)
+        p.cubicTo(18, 0, 18, 22, 0, 26)
+        p.cubicTo(-18, 22, -18, 0, 0, -24)
+        p.close()
+        c.drawPath(p, P('#66c8ff', 0.88))
+        c.drawPath(p, P('#1b5b8a', stroke=3))
+        c.restore()
+    elif emotion == 'sleepy':
+        from engine import text
+        for i in range(2):
+            yy = 250 - ((t * 36 + i * 45) % 90)
+            aa = clamp(1.0 - ((t * 36 + i * 45) % 90) / 90.0)
+            text(c, 'Z', 735 + i * 38, yy, 36 + i * 14, 'black', '#ffffff', a=0.85 * aa, stroke=4, stroke_col='#3b4a7a')
+    elif emotion == 'zoomies':
+        for i in range(6):
+            ang = i * math.pi / 3 + t * 5
+            x0, y0 = 500 + math.cos(ang) * 340, 500 + math.sin(ang) * 340
+            x1, y1 = 500 + math.cos(ang) * 430, 500 + math.sin(ang) * 430
+            c.drawLine(x0, y0, x1, y1, P('#ffe066', 0.72, stroke=8))
+
+
+def sunlight_motes(c, t, seed=7, n=18):
+    rnd = random.Random(seed)
+    for i in range(n):
+        x0, y0 = rnd.uniform(60, VW - 60), rnd.uniform(120, VH - 360)
+        r = rnd.uniform(3, 8)
+        x = x0 + 24 * math.sin(t * 0.6 + i)
+        y = y0 + 18 * math.cos(t * 0.45 + i * 1.3)
+        a = 0.16 + 0.12 * math.sin(t * 1.5 + i)
+        c.drawCircle(x, y, r, P('#fff6d6', a, blur=r * 0.7))

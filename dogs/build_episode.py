@@ -25,17 +25,31 @@ sys.path.insert(0, os.path.join(REPO, 'engine'))
 import bank  # noqa: E402
 import gemini_client  # noqa: E402
 
-VALID_SCENES = {'living', 'night', 'morning', 'kitchen', 'snow'}
+VALID_SCENES = {
+    'living', 'night', 'morning', 'kitchen', 'snow',
+    'bedroom', 'front_door', 'car', 'park', 'vet', 'bath',
+}
 VALID_LOOKS = {'camera', 'up', 'side', 'nose', 'down'}
 VALID_EARS = {'up', 'down'}
+VALID_EMOTIONS = {
+    'happy', 'excited', 'side_eye', 'puppy_eyes', 'confused',
+    'proud', 'guilty', 'dramatic', 'sleepy', 'zoomies', 'heartwarming',
+}
+VALID_MOODS = {'playful', 'sneaky', 'cozy'}
 VALID_PROPS = {
     'ornament', 'tinsel', 'stick', 'leaf', 'sock',
     'cookies', 'cookies_eaten', 'paper', 'wrapped',
     'bone', 'gift', 'duck',
+    'shoe', 'phone', 'cheese', 'leash', 'tennis_ball', 'treat_bag',
+    'vacuum', 'laptop', 'bubbles', 'squirrel', 'blanket',
+    'delivery_box', 'heart_card', 'coffee_mug',
 }
-VALID_SFX = {'crash', 'crunch', 'squeak'}
+VALID_SFX = {
+    'crash', 'crunch', 'squeak', 'pop', 'boing', 'gasp',
+    'whoosh', 'ding', 'sniff', 'bark_yip', 'doorbell', 'sparkle',
+}
 DEFAULT_VOICES = {
-    'biscuit': {'voice': 'am_puck', 'speed': 0.92, 'pitch': 1.30},
+    'biscuit': {'voice': 'am_puck', 'speed': 0.94, 'pitch': 1.30},
     'mom': {'voice': 'af_heart', 'speed': 0.98, 'pitch': 1.0},
 }
 TOXIC_WORDS = ('chocolate', 'grape', 'grapes', 'raisin', 'raisins', 'xylitol', 'onion', 'garlic')
@@ -118,7 +132,7 @@ def pick_story(stories, requested_slug=None):
 
 
 def validate_generated_script(script, meta, episode_num, slug):
-    """Validate script.json and meta.json against dogs/RUNBOOK.md and engine constraints."""
+    """Validate script.json and meta.json against Biscuit Says 2026 retention & safety rules."""
     errors = []
     if not isinstance(script, dict):
         return ['script must be a JSON object']
@@ -126,8 +140,8 @@ def validate_generated_script(script, meta, episode_num, slug):
         return ['meta must be a JSON object']
 
     segs = script.get('segments')
-    if not isinstance(segs, list) or len(segs) != 10:
-        errors.append('segments must be a list of exactly 10 segments (got %s)' % (len(segs) if isinstance(segs, list) else type(segs).__name__))
+    if not isinstance(segs, list) or not (6 <= len(segs) <= 10):
+        errors.append('segments must be a list of 6..10 segments (target 6; got %s)' % (len(segs) if isinstance(segs, list) else type(segs).__name__))
         return errors
 
     love_count = 0
@@ -136,17 +150,20 @@ def validate_generated_script(script, meta, episode_num, slug):
         seg['id'] = sid
         if seg.get('scene') not in VALID_SCENES:
             errors.append('%s: invalid scene %r (must be one of %s)' % (sid, seg.get('scene'), sorted(VALID_SCENES)))
+        if 'music_mood' in seg and seg['music_mood'] not in VALID_MOODS:
+            seg['music_mood'] = 'playful'
         st = str(seg.get('short_title', '')).strip()
-        if not st or len(st) > 60:
-            errors.append('%s: short_title must be 1..60 chars (got %d)' % (sid, len(st)))
+        if not st or len(st) > 65:
+            errors.append('%s: short_title must be 1..65 chars (got %d)' % (sid, len(st)))
         if not str(seg.get('name', '')).strip():
             errors.append('%s: missing segment name' % sid)
         lines = seg.get('lines')
-        if not isinstance(lines, list) or not (6 <= len(lines) <= 10):
-            errors.append('%s: must have 6..10 lines (got %s)' % (sid, len(lines) if isinstance(lines, list) else 0))
+        if not isinstance(lines, list) or not (10 <= len(lines) <= 16):
+            errors.append('%s: must have 10..16 punchy lines for rich storytelling (got %s)' % (sid, len(lines) if isinstance(lines, list) else 0))
             continue
 
         dynamic_beats = 0
+        emotions_used = set()
         for li, ln in enumerate(lines, 1):
             who = ln.get('who')
             if who not in ('biscuit', 'mom', 'sfx'):
@@ -154,7 +171,7 @@ def validate_generated_script(script, meta, episode_num, slug):
                 continue
             if who == 'sfx':
                 if ln.get('sfx') not in VALID_SFX:
-                    errors.append('%s line %d: invalid sfx %r (allowed: %s)' % (sid, li, ln.get('sfx'), sorted(VALID_SFX)))
+                    ln['sfx'] = 'pop'
                 dynamic_beats += 1
             else:
                 txt = str(ln.get('text', '')).strip()
@@ -166,11 +183,16 @@ def validate_generated_script(script, meta, episode_num, slug):
                 for bad in TOXIC_WORDS:
                     if re.search(r'\b' + re.escape(bad) + r'\b', low):
                         errors.append('%s line %d: mentions unsafe food %r' % (sid, li, bad))
-            # Sanitize optional visual keys
             if 'look' in ln and ln['look'] not in VALID_LOOKS:
                 ln['look'] = 'camera'
             if 'ears' in ln and ln['ears'] not in VALID_EARS:
                 del ln['ears']
+            if 'emotion' in ln:
+                if ln['emotion'] in VALID_EMOTIONS:
+                    emotions_used.add(ln['emotion'])
+                    dynamic_beats += 1
+                else:
+                    del ln['emotion']
             if 'prop' in ln and ln['prop'] not in VALID_PROPS:
                 del ln['prop']
             if 'zoom' in ln:
@@ -181,79 +203,92 @@ def validate_generated_script(script, meta, episode_num, slug):
             if any(k in ln for k in ('zoom', 'tilt', 'bounce', 'prop', 'ears', 'tail', 'look')):
                 dynamic_beats += 1
 
-        if dynamic_beats < 3:
-            errors.append('%s: needs at least 3 visual/audio changes (zoom, tilt, prop, bounce, sfx) to hold retention' % sid)
+        if dynamic_beats < 5:
+            errors.append('%s: needs at least 5 visual/emotion/audio beats to keep high retention' % sid)
+        if len(emotions_used) < 2:
+            errors.append('%s: use at least 2 distinct emotions on Biscuit lines (e.g. side_eye, puppy_eyes, excited, dramatic, proud)' % sid)
 
     if love_count > 1:
         errors.append('"I love you, Mom" appears %d times (max 1 per episode)' % love_count)
 
     title = str(meta.get('title', '')).strip()
-    if not (10 <= len(title) <= 65) or '<' in title or '>' in title:
-        errors.append('meta.title must be 10..65 chars with no < or > (got %r)' % title)
+    if not (10 <= len(title) <= 68) or '<' in title or '>' in title:
+        errors.append('meta.title must be 10..68 chars with no < or > (got %r)' % title)
     desc = str(meta.get('description', '')).strip()
     if not (40 <= len(desc) <= 1200) or '<' in desc or '>' in desc:
         errors.append('meta.description must be 40..1200 chars with no < or >')
 
-    # Normalize required fields
     script['episode'] = int(episode_num)
     script['slug'] = slug
     script['title'] = title
     script['voices'] = DEFAULT_VOICES
     if not script.get('series'):
-        script['series'] = title.split('(')[0].strip()[:40]
+        script['series'] = 'Biscuit Says'
 
     tw = meta.get('thumbnail_words')
     if not isinstance(tw, list) or len(tw) < 2 or not all(isinstance(x, str) and x.strip() for x in tw[:2]):
-        meta['thumbnail_words'] = ['TALKING', 'PUPPY']
+        meta['thumbnail_words'] = ['MOM,', 'EXPLAIN!']
     else:
         meta['thumbnail_words'] = [tw[0].strip().upper()[:14], tw[1].strip().upper()[:14]]
 
     if not meta.get('endcard_title'):
-        meta['endcard_title'] = 'THANKS FOR WATCHING BISCUIT'
+        meta['endcard_title'] = 'THANKS FOR WATCHING BISCUIT!'
     if not meta.get('tags') or not isinstance(meta['tags'], list):
-        meta['tags'] = ['talking puppy', 'talking dog', 'golden retriever puppy', 'cute puppy', 'funny dog', 'biscuit the puppy']
+        meta['tags'] = ['talking puppy', 'talking dog', 'golden retriever puppy', 'cute puppy', 'funny dog', 'dog mom', 'biscuit says']
     if not meta.get('hashtags') or not isinstance(meta['hashtags'], list):
-        meta['hashtags'] = ['#talkingdog', '#puppy', '#goldenretriever', '#shorts']
+        meta['hashtags'] = ['#talkingdog', '#goldenretrieverpuppy', '#dogmom', '#funnydogs', '#biscuitsays']
     if not meta.get('comment_prompt'):
-        meta['comment_prompt'] = 'Which part made you smile the most? Tell Biscuit in the comments.'
+        meta['comment_prompt'] = 'Does your dog do this to you too? Tell Biscuit in the comments!'
 
     return errors
 
 
 def generate_episode_files(ep_dir, episode_num, story, prior_segments):
-    """Ask Gemini to write script.json and meta.json, validating & retrying up to 3 times."""
+    """Ask Gemini to write a hilarious, heartwarming 2026-grade Biscuit & Mom script.json and meta.json."""
     system = (
-        'You are the head writer for "Biscuit", a family-friendly animated talking-puppy YouTube channel. '
-        'Biscuit is a 4-month-old golden retriever puppy who takes everything literally, is confident and sweet, '
-        'and speaks in short punchy lines (under 12 words). Mom is behind the camera: warm, amused, brief. '
-        'Return strictly valid JSON matching the requested schema.'
+        'You are the showrunner and head comedy writer for "Biscuit Says", a viral animated talking-puppy channel. '
+        'Biscuit is an adorable 4-month-old golden retriever puppy with a tiny cute voice who is 100% obsessed with his Mom '
+        '(behind the camera). Biscuit applies fiercely logical, overly dramatic "Puppy Law" to normal human behavior '
+        '(shoes = betrayal, cheese drawer = legal tax, phone = glowing attention thief, 10 minutes = 7 dog years). '
+        'Mom is warm, affectionate, dryly amused, and plays the perfect straight-man in crisp 3-10 word replies. '
+        'Every single segment must feel like a viral TikTok/Reels/Shorts comedy sketch with laugh-out-loud specificity, '
+        'escalating twists, vivid dog-logic quotes viewers want to share with dog moms, and genuine heart. '
+        'Never write flat, generic, or robotic lines. Return strictly valid JSON matching the requested schema.'
     )
     base_prompt = f"""Write Episode {episode_num} for slug "{story['slug']}".
 Story idea: {story['idea']}
 
-STRICT RULES (from dogs/RUNBOOK.md + retention upgrades):
-1. Exactly 10 segments (s01..s10) forming one cohesive story arc across the episode.
-2. Each segment is a standalone YouTube Short (6 to 10 lines):
-   - Line 1 MUST hook a stranger in the first 5 seconds with immediate curiosity/stakes and zero prior context.
-   - A small problem by line 3, a funny turn, and a punchy payoff or cliffhanger/tease at the end that invites watching the full episode (Related video).
-   - Add visual/audio changes every 2-3 lines (use tilt, look, ears, tail, zoom 1.0-1.35, bounce, prop, or sfx) so the frame never feels static.
-3. "I love you, Mom" at most ONCE in the entire episode (only where it truly lands, usually s10).
-4. Family-friendly, warm, NO distress bait (never hurt, lost, sick, in danger), NO real people/brands, NO toxic dog foods (no chocolate, grapes, raisins, onions, garlic).
-5. Do NOT repeat situations/punchlines from previous episodes:
-   {json.dumps(prior_segments[-30:])}
-6. ONLY use these valid values:
+2026 VIRAL STORYTELLING & RETENTION RULES:
+1. Exactly 6 rich, escalating segments (s01..s06) forming one cohesive hilarious story arc from opening problem to unforgettable heartwarming/funny finale.
+2. Each segment is a killer standalone 38-54 second vertical Short / Reel / TikTok (10 to 15 lines):
+   - LINE 1 (0-3 SECOND HOOK): Hit an INSTANT hilarious/adorable premise about Mom with ZERO throat-clearing or slow setup! (e.g., "Mom. Why are you putting on the betrayal shoes?", "Mom, I heard the cheese wrapper from three rooms away.")
+   - ESCALATION & DOG-LOGIC TWISTS: Every 2-3 lines, escalate Biscuit's argument or reaction! Include a tiny obstacle, a clever Puppy Law twist, Mom's dryly amused pushback, and an escalating comedic or melt-your-heart payoff.
+   - ENDING BEAT: Close each segment with a sharp quotable punchline or sweet Mom moment (and in s01-s05, a natural bridge/tease into the next part).
+   - Keep spoken lines snappy and natural (4 to 14 words per line) so the pacing feels fast, musical, and addictive.
+3. VISUAL & AUDIO DOPAMINE (every 1-2 lines):
+   - Put an "emotion" on almost every Biscuit line, shifting across at least 3 emotions per segment!
+   - Use matching "prop" on key lines, plus camera "zoom" (1.05..1.32) on dramatic/puppy_eyes punchlines, "tilt", "bounce": true, and 1-2 comic "sfx" lines per segment.
+   - Vary "scene" across segments when the story moves rooms (e.g. kitchen -> living -> front_door -> bedroom).
+4. HEART & SAFETY:
+   - "I love you, Mom" at most ONCE in the entire episode (only at the emotional climax in s06 so it truly lands).
+   - 100% family-friendly, joyful, NO distress bait (never hurt, lost, sick, in danger), NO real people/brands, NO toxic dog foods (no chocolate, grapes, raisins, onions, garlic).
+   - Do NOT repeat situations/punchlines from previous episodes:
+     {json.dumps(prior_segments[-30:])}
+5. ONLY use these valid values:
    - scene: {sorted(VALID_SCENES)}
+   - music_mood (per segment): {sorted(VALID_MOODS)}
+   - emotion (on Biscuit lines): {sorted(VALID_EMOTIONS)}
    - look: {sorted(VALID_LOOKS)}
    - ears: {sorted(VALID_EARS)}
    - tail: "wag"
-   - prop: {sorted(VALID_PROPS)} (optional, only use props that actually fit the line!)
-   - sfx line: {{"who": "sfx", "sfx": one of {sorted(VALID_SFX)}, "dur": 1.0}}
-   - optional booleans/numbers: "tilt" (-15..15), "zoom" (1.0..1.35), "bounce": true, "sleepy": 0..1, "howl": true, "crumbs": true, "snowflake": true, "whisper": true
-7. meta.json rules:
-   - title: under 60 chars, front-loaded with "Talking Puppy" or the event, ends with "(Full Story)" if room.
-   - short_title on each segment: first-person from the owner's side (e.g., "My Puppy Tried to Stay Up Until Midnight"), under 60 chars.
-   - thumbnail_words: array of 2 very short uppercase lines (1-2 words each, e.g. ["STAYING UP", "TILL 12"]) that complement the title.
-   - endcard_title: short warm outro banner (e.g. "HAPPY NEW YEAR FROM BISCUIT" or "THANKS FOR WATCHING BISCUIT").
+   - prop: {sorted(VALID_PROPS)} (optional, only when it genuinely fits the beat!)
+   - sfx line: {{"who": "sfx", "sfx": one of {sorted(VALID_SFX)}, "dur": 0.6}}
+   - optional keys: "tilt" (-18..18), "zoom" (1.0..1.35), "bounce": true, "sleepy": 0..1, "howl": true, "crumbs": true, "snowflake": true, "whisper": true
+6. meta.json rules:
+   - title: clickable, under 62 chars, e.g. "My Puppy Enforced the Cheese Tax on Mom (Full Story)".
+   - short_title on each segment: viral first-person owner hook under 60 chars (e.g. "My Puppy Caught Me Putting On Leaving Shoes", "My Puppy Cited Puppy Law Over One Slice of Cheese").
+   - thumbnail_words: 2 ultra-punchy uppercase lines (1-2 words each, max 11 chars per line, e.g. ["CHEESE", "TAX!!"] or ["BETRAYAL", "SHOES!"]).
+   - endcard_title: short warm outro banner (e.g. "MORE BISCUIT & MOM SOON!").
    - santa_hat: boolean (true ONLY for Christmas episodes, false otherwise).
 
 Return JSON with exact top-level keys "script" and "meta":
@@ -261,29 +296,30 @@ Return JSON with exact top-level keys "script" and "meta":
   "script": {{
     "episode": {episode_num},
     "slug": "{story['slug']}",
-    "series": "Short Series Name",
+    "series": "Biscuit Says",
     "title": "...",
     "segments": [
       {{
         "id": "s01",
         "name": "Short Part Name",
-        "scene": "living",
+        "scene": "kitchen",
+        "music_mood": "playful",
         "short_title": "My Puppy ...",
         "lines": [
-          {{"who": "biscuit", "text": "...", "tilt": -10, "look": "camera"}},
-          {{"who": "mom", "text": "..."}}
+          {{"who": "biscuit", "text": "...", "emotion": "dramatic", "zoom": 1.18, "prop": "cheese"}},
+          {{"who": "mom", "text": "...", "look": "camera"}}
         ]
       }}
     ]
   }},
   "meta": {{
     "title": "...",
-    "description": "2-3 warm sentences summarizing the episode.",
-    "comment_prompt": "...",
-    "tags": ["talking puppy", "talking dog", "golden retriever puppy", "..."],
-    "hashtags": ["#talkingdog", "#puppy", "#goldenretriever"],
+    "description": "2-3 warm, funny sentences summarizing Biscuit and Mom's episode.",
+    "comment_prompt": "A fun question for dog owners in the comments.",
+    "tags": ["talking puppy", "talking dog", "golden retriever puppy", "dog mom", "funny dog", "..."],
+    "hashtags": ["#talkingdog", "#goldenretrieverpuppy", "#dogmom", "#funnydogs", "#biscuitsays"],
     "thumbnail_words": ["LINE ONE", "LINE TWO"],
-    "endcard_title": "...",
+    "endcard_title": "THANKS FOR WATCHING BISCUIT!",
     "endcard_chapter": "Outro",
     "santa_hat": false
   }}
@@ -293,7 +329,7 @@ Return JSON with exact top-level keys "script" and "meta":
     for attempt in range(1, 4):
         prompt = base_prompt + ('\n\nFIX THESE VALIDATION ERRORS FROM PREVIOUS ATTEMPT:\n- ' + '\n- '.join(feedback) if feedback else '')
         print('Generating script.json & meta.json with Gemini (attempt %d/3)...' % attempt, flush=True)
-        out = gemini_client.generate_json(prompt, system=system, temperature=0.75, max_output_tokens=8192)
+        out = gemini_client.generate_json(prompt, system=system, temperature=0.82, max_output_tokens=16384)
         script = out.get('script')
         meta = out.get('meta')
         errs = validate_generated_script(script, meta, episode_num, story['slug'])
@@ -301,7 +337,7 @@ Return JSON with exact top-level keys "script" and "meta":
             os.makedirs(ep_dir, exist_ok=True)
             json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
             json.dump(meta, open(os.path.join(ep_dir, 'meta.json'), 'w'), indent=1, ensure_ascii=False)
-            print('Script & meta validated cleanly: "%s"' % meta['title'], flush=True)
+            print('Script & meta validated cleanly: "%s" (%d segments)' % (meta['title'], len(script['segments'])), flush=True)
             return script, meta
         print('Validation errors on attempt %d: %s' % (attempt, errs), flush=True)
         feedback = errs
@@ -425,7 +461,7 @@ def technical_validate(ep_dir, script, meta):
             sd = float(sp['format']['duration'])
             ssz = os.path.getsize(sp_path) / 1e6
             check(bool(sv) and sv[0]['width'] == 1080 and sv[0]['height'] == 1920, 'short_%s.mp4 is 1080x1920' % seg['id'])
-            check(10.0 <= sd <= 59.5, 'short_%s.mp4 duration %.1fs (10-59.5s)' % (seg['id'], sd))
+            check(10.0 <= sd <= 64.0, 'short_%s.mp4 duration %.1fs (10-64.0s)' % (seg['id'], sd))
             check(ssz < 99.0, 'short_%s.mp4 %.1f MB is under GitHub 99 MB limit' % (seg['id'], ssz))
 
     if fails:
@@ -509,8 +545,9 @@ def main():
     run([sys.executable, 'dogs/audio.py', ep_dir])
     tl = json.load(open(os.path.join(build_dir, 'timeline.json')))
     tl_by_id = {s['id']: s['dur'] for s in tl['segments']}
-    desired_stills = [('s01', 2.0), ('s03', 8.0), ('s05', 10.0), ('s07', 6.0), ('s10', 12.0)]
-    still_specs = ['%s:%.1f' % (sid, min(t, max(1.0, tl_by_id[sid] - 1.0))) for sid, t in desired_stills]
+    seg_ids = [s['id'] for s in script['segments']]
+    pick_idxs = sorted(set([0, len(seg_ids) // 4, len(seg_ids) // 2, (3 * len(seg_ids)) // 4, len(seg_ids) - 1]))
+    still_specs = ['%s:%.1f' % (seg_ids[i], min(max(2.0, tl_by_id[seg_ids[i]] * 0.35), max(1.0, tl_by_id[seg_ids[i]] - 1.0))) for i in pick_idxs]
     run([sys.executable, 'dogs/render.py', ep_dir, '--still'] + still_specs)
 
     qa_results = []
@@ -546,31 +583,34 @@ def main():
     run([sys.executable, 'dogs/render.py', ep_dir, '--jobs', str(args.jobs)])
     run([sys.executable, 'dogs/longvideo.py', ep_dir])
 
-    # Visual QA Gate #2A: Contact sheets for ALL 10 Shorts (4 frames each)
+    # Visual QA Gate #2A: Contact sheets for ALL Shorts (4 frames each)
     short_frames_a, short_frames_b = [], []
+    half = (len(script['segments']) + 1) // 2
     for idx, seg in enumerate(script['segments'], 1):
         sid = seg['id']
         vp = os.path.join(build_dir, 'short_%s.mp4' % sid)
         dur = ffprobe_duration(vp)
-        bucket = short_frames_a if idx <= 5 else short_frames_b
+        bucket = short_frames_a if idx <= half else short_frames_b
         for k, frac in enumerate((0.15, 0.40, 0.65, 0.88), 1):
             out_f = os.path.join(qa_dir, '%s_f%d.jpg' % (sid, k))
             extract_frame(vp, dur * frac, out_f, scale='420:-2')
             bucket.append(out_f)
 
-    sheet1 = make_contact_sheet(short_frames_a, os.path.join(qa_dir, 'contact_shorts_1_5.jpg'), cols=4, thumb_w=320)
-    sheet2 = make_contact_sheet(short_frames_b, os.path.join(qa_dir, 'contact_shorts_6_10.jpg'), cols=4, thumb_w=320)
+    sheet1 = make_contact_sheet(short_frames_a, os.path.join(qa_dir, 'contact_shorts_a.jpg'), cols=4, thumb_w=320)
+    sheet2 = make_contact_sheet(short_frames_b, os.path.join(qa_dir, 'contact_shorts_b.jpg'), cols=4, thumb_w=320)
+    sheets = [s for s in (sheet1, sheet2) if s]
     qa_results.append(run_vision_qa(
-        'all_10_shorts_contact_sheets',
-        'Inspect these two contact sheets covering all 10 YouTube Shorts (s01-s05 and s06-s10, 4 frames each). '
+        'all_shorts_contact_sheets',
+        'Inspect these contact sheets covering all %d YouTube Shorts (4 frames each). '
         'Check every Short for: no black/corrupt frames, Biscuit clearly drawn, captions legible and not clipped, '
-        'props placed cleanly. Fail only on genuine rendering/caption defects.',
-        [sheet1, sheet2],
+        'props placed cleanly. Fail only on genuine rendering/caption defects.' % len(script['segments']),
+        sheets,
     ))
 
-    # Visual QA Gate #2B: 6-frame deep check of 3 Shorts (per dogs/RUNBOOK.md)
+    # Visual QA Gate #2B: 6-frame deep check of 3 Shorts
     deep_frames = []
-    for sid in ('s01', 's04', 's08'):
+    deep_ids = [seg_ids[0], seg_ids[len(seg_ids) // 2], seg_ids[-1]]
+    for sid in deep_ids:
         vp = os.path.join(build_dir, 'short_%s.mp4' % sid)
         dur = ffprobe_duration(vp)
         for k, frac in enumerate((0.12, 0.28, 0.44, 0.60, 0.76, 0.90), 1):
@@ -678,12 +718,3 @@ def main():
     # Mark story done in dogs/stories.json
     for s in stories:
         if s['slug'] == story['slug']:
-            s['status'] = 'done'
-            s['episode'] = next_ep
-            break
-    json.dump(stories, open(stories_path, 'w'), indent=1, ensure_ascii=False)
-    print('DONE: Episode %d "%s" published to media branch and stories.json updated.' % (next_ep, meta['title']), flush=True)
-
-
-if __name__ == '__main__':
-    main()

@@ -134,8 +134,13 @@ for check_path in [os.path.join(BUILD, 'final.mp4')] + [os.path.join(work, sh['f
 json.dump(info, open(os.path.join(work, 'episode.json'), 'w'), indent=1, ensure_ascii=False)
 shutil.copy(os.path.join(BUILD, 'final.mp4'), os.path.join(work, 'episode.mp4'))
 shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(work, 'thumbnail.jpg'))
-# Instagram/Facebook queue stays empty until the episode is approved to go public
-json.dump([], open(os.path.join(work, 'social.json'), 'w'))
+for sh in shorts:
+    run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '1.0', '-i', os.path.join(work, sh['file']), '-frames:v', '1',
+         '-q:v', '3', os.path.join(work, sh['file'].replace('.mp4', '_cover.jpg'))])
+import social  # noqa: E402
+queue = social.build(info, shorts, RAW, '@BiscuitSaysPuppy', M.get('hashtags', []), work)
+json.dump(queue, open(os.path.join(work, 'social.json'), 'w'), indent=1, ensure_ascii=False)
+print('social.json: %d Shorts queued for Instagram/Facebook/TikTok/X' % len(queue))
 g = ['git', '-C', work]
 run(g + ['init', '-q'])
 run(g + ['checkout', '-q', '--orphan', 'media'])

@@ -1,47 +1,139 @@
-"""social.json: the queue of Shorts for Instagram, Facebook, Pinterest and TikTok.
+"""social.json: the cross-platform queue of Shorts/Reels for Instagram, Facebook, TikTok, and X.
 
-YouTube gets every Short at once (scheduled). The other platforms can't schedule through their APIs, so a Make
-scenario reads social.json from the media branch every hour and posts each entry once its post_at has passed.
-The media branch is replaced every week, so build() carries over the previous video's Shorts that are not
-posted yet (their files are copied in as ep<N>_short<k>.mp4). Each Short has a vertical cover frame
-<file>_cover.jpg (Pinterest needs a cover image for video Pins).
+Written by dogs/publish.py on the media branch (and preserved across force-pushes so future Shorts
+from the previous episode are never lost before Make posts them).
+Make scenario 7329040 polls social.json every 3 hours and posts each entry once its post_at has passed.
 """
 import datetime as dt
 import json
 import os
+import re
 import time
 import urllib.request
 
+MAX_IG_HASHTAGS = 5
+CAPTION_MAX = 2000
+_HASHTAG = re.compile(r'#\w+')
+_YT_PHRASES = re.compile(r'(full video on youtube|watch on youtube|link in bio|youtube\.com|youtu\.be)', re.I)
 
-def _caption(title, handle, hashtags, platform):
-    t = title.replace(' #shorts', '').replace('#shorts', '').strip()
-    tags = [h if h.startswith('#') else '#' + h for h in hashtags][:4]
-    if platform == 'tiktok':
-        return ('%s %s' % (t, ' '.join(tags[:3]))).strip()[:150]
-    return '%s\n\nFull video on YouTube: %s\n\n%s' % (t, handle, ' '.join(tags + ['#reels']))
+BISCUIT_IG_TAGS = ['#talkingdog', '#goldenretrieverpuppy', '#dogmom', '#funnydogs', '#biscuitsays']
 
 
-def entry(episode, k, file, sh, handle, hashtags):
-    return {'episode': episode, 'k': k, 'file': file, 'post_at': sh['publish_at'],
-            'title': sh['title'].replace(' #shorts', ''),
-            'caption_instagram': _caption(sh['title'], handle, hashtags, 'instagram'),
-            'caption_facebook': _caption(sh['title'], handle, hashtags, 'facebook'),
-            'caption_tiktok': _caption(sh['title'], handle, hashtags, 'tiktok'),
-            'cover': file.replace('.mp4', '_cover.jpg'),
-            'key': 'ep%d-short%d' % (episode, k)}
+def _clean_title(title):
+    t = re.sub(r'\s*#shorts\b', '', str(title or ''), flags=re.I)
+    t = re.sub(r'\s*\|.*$', '', t).strip()
+    return t
+
+
+def _niche_hashtags(extra=None, limit=MAX_IG_HASHTAGS):
+    tags = []
+    for h in list(BISCUIT_IG_TAGS) + list(extra or []):
+        h = str(h).strip()
+        if not h:
+            continue
+        if not h.startswith('#'):
+            h = '#' + h
+        low = h.lower()
+        if low in ('#shorts', '#reels', '#viral', '#fyp', '#tenlevelsup'):
+            continue
+        if low not in [x.lower() for x in tags]:
+            tags.append(h)
+    return tags[:limit]
+
+
+def instagram_caption(title, episode_title='', extra_hashtags=None):
+    hook = _clean_title(title)
+    if hook and not hook.endswith(('?', '!', '.')):
+        hook += ' 🐾'
+    body = 'Biscuit is a 4-month-old golden retriever puppy who takes everything Mom says 100% literally.'
+    cta = 'Send this to a dog mom who would melt at this 💛 Would your dog do the same?'
+    tags = ' '.join(_niche_hashtags(extra_hashtags, MAX_IG_HASHTAGS))
+    cap = '\n\n'.join(p for p in (hook, body, cta, tags) if p)
+    lines = [p for p in cap.split('\n\n') if not (_YT_PHRASES.search(p) and not p.startswith('#'))]
+    cap = '\n\n'.join(lines)
+    found = _HASHTAG.findall(cap)
+    for h in found[MAX_IG_HASHTAGS:]:
+        cap = cap.replace(h, '', 1)
+    return cap.strip()[:CAPTION_MAX]
+
+
+def facebook_caption(title, handle, extra_hashtags=None):
+    hook = _clean_title(title)
+    tags = ' '.join(_niche_hashtags(extra_hashtags, 3))
+    return ('%s 🐶💛\n\nBiscuit and Mom strike again! Does your dog do this too? Tell us below!\n\n%s'
+            % (hook, tags)).strip()[:CAPTION_MAX]
+
+
+def tiktok_caption(title, extra_hashtags=None):
+    hook = _clean_title(title)
+    tags = ' '.join(_niche_hashtags(extra_hashtags, 4))
+    return ('%s 🐾 %s' % (hook, tags)).strip()[:220]
+
+
+def x_caption(title, extra_hashtags=None):
+    hook = _clean_title(title)
+    tags = ' '.join(_niche_hashtags(extra_hashtags, 2))
+    text = '%s 🐶 %s' % (hook, tags)
+    return text.strip()[:240]
+
+
+def reel_metadata():
+    return {
+        'ai_generated_audio': True,
+        'instagram_ai_label_required': True,
+        'instagram_ai_label_note': 'Animated talking puppy with AI voice: enable "Add AI label" if prompted.',
+        'reel_width': 1080,
+        'reel_height': 1920,
+        'reel_aspect_ratio': '9:16',
+    }
+
+
+def entry(episode, k, file, sh, handle, hashtags, episode_title=''):
+    e = {
+        'episode': episode,
+        'k': k,
+        'file': file,
+        'post_at': sh['publish_at'],
+        'title': sh['title'].replace(' #shorts', '').strip(),
+        'caption_instagram': instagram_caption(sh['title'], episode_title, hashtags),
+        'caption_facebook': facebook_caption(sh['title'], handle, hashtags),
+        'caption_tiktok': tiktok_caption(sh['title'], hashtags),
+        'caption_x': x_caption(sh['title'], hashtags),
+        'cover': file.replace('.mp4', '_cover.jpg'),
+        'key': 'ep%d-short%d' % (episode, k),
+    }
+    e.update(reel_metadata())
+    return e
+
+
+def _upgrade_carried(e, handle):
+    e = dict(e)
+    if e.get('title'):
+        e.setdefault('caption_instagram', instagram_caption(e['title']))
+        e.setdefault('caption_facebook', facebook_caption(e['title'], handle))
+        e.setdefault('caption_tiktok', tiktok_caption(e['title']))
+        e.setdefault('caption_x', x_caption(e['title']))
+    for k, v in reel_metadata().items():
+        e.setdefault(k, v)
+    return e
 
 
 def build(info, shorts, raw, handle, hashtags, tmpdir):
-    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags) for k, sh in enumerate(shorts, 1)]
+    ep_title = info.get('title', '')
+    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title)
+           for k, sh in enumerate(shorts, 1) if sh.get('publish_at')]
     try:
         prev = json.loads(urllib.request.urlopen(raw + '/social.json?nocache=%d' % time.time(), timeout=30).read())
-    except Exception:  # noqa: BLE001  (first run, or no queue yet)
+    except Exception:  # noqa: BLE001
         prev = []
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=26)  # Pinterest checks every 12 h since Dec 14, 2026 (Make operations); keep a margin
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=26)
     for e in prev:
         if e.get('episode') == info['episode']:
             continue
-        if dt.datetime.fromisoformat(e['post_at'].replace('Z', '+00:00')) < cutoff:
+        post_at = e.get('post_at') or ''
+        if not post_at:
+            continue
+        if dt.datetime.fromisoformat(post_at.replace('Z', '+00:00')) < cutoff:
             continue
         name = e['file'] if str(e.get('key', '')).startswith('extra-') else 'ep%d_short%d.mp4' % (e['episode'], e['k'])
         try:
@@ -50,10 +142,13 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
             print('could not carry over', e['file'], ex)
             continue
         cover = name.replace('.mp4', '_cover.jpg')
-        try:
-            urllib.request.urlretrieve(raw + '/' + e['cover'], os.path.join(tmpdir, cover))
-        except Exception:  # noqa: BLE001  (older queues have no cover; Make falls back to thumbnail.jpg)
+        if e.get('cover'):
+            try:
+                urllib.request.urlretrieve(raw + '/' + e['cover'], os.path.join(tmpdir, cover))
+            except Exception:  # noqa: BLE001
+                cover = ''
+        else:
             cover = ''
-        out.append(dict(e, file=name, cover=cover))
+        out.append(_upgrade_carried(dict(e, file=name, cover=cover), handle))
     out.sort(key=lambda e: e['post_at'])
     return out

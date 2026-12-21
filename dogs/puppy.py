@@ -327,9 +327,10 @@ class Puppy:
     # ---------------- per frame ----------------
     def draw(self, c, st):
         """st: dict with tilt (deg), hx, hy, ear_l, ear_r (deg), blink 0..1, look (dx, dy), mouth 0..1,
-        tail (deg), breathe 0..1, brow 0..1 (raised)."""
+        tail (deg), breathe 0..1, brow 0..1 (raised), emotion (str), blush (0..1), tongue (0..1)."""
         S = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kNone)
         L = self.L
+        emo = st.get('emotion') or 'happy'
         c.drawImage(L['shadow'], 0, 0, S)
         c.save()
         c.translate(720, 1170)
@@ -338,9 +339,10 @@ class Puppy:
         c.drawImage(L['tail'], 0, 0, S)
         c.restore()
         b = st.get('breathe', 0)
+        chest_puff = 0.025 if emo == 'proud' else 0.0
         c.save()
         c.translate(500, 1210)
-        c.scale(1 + 0.006 * b, 1 + 0.012 * b)
+        c.scale(1 + 0.006 * b + chest_puff, 1 + 0.012 * b + chest_puff)
         c.translate(-500, -1210)
         c.drawImage(L['body'], 0, 0, S)
         c.restore()
@@ -363,17 +365,34 @@ class Puppy:
             c.drawImage(L[key], 0, 0, S)
             c.restore()
         self._eyes(c, st)
+        blush = float(st.get('blush', 0.0))
+        if emo == 'heartwarming':
+            blush = max(blush, 0.78)
+        elif emo in ('proud', 'excited', 'happy'):
+            blush = max(blush, 0.25 if emo == 'happy' else 0.45)
+        if blush > 0.02:
+            self._blush(c, blush)
         m = clamp(st.get('mouth', 0))
-        if m > 0.02:
-            self._mouth_inside(c, m)
+        tongue = float(st.get('tongue', 0.0))
+        if emo in ('excited', 'zoomies') and m < 0.35:
+            tongue = max(tongue, 0.85)
+        if m > 0.02 or tongue > 0.05:
+            self._mouth_inside(c, max(m, 0.32 * tongue), tongue=tongue, t=st.get('t', 0))
         c.save()
-        c.translate(0, 34 * m)
+        c.translate(0, 34 * max(m, 0.22 * tongue))
         c.drawImage(L['chin'], 0, 0, S)
         c.restore()
         c.drawImage(L['muzzle'], 0, 0, S)
         if st.get('head_fx'):
             st['head_fx'](c)
         c.restore()
+
+    def _blush(self, c, alpha):
+        for sx in (-1, 1):
+            bx = 500 + sx * 138
+            by = 532
+            c.drawOval(skia.Rect(bx - 40, by - 22, bx + 40, by + 22),
+                       P('#ff7b96', 0.36 * clamp(alpha), blur=12))
 
     def _collar(self, c, st):
         s = skia.Path()
@@ -391,8 +410,43 @@ class Puppy:
         bl = clamp(st.get('blink', 0))
         lx, ly = st.get('look', (0, 0))
         brow = st.get('brow', 0)
+        emo = st.get('emotion') or 'happy'
+        t = st.get('t', 0)
+
+        # Proud / blissful curved happy eyes (^ ^) when not blinking
+        if emo == 'proud' and bl < 0.7:
+            for side, (ex, ey) in ((-1, EYE_L), (1, EYE_R)):
+                s = skia.Path()
+                s.moveTo(ex - 34, ey + 8)
+                s.quadTo(ex, ey - 24, ex + 34, ey + 8)
+                c.drawPath(s, P('#1c0f07', 0.95, stroke=9))
+                c.drawPath(s, P('#5a3214', 0.4, stroke=14, blur=3))
+                # happy raised brow
+                b = skia.Path()
+                by = ey - 54
+                b.moveTo(ex - 26, by + 4)
+                b.quadTo(ex, by - 10, ex + 26, by + 4)
+                c.drawPath(b, P('#f3d09c', 0.45, stroke=10, blur=4))
+            return
+
+        if emo == 'side_eye':
+            lx = 1.45 if lx >= 0 else -1.45
+            ly = -0.15
+            bl = max(bl, 0.38)
+        elif emo == 'guilty':
+            lx = 1.3 * math.sin(t * 2.6)
+            ly = -0.35
+        elif emo == 'puppy_eyes':
+            ly = -0.25
+
         for side, (ex, ey) in ((-1, EYE_L), (1, EYE_R)):
             es = st.get('eye_scale', 1.0)
+            if emo == 'puppy_eyes':
+                es = max(es, 1.22)
+            elif emo == 'dramatic':
+                es = max(es, 1.24)
+            elif emo in ('excited', 'zoomies'):
+                es = max(es, 1.12)
             rx, ry = 38 * es, 31 * es
             # dark rim (dogs have pigmented eyelids)
             c.drawOval(skia.Rect(ex - rx - 5, ey - ry - 5, ex + rx + 5, ey + ry + 5), P('#1c0f07', 0.95))
@@ -400,28 +454,42 @@ class Puppy:
             eye = skia.Path()
             eye.addOval(skia.Rect(ex - rx, ey - ry, ex + rx, ey + ry))
             c.clipPath(eye, skia.ClipOp.kIntersect, True)
-            c.drawRect(skia.Rect(ex - rx, ey - ry, ex + rx, ey + ry), P('#140a05'))
-            ix, iy = ex + lx * 9, ey + ly * 6
-            c.drawCircle(ix, iy, 31, P(shader=rad(ix - 4, iy + 6, 34, ['#8a5426', '#5a3214', '#2a160a', '#120804'], [0, 0.45, 0.8, 1])))
+            # sclera peek on side_eye / dramatic / guilty for hilarious comic readability
+            if emo in ('side_eye', 'dramatic', 'guilty'):
+                c.drawRect(skia.Rect(ex - rx, ey - ry, ex + rx, ey + ry), P('#f7f2ea'))
+            else:
+                c.drawRect(skia.Rect(ex - rx, ey - ry, ex + rx, ey + ry), P('#140a05'))
+            ix, iy = ex + lx * 11, ey + ly * 7
+            iris_r = 25 if emo == 'dramatic' else (33 if emo == 'puppy_eyes' else 31)
+            c.drawCircle(ix, iy, iris_r, P(shader=rad(ix - 4, iy + 6, iris_r + 3, ['#8a5426', '#5a3214', '#2a160a', '#120804'], [0, 0.45, 0.8, 1])))
             rnd = random.Random(side)
             for k in range(40):   # iris fibres
                 a = rnd.uniform(0, 2 * math.pi)
-                c.drawLine(ix + math.cos(a) * 12, iy + math.sin(a) * 12, ix + math.cos(a) * 28, iy + math.sin(a) * 28,
+                c.drawLine(ix + math.cos(a) * 10, iy + math.sin(a) * 10, ix + math.cos(a) * (iris_r - 3), iy + math.sin(a) * (iris_r - 3),
                            P('#b57a3e' if k % 3 else '#2a1408', 0.18, stroke=1.2))
-            c.drawCircle(ix, iy, 15, P('#030202'))
+            pupil_r = 9 if emo == 'dramatic' else (18 if emo == 'puppy_eyes' else 15)
+            c.drawCircle(ix, iy, pupil_r, P('#030202'))
             # wet shine: window reflection + small fill light
-            c.drawOval(skia.Rect(ex - 24, ey - 24, ex - 4, ey - 8), P('#ffffff', 0.92, blur=1.5))
+            c.drawOval(skia.Rect(ex - 24, ey - 24, ex - 4, ey - 8), P('#ffffff', 0.94, blur=1.4))
             c.drawOval(skia.Rect(ex - 30, ey - 28, ex + 4, ey - 2), P('#ffffff', 0.25, blur=6))
-            c.drawCircle(ex + 14, ey + 14, 4, P('#ffffff', 0.55, blur=1.2))
+            c.drawCircle(ex + 14, ey + 14, 4.5, P('#ffffff', 0.6, blur=1.2))
+            if emo in ('puppy_eyes', 'excited', 'heartwarming'):
+                # extra glistening anime-puppy twin sparkle!
+                c.drawCircle(ex - 16, ey + 10, 6.5, P('#ffffff', 0.88, blur=0.8))
+                c.drawCircle(ex + 16, ey - 14, 5.0, P('#ffffff', 0.82, blur=0.8))
+            if emo == 'puppy_eyes':
+                # watery lower-rim shimmer
+                c.drawOval(skia.Rect(ex - rx * 0.7, ey + ry * 0.45, ex + rx * 0.7, ey + ry * 1.05),
+                           P('#dff4ff', 0.35, blur=5))
             c.drawOval(skia.Rect(ex - rx, ey + ry * 0.2, ex + rx, ey + ry * 1.2), P('#fff6ea', 0.10, blur=6))
-            c.drawRect(skia.Rect(ex - rx, ey - ry, ex + rx, ey - ry + 16), P('#000000', 0.45, blur=6))
-            # upper lid (blink) in fur color
+            c.drawRect(skia.Rect(ex - rx, ey - ry, ex + rx, ey - ry + 16), P('#000000', 0.40, blur=6))
+            # upper lid (blink / side_eye) in fur color
             lid_y = ey - ry - 2 + (2 * ry + 6) * bl + (-4 if brow > 0.5 else 0)
             lid = skia.Path()
             lid.moveTo(ex - rx - 8, ey - ry - 10)
             lid.lineTo(ex + rx + 8, ey - ry - 10)
             lid.lineTo(ex + rx + 8, lid_y - 4)
-            lid.quadTo(ex, lid_y + 10, ex - rx - 8, lid_y - 4)
+            lid.quadTo(ex, lid_y + (2 if emo == 'side_eye' else 10), ex - rx - 8, lid_y - 4)
             lid.close()
             c.drawPath(lid, P(shader=lin(0, ey - ry - 10, 0, lid_y + 8, ['#d9a266', '#b67b42'])))
             c.restore()
@@ -429,23 +497,38 @@ class Puppy:
             if bl > 0.05:
                 s = skia.Path()
                 s.moveTo(ex - rx, lid_y + 1)
-                s.quadTo(ex, lid_y + 13, ex + rx, lid_y + 1)
+                s.quadTo(ex, lid_y + (4 if emo == 'side_eye' else 13), ex + rx, lid_y + 1)
                 c.drawPath(s, P('#1c0f07', 0.95, stroke=4))
-            # brow fur (expression)
+            # brow fur (emotion-specific expression)
             s = skia.Path()
             by = ey - 50 - 10 * brow
-            s.moveTo(ex - 30 * side * -1 - 10, by + 6)
-            s.quadTo(ex, by - 6, ex + 30 * side, by + 4)
-            c.drawPath(s, P('#f3d09c', 0.35, stroke=10, blur=4))
+            if emo in ('puppy_eyes', 'guilty'):
+                # upturned pleading inner eyebrows!
+                s.moveTo(ex - 28 * side, by - 14)
+                s.quadTo(ex, by - 4, ex + 28 * side, by + 12)
+            elif emo == 'side_eye':
+                # one arched skeptical brow, one flat
+                arch = -14 if side == 1 else 4
+                s.moveTo(ex - 28, by + 4)
+                s.quadTo(ex, by + arch, ex + 28, by + 4)
+            elif emo == 'confused':
+                arch = -14 if side == -1 else 10
+                s.moveTo(ex - 28, by + 4)
+                s.quadTo(ex, by + arch, ex + 28, by + 2)
+            else:
+                s.moveTo(ex - 30 * side * -1 - 10, by + 6)
+                s.quadTo(ex, by - 6, ex + 30 * side, by + 4)
+            c.drawPath(s, P('#f3d09c', 0.48, stroke=11, blur=4))
 
-    def _mouth_inside(self, c, m):
+    def _mouth_inside(self, c, m, tongue=0.0, t=0.0):
         nx, ny = NOSE
         top = ny + 58
         h = 10 + 46 * m
         r = skia.Rect(nx - 62, top - 6, nx + 62, top + h)
         c.drawOval(r, P('#2a0d0d'))
         c.drawOval(skia.Rect(nx - 50, top - 2, nx + 50, top + h * 0.6), P('#4a1616', 0.8))
-        # tongue
-        c.drawOval(skia.Rect(nx - 40, top + h * 0.35, nx + 40, top + h + 10),
-                   P(shader=rad(nx - 8, top + h * 0.6, 50, ['#f39aa2', '#d9606e', '#a83a48'])))
-        c.drawLine(nx, top + h * 0.45, nx, top + h, P('#a8404c', 0.6, stroke=2))
+        # tongue (longer & bouncy when panting/excited!)
+        extra = 28 * clamp(tongue) + (4 * math.sin(t * 14) * clamp(tongue))
+        c.drawOval(skia.Rect(nx - 38, top + h * 0.30, nx + 38, top + h + 12 + extra),
+                   P(shader=rad(nx - 8, top + h * 0.6, 54 + extra * 0.5, ['#ffadb8', '#e66778', '#b03e4d'])))
+        c.drawLine(nx, top + h * 0.42, nx, top + h + extra * 0.7, P('#a8404c', 0.6, stroke=2.4))

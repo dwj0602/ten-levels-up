@@ -33,6 +33,8 @@ A = ap.parse_args()
 EP = os.path.abspath(A.ep)
 BUILD = os.path.join(EP, 'build')
 S = json.load(open(os.path.join(EP, 'script.json')))
+META_PATH = os.path.join(EP, 'meta.json')
+M = json.load(open(META_PATH)) if os.path.exists(META_PATH) else {}
 TL = json.load(open(os.path.join(BUILD, 'timeline.json')))
 SEGS = {s['id']: s for s in S['segments']}
 TLS = {s['id']: s for s in TL['segments']}
@@ -52,7 +54,16 @@ PROPS = {
     'paper': ([SC.paper_roll], [], []),
     'wrapped': ([SC.paper_roll], [SC.wrapped_body], [SC.bow_head]),
     'bone': ([SC.bone], [], []), 'gift': ([SC.gift], [], []), 'duck': ([SC.duck], [], []),
+    'shoe': ([SC.shoe], [], []), 'phone': ([SC.phone], [], []), 'cheese': ([SC.cheese], [], []),
+    'leash': ([SC.leash], [], []), 'tennis_ball': ([SC.tennis_ball], [], []),
+    'treat_bag': ([SC.treat_bag], [], []), 'vacuum': ([SC.vacuum], [], []),
+    'laptop': ([SC.laptop], [], []), 'bubbles': ([], [], [SC.bubbles]),
+    'squirrel': ([SC.squirrel], [], []), 'blanket': ([], [SC.blanket], []),
+    'delivery_box': ([SC.delivery_box], [], []), 'heart_card': ([SC.heart_card], [], []),
+    'coffee_mug': ([SC.coffee_mug], [], []),
 }
+
+USE_SANTA = bool(M.get('santa_hat', 'christmas' in S.get('slug', '')))
 
 
 def smooth(prev, tgt, k):
@@ -73,7 +84,7 @@ class Seg:
         t = rnd.uniform(0.8, 2.0)
         while t < self.t['dur'] + 2:
             self.blinks.append(t)
-            t += rnd.uniform(2.2, 4.6)
+            t += rnd.uniform(2.2, 4.4)
 
     def line_at(self, t):
         cur = None
@@ -92,25 +103,45 @@ class Seg:
         ln = self.line_at(t) or self.lines[0]
         sp = self.speaking(t)
         listen = ln['who'] == 'mom'
+        emo = ln.get('emotion') or ('sleepy' if ln.get('sleepy', 0) > 0.5 else 'happy')
         tilt = ln.get('tilt', 0)
-        if listen and 'tilt' not in ln:
-            tilt = 9 if (self.lines.index(ln) % 2) else -9
-        look = LOOKS[ln.get('look', 'camera')]
-        ears = {'up': -12, 'down': 14}.get(ln.get('ears'), -4 if listen else 0)
-        zoom = ln.get('zoom', 1.0 + (0.06 if listen else 0))
+        if 'tilt' not in ln:
+            if emo == 'confused':
+                tilt = 15 if (self.lines.index(ln) % 2) else -15
+            elif emo == 'puppy_eyes':
+                tilt = -8
+            elif listen:
+                tilt = 9 if (self.lines.index(ln) % 2) else -9
+        look = LOOKS.get(ln.get('look', 'camera'), (0, 0))
+        ears_val = ln.get('ears')
+        if ears_val:
+            ears = {'up': -13, 'down': 15}.get(ears_val, 0)
+        elif emo in ('puppy_eyes', 'guilty'):
+            ears = 15
+        elif emo in ('excited', 'dramatic', 'zoomies'):
+            ears = -13
+        else:
+            ears = -4 if listen else 0
+        default_zoom = 1.0 + (0.06 if listen else 0)
+        if emo in ('dramatic', 'puppy_eyes', 'side_eye'):
+            default_zoom = max(default_zoom, 1.14)
+        zoom = ln.get('zoom', default_zoom)
         hy = 0
         if ln.get('howl') and sp is ln and t - ln['start'] > ln['dur'] * 0.35:
             hy, tilt, look = -30, 0, (0, -1)
+        eye = 1.16 if (ln.get('wide') or emo in ('dramatic', 'puppy_eyes')) else 1.0
+        sleepy = ln.get('sleepy', 0.85 if emo == 'sleepy' else 0)
         return dict(tilt=tilt, lx=look[0], ly=look[1], ears=ears, zoom=zoom, hy=hy,
-                    sleepy=ln.get('sleepy', 0), eye=1.14 if ln.get('wide') else 1.0), ln, sp
+                    sleepy=sleepy, eye=eye, emotion=emo), ln, sp
 
     def frame_state(self, f):
         t = f / FPS
         tg, ln, sp = self.targets(t)
         st = self.state
-        for k, rate in (('tilt', 0.12), ('lx', 0.25), ('ly', 0.25), ('ears', 0.15), ('zoom', 0.06), ('hy', 0.15),
-                        ('sleepy', 0.05), ('eye', 0.2)):
+        for k, rate in (('tilt', 0.14), ('lx', 0.25), ('ly', 0.25), ('ears', 0.16), ('zoom', 0.08), ('hy', 0.16),
+                        ('sleepy', 0.06), ('eye', 0.22)):
             st[k] = smooth(st[k], tg[k], rate)
+        emo = tg['emotion']
         m = self.mouth[f] if f < len(self.mouth) else 0
         if sp is None or sp['who'] != 'biscuit':
             m = 0
@@ -122,104 +153,124 @@ class Seg:
                 blink = math.sin(math.pi * (t - b) / 0.16)
         sl = st['sleepy']
         blink = max(blink, clamp(sl * 0.75 + (0.25 if sl > 0.9 and t > ln['start'] + 0.6 else 0) * sl))
-        wag = (ln or {}).get('tail') == 'wag'
-        tail = 20 * math.sin(2 * math.pi * 3.2 * t) if wag else 5 * math.sin(2 * math.pi * 0.6 * t)
+        wag = (ln or {}).get('tail') == 'wag' or emo in ('excited', 'zoomies', 'happy', 'proud', 'heartwarming')
+        wag_hz = 4.6 if emo == 'zoomies' else (3.4 if wag else 0.7)
+        wag_amp = 26 if emo == 'zoomies' else (20 if wag else 6)
+        tail = wag_amp * math.sin(2 * math.pi * wag_hz * t)
         bounce = 0
-        if ln and ln.get('bounce') and sp is ln:
-            bounce = -abs(math.sin(2 * math.pi * 2.2 * t)) * 24
-        talk_bob = 3 * math.sin(t * 9) * m
+        if ((ln and ln.get('bounce')) or emo in ('excited', 'zoomies')) and sp is ln:
+            bounce = -abs(math.sin(2 * math.pi * (3.2 if emo == 'zoomies' else 2.2) * t)) * (30 if emo == 'zoomies' else 22)
+        talk_bob = 3.2 * math.sin(t * 9.5) * m
         micro = 2.2 * noise1(t * 0.7, self.idx)
-        tilt = st['tilt'] + micro + (1.5 * math.sin(t * 5) if sp is not None and sp['who'] == 'biscuit' else 0)
+        tilt = st['tilt'] + micro + (1.8 * math.sin(t * 5.2) if sp is not None and sp['who'] == 'biscuit' else 0)
         ear_lag = -0.5 * (tilt - st['tilt']) * 3
+        # Confused gets one ear perked up, one ear flopped!
+        ear_l = st['ears'] + ear_lag + 2 * math.sin(t * 1.7) + (-14 if emo == 'confused' else 0)
+        ear_r = st['ears'] - ear_lag + 2 * math.sin(t * 1.9 + 1) + (12 if emo == 'confused' else 0)
         return dict(t=t, tilt=tilt, hx=1.5 * noise1(t * 0.5, 9), hy=st['hy'] + bounce + talk_bob + 4 * sl,
-                    ear_l=st['ears'] + ear_lag + 2 * math.sin(t * 1.7), ear_r=st['ears'] - ear_lag + 2 * math.sin(t * 1.9 + 1),
+                    ear_l=ear_l, ear_r=ear_r,
                     blink=blink, look=(st['lx'] + 0.08 * noise1(t * 1.3, 3), st['ly']), mouth=m, tail=tail,
                     breathe=0.5 + 0.5 * math.sin(t * 2 * math.pi / (2.6 if sl < 0.5 else 4.2)),
-                    brow=1.0 if (ln and (ln.get('wide') or ln.get('ears') == 'up')) else 0,
-                    eye_scale=st['eye'], zoom=st['zoom'], bounce=bounce, line=ln, speaking=sp)
+                    brow=1.0 if (ln and (ln.get('wide') or ln.get('ears') == 'up' or emo in ('excited', 'dramatic'))) else 0,
+                    eye_scale=st['eye'], zoom=st['zoom'], bounce=bounce, line=ln, speaking=sp, emotion=emo)
 
 
 # ---------------- overlays ----------------
 def caption(c, seg, t):
     sp = seg.speaking(t)
     if sp is None or sp['who'] == 'sfx':
-        # keep the last line up briefly after it ends, so it can be read
         last = None
         for ln in seg.lines:
-            if ln['who'] != 'sfx' and ln['start'] + ln['dur'] < t <= ln['start'] + ln['dur'] + 0.35:
+            if ln['who'] != 'sfx' and ln['start'] + ln['dur'] < t <= ln['start'] + ln['dur'] + 0.30:
                 last = ln
         if last is None:
             return
         sp = last
     words = sp['text'].split()
+    if not words:
+        return
     lens = [len(w) + 2 for w in words]
     tot = sum(lens)
     p = clamp((t - sp['start']) / max(0.1, sp['dur']))
     acc, cur = 0, len(words) - 1
+    word_p = 0.0
     for i, L in enumerate(lens):
+        prev_acc = acc
         acc += L
         if acc / tot >= p:
             cur = i
+            word_p = clamp((p * tot - prev_acc) / max(1, L))
             break
     mom = sp['who'] == 'mom'
-    size = 58 if mom else 84
-    # chunks of up to 4 words, showing the chunk with the current word
+    size = 56 if mom else 86
+    # chunks of up to 4 words
     chunks, ch = [], []
     for i, w in enumerate(words):
         ch.append(i)
-        if len(ch) == 4 or w.endswith(('.', '?', '!', ',')) and len(ch) >= 2:
+        if len(ch) == 4 or (w.endswith(('.', '?', '!', ',')) and len(ch) >= 2):
             chunks.append(ch)
             ch = []
     if ch:
         chunks.append(ch)
     chunk = next(cc for cc in chunks if cur in cc)
     ws = [words[i].upper() for i in chunk]
-    y = 1560
+    y = 1525
     if mom:
         label = 'MOM'
         line_s = ' '.join(ws)
+        while tw(line_s, size, 'black') > VW - 160 and size > 36:
+            size -= 3
         w = tw(line_s, size, 'black')
-        c.drawRoundRect(skia.Rect(540 - w / 2 - 40, y - size - 70, 540 + w / 2 + 40, y + 28), 30, 30, P('#000000', 0.55))
-        text(c, label, 540, y - size - 14, 34, 'black', '#ffb3c7')
+        c.drawRoundRect(skia.Rect(540 - w / 2 - 44, y - size - 68, 540 + w / 2 + 44, y + 28), 32, 32, P('#1a1018', 0.68))
+        c.drawRoundRect(skia.Rect(540 - w / 2 - 44, y - size - 68, 540 + w / 2 + 44, y + 28), 32, 32, P('#ffb3c7', 0.55, stroke=3))
+        text(c, label, 540, y - size - 16, 32, 'black', '#ffb3c7')
         text(c, line_s, 540, y, size, 'black', '#ffffff')
         return
     gap = size * 0.28
     widths = [tw(w, size, 'black') for w in ws]
     total = sum(widths) + gap * (len(ws) - 1)
-    if total > VW - 80:   # shrink long chunks
-        k = (VW - 80) / total
+    if total > VW - 96:
+        k = (VW - 96) / total
         size *= k
         widths = [w * k for w in widths]
         gap *= k
-        total = VW - 80
+        total = VW - 96
     x = 540 - total / 2
-    pop = 1.0
     for j, (i, w) in enumerate(zip(chunk, ws)):
         active = i == cur
         colr = '#ffd21f' if active else '#ffffff'
-        text(c, w, x, y, size, 'black', colr, align='left', stroke=14, stroke_col='#111111')
+        # bouncy pop scale on the active word!
+        sc = (1.0 + 0.13 * math.sin(math.pi * min(1.0, word_p * 2.2))) if active else 1.0
+        cx_w = x + widths[j] / 2
+        c.save()
+        c.translate(cx_w, y - size * 0.35)
+        c.scale(sc, sc)
+        c.translate(-cx_w, -(y - size * 0.35))
+        text(c, w, x, y, size, 'black', colr, align='left', stroke=15, stroke_col='#18100a')
+        c.restore()
         x += widths[j] + gap
 
 
 def title_card(c, seg, t):
     n = seg.idx + 1
-    if t < 2.6:
-        a = clamp(t / 0.15) * clamp((2.6 - t) / 0.3)
-        y0 = 300 - 40 * (1 - eio(clamp(t / 0.35)))
+    if t < 2.2:
+        a = clamp(t / 0.14) * clamp((2.2 - t) / 0.28)
+        y0 = 265 - 36 * (1 - eio(clamp(t / 0.32)))
         name = seg.s['name'].upper()
-        size = 78
-        while tw(name, size, 'black') > VW - 140 and size > 44:
+        size = 74
+        while tw(name, size, 'black') > VW - 140 and size > 42:
             size -= 4
-        w = max(tw(name, size, 'black'), tw(S['series'].upper(), 38, 'black')) + 80
-        c.drawRoundRect(skia.Rect(540 - w / 2, y0 - 70, 540 + w / 2, y0 + size + 50), 34, 34, P('#000000', 0.55 * a))
-        text(c, S['series'].upper(), 540, y0, 38, 'black', '#ffd21f', a=a)
-        text(c, name, 540, y0 + size + 6, size, 'black', '#ffffff', a=a, stroke=6, stroke_col='#000000')
+        w = max(tw(name, size, 'black'), tw(S['series'].upper(), 36, 'black')) + 84
+        c.drawRoundRect(skia.Rect(540 - w / 2, y0 - 66, 540 + w / 2, y0 + size + 46), 34, 34, P('#1b120a', 0.68 * a))
+        c.drawRoundRect(skia.Rect(540 - w / 2, y0 - 66, 540 + w / 2, y0 + size + 46), 34, 34, P('#ffd21f', 0.6 * a, stroke=4))
+        text(c, S['series'].upper(), 540, y0, 36, 'black', '#ffd21f', a=a)
+        text(c, name, 540, y0 + size + 6, size, 'black', '#ffffff', a=a, stroke=6, stroke_col='#140d07')
     else:
-        a = clamp((t - 2.6) / 0.3)
+        a = clamp((t - 2.2) / 0.28)
         lab = 'PART %d OF %d' % (n, len(ORDER))
-        w = tw(lab, 34, 'black') + 44
-        c.drawRoundRect(skia.Rect(40, 130, 40 + w, 190), 30, 30, P('#000000', 0.45 * a))
-        text(c, lab, 40 + w / 2, 172, 34, 'black', '#ffffff', a=a)
+        w = tw(lab, 32, 'black') + 44
+        c.drawRoundRect(skia.Rect(40, 125, 40 + w, 182), 28, 28, P('#1b120a', 0.52 * a))
+        text(c, lab, 40 + w / 2, 165, 32, 'black', '#ffd21f', a=a)
 
 
 GRAIN = None
@@ -230,9 +281,9 @@ def grain(c, f):
     if GRAIN is None:
         GRAIN = []
         rng = np.random.default_rng(1)
-        for k in range(6):
-            a = (rng.normal(128, 40, (VH // 2, VW // 2))).clip(0, 255).astype(np.uint8)
-            rgba = np.dstack([a, a, a, np.full_like(a, 14)])
+        for _ in range(6):
+            a = (rng.normal(128, 36, (VH // 2, VW // 2))).clip(0, 255).astype(np.uint8)
+            rgba = np.dstack([a, a, a, np.full_like(a, 12)])
             GRAIN.append(skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType))
     c.save()
     c.scale(2, 2)
@@ -250,7 +301,7 @@ PUPPY = None
 def setup():
     global BGS, PUPPY
     if BGS is None:
-        BGS = SC.backgrounds()
+        BGS = SC.backgrounds(christmas=USE_SANTA)
         PUPPY = PUP.Puppy()
 
 
@@ -259,6 +310,7 @@ def draw_frame(c, seg, f):
     stt = seg.frame_state(f)
     t = stt['t']
     ln = stt['line'] or {}
+    emo = stt.get('emotion') or 'happy'
     prop = ln.get('prop')
     floor_fx, body_fx, head_fx = PROPS.get(prop, ([], [], []))
     head_fx = list(head_fx)
@@ -266,41 +318,31 @@ def draw_frame(c, seg, f):
         head_fx.append(SC.crumbs)
     if ln.get('snowflake') and t > ln['start'] + 0.5:
         head_fx.append(SC.snowflake_nose)
-    if seg.scene == 'morning':
+    if USE_SANTA and seg.scene == 'morning':
         head_fx.insert(0, SC.santa_hat)
+    if emo in ('confused', 'dramatic', 'heartwarming', 'excited', 'proud', 'guilty', 'sleepy', 'zoomies'):
+        head_fx.append(lambda cc, tt, _e=emo: SC.emotion_fx(cc, _e, tt))
     stt['body_fx'] = (lambda cc: [fn(cc, t) for fn in body_fx]) if body_fx else None
     stt['head_fx'] = (lambda cc: [fn(cc, t) for fn in head_fx]) if head_fx else None
-    # camera: zoom on the face + handheld drift (+ shake on a crash)
+
     shake = 0
     sp = stt['speaking']
-    if sp is not None and sp['who'] == 'sfx' and sp.get('sfx') == 'crash':
-        shake = 14 * math.exp(-(t - sp['start']) * 3)
+    if sp is not None and sp.get('who') == 'sfx' and sp.get('sfx') in ('crash', 'bark_yip', 'doorbell'):
+        u = clamp((t - sp['start']) / 0.45)
+        shake = 18 * (1 - u) * math.sin(u * 38)
     z = stt['zoom']
-    hx = 5 * noise1(t * 0.35, 1) + shake * math.sin(t * 60)
-    hy = 6 * noise1(t * 0.3, 2) + shake * math.cos(t * 53)
-    rot = 0.35 * noise1(t * 0.25, 3)
-    c.clear(skia.ColorBLACK)
+    dx = 6 * noise1(t * 0.4, 2) + shake
+    dy = 5 * noise1(t * 0.35, 5)
     c.save()
-    c.translate(FACE[0] + hx, FACE[1] + hy)
-    c.rotate(rot)
+    c.translate(FACE[0] + dx, FACE[1] + dy)
     c.scale(z, z)
     c.translate(-FACE[0], -FACE[1])
-    # background moves less than Biscuit (parallax), so the zoom feels like a real lens
-    c.save()
-    bz = 1 + (z - 1) * 0.35
-    c.translate(FACE[0], FACE[1])
-    c.scale(bz / z, bz / z)
-    c.translate(-FACE[0], -FACE[1])
-    c.translate(FACE[0], FACE[1])
-    c.scale(1.1, 1.1)
-    c.translate(-FACE[0], -FACE[1])
-    c.drawImage(BGS[seg.scene], 0, 0, skia.SamplingOptions(skia.FilterMode.kLinear))
-    c.restore()
+    bg_img = BGS.get(seg.scene) or BGS['living']
+    c.drawImage(bg_img, 0, 0)
     if seg.scene == 'snow':
-        c.save()
-        p = skia.Paint()
-        SC.snowfall(c, t, seed=1, n=70, near=False)
-        c.restore()
+        SC.snowfall(c, t, seed=1, n=50, near=False)
+    elif seg.scene in ('living', 'morning', 'kitchen', 'bedroom', 'park', 'front_door'):
+        SC.sunlight_motes(c, t, seed=seg.idx + 3, n=16)
     c.save()
     c.translate(PUP_X, PUP_Y)
     c.scale(PUP_SCALE, PUP_SCALE)
@@ -309,73 +351,50 @@ def draw_frame(c, seg, f):
         fn(c, t)
     c.restore()
     if seg.scene == 'snow':
-        SC.snowfall(c, t, seed=5, n=40, near=True)
+        SC.snowfall(c, t, seed=2, n=36, near=True)
     c.restore()
-    # flash on crash
-    if shake > 6:
-        c.drawRect(skia.Rect(0, 0, VW, VH), P('#ffffff', 0.25 * (shake / 14)))
-    # phone-camera look: warm grade, vignette, grain
-    if seg.scene == 'night':
-        c.drawRect(skia.Rect(0, 0, VW, VH), P('#1a1440', 0.18))
-    c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=rad(VW / 2, VH * 0.52, VH * 0.75,
-                                                    [('#000000', 0), ('#000000', 0), ('#000000', 0.42)], [0, 0.55, 1])))
+    # subtle warm cinematic vignette
+    c.drawRect(skia.Rect(0, 0, VW, VH), P(shader=rad(VW / 2, VH * 0.48, VH * 0.72,
+                                                     [('#000000', 0.0), ('#000000', 0.0), ('#140c06', 0.36)],
+                                                     [0.0, 0.58, 1.0])))
     grain(c, f)
     title_card(c, seg, t)
     caption(c, seg, t)
 
 
-def surface():
-    arr = np.zeros((VH, VW, 4), np.uint8)
-    s = skia.Surface(arr, colorType=skia.kRGBA_8888_ColorType)
-    return arr, s, s.getCanvas()
-
-
-def still(sid, t):
-    import PIL.Image as I
-    seg = Seg(sid)
-    arr, s, c = surface()
-    f = int(t * FPS)
-    for k in range(0, f + 1):   # advance smoothing state
-        seg.frame_state(k) if k < f else None
-    draw_frame(c, seg, f)
-    os.makedirs(os.path.join(BUILD, 'stills'), exist_ok=True)
-    fn = os.path.join(BUILD, 'stills', '%s_%05.2f.jpg' % (sid, t))
-    I.fromarray(arr[:, :, :3].copy()).save(fn, quality=88)
-    return fn
-
-
-def render(sid):
-    seg = Seg(sid)
-    arr, s, c = surface()
-    n = seg.t['frames']
-    out = os.path.join(BUILD, 'short_%s.mp4' % sid)
-    tmp = out + '.tmp.mp4'
-    wav = os.path.join(BUILD, 'seg_%s.wav' % sid)
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (VW, VH),
-           '-r', str(FPS), '-i', '-', '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast',
-           '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart',
-           '-threads', '1', tmp]
-    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+def render_seg(sid):
     t0 = time.time()
-    for f in range(n):
+    seg = Seg(sid)
+    nf = seg.t['frames']
+    arr = np.zeros((VH, VW, 4), np.uint8)
+    surf = skia.Surface(arr, colorType=skia.kRGBA_8888_ColorType)
+    c = surf.getCanvas()
+    out = os.path.join(BUILD, 'short_%s.mp4' % sid)
+    wav = os.path.join(BUILD, 'seg_%s.wav' % sid)
+    cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (VW, VH),
+           '-r', str(FPS), '-i', '-', '-i', wav, '-map', '0:v', '-map', '1:a',
+           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for f in range(nf):
         draw_frame(c, seg, f)
         p.stdin.write(arr.tobytes())
     p.stdin.close()
-    rc = p.wait()
-    if rc == 0:
-        os.replace(tmp, out)
-    print('%s: %d frames in %.0fs rc=%d' % (sid, n, time.time() - t0, rc), flush=True)
-    return rc
+    if p.wait() != 0:
+        raise RuntimeError('ffmpeg failed on %s' % sid)
+    print('%s: %d frames in %.1fs -> %s' % (sid, nf, time.time() - t0, os.path.basename(out)), flush=True)
 
 
-if __name__ == '__main__':
-    if A.still:
-        for spec in A.still:
-            sid, tt = spec.split(':')
-            print(still(sid, float(tt)))
-        sys.exit(0)
-    ids = A.only.split(',') if A.only else ORDER
-    from multiprocessing import Pool
-    with Pool(A.jobs) as pool:
-        rcs = pool.map(render, ids)
-    sys.exit(0 if all(r == 0 for r in rcs) else 1)
+def render_stills(specs):
+    out = os.path.join(BUILD, 'stills')
+    os.makedirs(out, exist_ok=True)
+    arr = np.zeros((VH, VW, 4), np.uint8)
+    surf = skia.Surface(arr, colorType=skia.kRGBA_8888_ColorType)
+    c = surf.getCanvas()
+    for spec in specs:
+        sid, ts = spec.split(':')
+        seg = Seg(sid)
+        f = int(float(ts) * FPS)
+        for i in range(max(0, f - 25), f + 1):
+            seg.frame_state(i)
+        draw_frame(c, seg, f)

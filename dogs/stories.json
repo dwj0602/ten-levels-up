@@ -30,23 +30,58 @@
   "episode": 12
  },
  {
-  "slug": "valentines-day",
+  "slug": "cheese-tax-negotiations",
   "status": "todo",
-  "idea": "Valentine's Day: Biscuit makes Mom a card (pawprints), learns what a crush is, the neighbor's cat, gives his heart-shaped toy."
+  "idea": "Biscuit enforces the mandatory Cheese Tax whenever Mom opens the fridge: hearing the wrapper from three rooms away, citing Puppy Law, Mom trying to pay with a carrot, the dramatic puppy-eyes courtroom appeal, winning the golden cheddar slice, and declaring himself Chief Cheese Inspector."
  },
  {
-  "slug": "first-walk-in-the-park",
+  "slug": "mom-put-on-shoes",
   "status": "todo",
-  "idea": "First walk in the park: squirrels are 'tree puppies', other dogs, a stick that is too big, a duck he wants to meet."
+  "idea": "Mom puts on her leaving shoes (ultimate betrayal): Biscuit spots the sneakers by the front door, launches Operation Stay Home by sitting on her shoe, negotiates a 10-minute trip that feels like 7 dog years, guards the door window, and explodes into full zoomies when Mom returns."
+ },
+ {
+  "slug": "moms-glowing-rectangle",
+  "status": "todo",
+  "idea": "Biscuit investigates Mom's mysterious glowing rectangle (her phone) that steals her attention: trying to poke it with his nose, noticing she is actually watching other dogs on it (betrayal!), staging a cuteness protest, photobombing her selfie, and getting Mom to put the phone down for belly rubs."
+ },
+ {
+  "slug": "the-vacuum-monster",
+  "status": "todo",
+  "idea": "Mom rolls out the roaring red floor monster (the vacuum): Biscuit issues a household red alert, heroically barks from safely behind the couch, accuses it of eating his favorite fuzzies, watches Mom turn it off with one button (she is a wizard), and celebrates victory with a squeaky duck."
  },
  {
   "slug": "mom-works-from-home",
   "status": "todo",
-  "idea": "Mom works from home: Biscuit joins the video call, guards the laptop, the important meeting, office snacks, 'employee of the month'."
+  "idea": "Mom works from home: Biscuit insists he is her assistant, hijacks the laptop video call so coworkers adore him, audits her coffee mug and office snacks, naps dramatically on her feet under the desk, and demands Employee of the Month paid in treats."
  },
  {
-  "slug": "grocery-day",
+  "slug": "car-ride-mystery",
   "status": "todo",
-  "idea": "Mom unpacks groceries: Biscuit inspects every bag, the crinkly bag, the vegetable he hates, the treat aisle report."
+  "idea": "Mom grabs the car keys — every car ride is a 50/50 gamble between the magical Park and the suspicious Vet: Biscuit checks the street signs like a detective, sticks his nose toward the breeze, panics at a left turn, then loses his mind when they pull up to the sunny park."
+ },
+ {
+  "slug": "bedtime-pillow-heist",
+  "status": "todo",
+  "idea": "Bedtime with Mom: Biscuit claims 90% of the bed while insisting he is just a tiny 4-month-old baby, steals the warm pillow, negotiates 'five more minutes' of lights on, hears a mysterious floorboard creak, and curls up peacefully by Mom's side."
+ },
+ {
+  "slug": "delivery-doorbell-alert",
+  "status": "todo",
+  "idea": "The doorbell rings! Biscuit declares DEFCON 1 at the front door, warns Mom about the cardboard box outside, inspects it like a customs officer hoping it is a giant treat shipment, discovers it is just Mom's socks, and claims the empty box as his new fort."
+ },
+ {
+  "slug": "grocery-bag-inspection",
+  "status": "todo",
+  "idea": "Mom unpacks groceries in the kitchen: Biscuit is Chief Customs Officer inspecting every crinkly bag, recoiling in horror at broccoli, locking onto the golden treat bag, accidentally knocking a roll of paper, and earning one crisp crunchy payment for his hard work."
+ },
+ {
+  "slug": "first-walk-in-the-park",
+  "status": "todo",
+  "idea": "First walk in the sunny park: Biscuit calls squirrels 'tree puppies', tries to carry a stick three times bigger than him, politely introduces himself to a suspicious duck, gets tangled in his red leash, and proudly trots home beside Mom."
+ },
+ {
+  "slug": "valentines-day",
+  "status": "todo",
+  "idea": "Valentine's Day with Mom: Biscuit tries to make Mom a pawprint heart card, asks Mom what a crush is, gives side-eye to the neighbor's cat through the window, presents his favorite squeaky heart, and gives Mom the sweetest Valentine message."
  }
 ]
