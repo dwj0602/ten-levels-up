@@ -94,10 +94,28 @@ jobs:
             echo "::group::Bank build $i of $COUNT"
             if python3 dogs/build_episode.py --bank --jobs 4; then OK=$((OK+1)); FAILS=0; else FAILS=$((FAILS+1)); fi
             echo "::endgroup::"
+            # keep this build's QA report and frames outside episodes/, so git clean below cannot delete them
+            QA_KEEP="${RUNNER_TEMP:-/tmp}/qa-keep/build_$i"
+            mkdir -p "$QA_KEEP"
+            for d in episodes dogs/episodes; do
+              [[ -d "$d" ]] && cp -a --parents "$d" "$QA_KEEP/" 2>/dev/null || true
+            done
             git clean -fdxq -- episodes dogs/episodes 2>/dev/null || true   # free the disk between builds
             git checkout -q -- . 2>/dev/null || true
             if (( FAILS >= 3 )); then echo "3 failed builds in a row (often the free Gemini quota); stopping."; break; fi
           done
+          # put the saved QA reports/frames back so the artifact upload and the failure issue can find them
+          QA_ROOT="${RUNNER_TEMP:-/tmp}/qa-keep"
+          if [[ -d "$QA_ROOT" ]]; then
+            for b in "$QA_ROOT"/build_*; do
+              [[ -d "$b" ]] || continue
+              for d in episodes dogs/episodes; do
+                [[ -d "$b/$d" ]] || continue
+                mkdir -p "$d"
+                cp -a "$b/$d/." "$d/" 2>/dev/null || true
+              done
+            done
+          fi
           echo "BANKED THIS RUN: $OK"
           echo "### Banked $OK episode(s) this run" >> "$GITHUB_STEP_SUMMARY"
           python3 engine/bank.py >> "$GITHUB_STEP_SUMMARY" || true

@@ -526,6 +526,22 @@ def main():
         still_imgs,
     ))
 
+    # Stop here if the pre-render stills failed: rendering the full episode takes ~10 minutes and cannot fix these stills.
+    if not qa_results[0]['pass']:
+        report = {
+            'episode': next_ep,
+            'slug': story['slug'],
+            'title': meta['title'],
+            'all_passed': False,
+            'stopped_at': 'pre_render_stills',
+            'checks': qa_results,
+        }
+        report_path = os.path.join(build_dir, 'qa_report.json')
+        json.dump(report, open(report_path, 'w'), indent=2, ensure_ascii=False)
+        print('Saved visual QA report to %s (all_passed=False)' % report_path, flush=True)
+        raise SystemExit('Visual QA FAILED on: pre_render_stills. Stopping before the full render. '
+                         'Refusing to publish anything broken.')
+
     # Step 4: Render all 10 Shorts + Full video + Thumbnail
     run([sys.executable, 'dogs/render.py', ep_dir, '--jobs', str(args.jobs)])
     run([sys.executable, 'dogs/longvideo.py', ep_dir])
