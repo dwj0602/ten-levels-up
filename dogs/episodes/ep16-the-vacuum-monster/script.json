@@ -1,0 +1,440 @@
+{
+ "episode": 16,
+ "slug": "the-vacuum-monster",
+ "series": "Biscuit Says",
+ "title": "My Puppy Declared War on the Vacuum Monster (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Roaring Red Threat",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Saw Me Roll Out the Vacuum Monster",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Why is the loud red cylinder awake?",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "vacuum",
+     "tilt": -5,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It just needs to clean the rug, buddy.",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "It breathes dust and screams at furniture! That is illegal.",
+     "emotion": "side_eye",
+     "zoom": 1.05,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "It's not illegal, it's cordless.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "A cordless demon is still a demon, Mom!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "vacuum",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "Drama king.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am establishing a ten-foot safety perimeter right now.",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Right behind the sofa?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Tactical retreat is peak canine strategy.",
+     "emotion": "confused",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "Couch Command Center",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Issued a Household Red Alert",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Attention all household paws! Red alert in the living room!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "prop": "blanket",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Who are you broadcasting to?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "To the squirrel outside and my own inner courage!",
+     "emotion": "dramatic",
+     "zoom": 1.12,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "The squirrel can't hear you through double-pane glass.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "He feels my protective spirit vibrating through the floorboards.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "tilt": -4
+    },
+    {
+     "who": "mom",
+     "text": "Sure he does.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Look at it approach the rug edge! It smells my kibble crumbs!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "vacuum"
+    },
+    {
+     "who": "mom",
+     "text": "It eats dust, not kibble.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Today dust, tomorrow my favorite chew bone! I won't let it!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Missing Fuzzies Accusation",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Accused It Of Eating His Toys",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Stop the beast! It just swallowed my blue fuzzy sock!",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "prop": "sock",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "You left that under the couch three days ago.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That was an archaeological artifact, not trash!",
+     "emotion": "side_eye",
+     "zoom": 1.1,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "It's just getting the lint up.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Lint is the structural integrity of this entire room!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "No, it's really not.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Next it will come for my tennis ball collection.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.15,
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "Tennis balls are too big for the nozzle.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not underestimate the suction capacity of evil!",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "tilt": -7
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Heroic Barking Campaign",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Defended the Room From Safety",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Hoo-rah! Take that, spinning roller brush!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "prop": "vacuum",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Are you barking from behind my knee now?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am providing tactical cover fire for your ankles.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "My ankles appreciate the tiny vocal support.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Notice how the monster retreats when I raise my voice?",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "tilt": 5
+    },
+    {
+     "who": "mom",
+     "text": "I'm pulling it backward, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Coincidence! My fierce resonance is clearly doing 90 percent of the work.",
+     "emotion": "side_eye",
+     "zoom": 1.22
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "Keep telling yourself that, hero.",
+     "look": "side"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "Mom The Wizard",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Watched Mom Defeat It With One Button",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Wait. You are approaching its glowing control panel unprotected!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "vacuum",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Watch this magic trick.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Mom, no! It will consume your fingers!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "tilt": -6
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Just one little button.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "...It stopped screaming. The beast has fallen silent.",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Power button always wins.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "You possess ancient sorcery beyond my tiny golden comprehension.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "I'm just good at housework.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "You are a certified wizard of the highest cleaning order.",
+     "emotion": "happy",
+     "zoom": 1.18,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Victory Squeak",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Celebrated Victory With His Duck",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The monster is slain! Long live the supreme dog mom!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "prop": "duck",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "We did it together, tiny protector.",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "I bravely supervised while you executed the final spell.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "That's quite a generous retelling.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law states supervisors get 100 percent of the victory credit.",
+     "emotion": "side_eye",
+     "zoom": 1.18,
+     "tilt": 4
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "Of course it does. Want a belly rub for your hard work?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are the bravest vacuum slayer ever.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "prop": "duck",
+     "bounce": true,
+     "whisper": true
+    },
+    {
+     "who": "mom",
+     "text": "And you're my favorite little hero.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
