@@ -1,0 +1,481 @@
+{
+ "episode": 13,
+ "slug": "cheese-tax-negotiations",
+ "series": "Biscuit Says",
+ "title": "My Puppy Enforced the Cheese Tax on Mom (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Three-Room Audit",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Heard the Cheese Wrapper From Far Away",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. I heard that cellophane crinkle from three rooms away.",
+     "emotion": "dramatic",
+     "look": "camera",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "You were dead asleep on the rug.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "False. My cheese radar never sleeps, Mom.",
+     "emotion": "side_eye",
+     "look": "side",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "It's just sandwich prep for my lunch.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Paragraph four of Puppy Law clearly states: Any fridge opening incurs a mandatory toll.",
+     "emotion": "proud",
+     "look": "camera",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "There is no cheese tax.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Oh, it is tax season, Mom, and I am the IRS.",
+     "emotion": "dramatic",
+     "look": "camera",
+     "prop": "cheese",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "Nice try, little auditor.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not make me call my paw-attorney.",
+     "emotion": "confused",
+     "look": "side",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "We will be right back after I check the deli drawer.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Carrot Settlement",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Rejected the Carrot Settlement",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I am waiting at the base of the counter for my cheddar.",
+     "emotion": "excited",
+     "look": "up",
+     "zoom": 1.18,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Look what I found instead. A nice crunchy baby carrot.",
+     "look": "camera",
+     "prop": "treat_bag"
+    },
+    {
+     "who": "biscuit",
+     "text": "What is this orange deception?",
+     "emotion": "dramatic",
+     "look": "down",
+     "zoom": 1.22
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "It's a healthy vitamin stick!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Mom, I am a majestic golden wolf, not a rabbit.",
+     "emotion": "side_eye",
+     "look": "camera",
+     "tilt": -10
+    },
+    {
+     "who": "mom",
+     "text": "It's orange. Carrots are elite.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This carrot is an insult to my lineage and my nostrils.",
+     "emotion": "dramatic",
+     "look": "side",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Crunchy and refreshing.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Take this orange impostor away at once.",
+     "emotion": "proud",
+     "look": "camera",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Let's see if our next negotiation tactic works better.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Courtroom Appeal",
+   "scene": "kitchen",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Delivered the Ultimate Puppy-Eyes Appeal",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Activating maximum puppy eyes in three... two...",
+     "emotion": "puppy_eyes",
+     "look": "up",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oh no. Those big brown velvet pools again.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Look at my tiny floppy ears, Mom. Look at my sadness.",
+     "emotion": "puppy_eyes",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "You are far too good at this facial expression.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I have not tasted dairy in nearly seven dog years.",
+     "emotion": "dramatic",
+     "look": "camera",
+     "tilt": 12
+    },
+    {
+     "who": "mom",
+     "text": "It has been twenty minutes since lunch, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A starvation epoch, Mom.",
+     "emotion": "puppy_eyes",
+     "look": "up",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You are a dramatic little negotiator.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The jury of my plush toys unanimously agrees: cheese now.",
+     "emotion": "proud",
+     "look": "camera",
+     "zoom": 1.28
+    },
+    {
+     "who": "mom",
+     "text": "Hold on while I check the cheddar reserve.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Golden Slice Victory",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Won the Golden Cheddar Slice",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Wait. Is that the yellow gold coming out of the bag?",
+     "emotion": "excited",
+     "look": "up",
+     "zoom": 1.32,
+     "bounce": true,
+     "prop": "cheese"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Just one tiny little corner piece for the lawyer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A corner piece? We must discuss proportional taxation!",
+     "emotion": "dramatic",
+     "look": "camera",
+     "tilt": -8
+    },
+    {
+     "who": "mom",
+     "text": "Take it or leave it, little taxman.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I accept this settlement under strong formal protest.",
+     "emotion": "proud",
+     "look": "down",
+     "zoom": 1.18
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Gone in zero point two seconds.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Delicious. Absolutely transcendent.",
+     "emotion": "happy",
+     "look": "camera",
+     "zoom": 1.25,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Did you even taste it?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Taste is for amateurs. Ingestion is for professionals.",
+     "emotion": "proud",
+     "look": "camera",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "Chief Cheese Inspector",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Appointed Himself Chief Cheese Inspector",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Now that my fee is paid, I am assuming my official station.",
+     "emotion": "proud",
+     "look": "camera",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "What station is that, inspector?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Chief Cheese Inspector of the Lower Kitchen Floor.",
+     "emotion": "proud",
+     "look": "side",
+     "tilt": 10
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "There are no crumbs down there.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My nose detects a stray microscopic speck near the dishwasher.",
+     "emotion": "dramatic",
+     "look": "down",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "You are relentless.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Relentless is my middle name, Mom. Biscuit Relentless Retriever.",
+     "emotion": "happy",
+     "look": "camera",
+     "zoom": 1.18,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Well, the inspection looks thorough.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "All clear! But we will inspect again in ten minutes.",
+     "emotion": "excited",
+     "look": "camera",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "Ready for our sweet closing thought?",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Sweetest Taxpayer",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Shared His Sweetest Cheese Verdict",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Tax season is exhausting work, Mom.",
+     "emotion": "sleepy",
+     "look": "down",
+     "zoom": 1.12,
+     "sleepy": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You earned every crumb, little buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Even more than sharp cheddar.",
+     "emotion": "heartwarming",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "That is the biggest compliment a golden retriever can give.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is scientifically true. You are my favorite human.",
+     "emotion": "happy",
+     "look": "camera",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You're my favorite little tax auditor.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Now please hold me while I digest my legal winnings.",
+     "emotion": "sleepy",
+     "look": "down",
+     "zoom": 1.18,
+     "sleepy": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "Cuddle time approved.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Court is officially adjourned. Zzz.",
+     "emotion": "sleepy",
+     "look": "down",
+     "zoom": 1.25,
+     "sleepy": 1.0
+    },
+    {
+     "who": "mom",
+     "text": "Goodnight, Chief Inspector.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
