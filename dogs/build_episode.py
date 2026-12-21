@@ -706,6 +706,8 @@ def main():
 
     # Step 6: Publish (or dry-run)
     pub_cmd = [sys.executable, 'dogs/publish.py', ep_dir, '--publish-at', 'auto']
+    if args.force:
+        pub_cmd.append('--force')
     if args.dry_run:
         pub_cmd.append('--dry-run')
         # publish.py ends a dry run with sys.exit('Dry run: nothing pushed.'), which exits with code 1,
