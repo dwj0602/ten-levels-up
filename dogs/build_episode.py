@@ -562,7 +562,7 @@ def main():
         'Only fail if there is a real visual defect (broken drawing, unreadable/overlapping text, cut-off subject, black/blank frame). '
         'Intentional cartoon expressions are NOT defects: happy/proud closed eyes drawn as two curved lines (^ ^), '
         'a mid-blink with closed curved eyelids, half-lidded side-eye, wide dramatic eyes, and small emotion doodles '
-        '(sparkles, hearts, ?, !) near the head. Judge caption spacing only on clearly missing spaces between words.',
+        '(sparkles, hearts, ?, !) near the head. Caption words have thick black outlines: spacing is fine as long as neighbouring words do not overlap; only fail if letters of two different words actually touch or merge.',
         still_imgs,
     ))
 

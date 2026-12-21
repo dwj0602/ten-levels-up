@@ -226,7 +226,7 @@ def caption(c, seg, t):
         text(c, label, 540, y - size - 16, 32, 'black', '#ffb3c7')
         text(c, line_s, 540, y, size, 'black', '#ffffff')
         return
-    gap = size * 0.28
+    gap = size * 0.42   # wide enough that the thick black outlines never make words look joined
     widths = [tw(w, size, 'black') for w in ws]
     total = sum(widths) + gap * (len(ws) - 1)
     if total > VW - 96:
