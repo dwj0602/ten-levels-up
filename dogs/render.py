@@ -398,3 +398,19 @@ def render_stills(specs):
         for i in range(max(0, f - 25), f + 1):
             seg.frame_state(i)
         draw_frame(c, seg, f)
+        import PIL.Image as I
+        fn = os.path.join(out, '%s_%05.2f.jpg' % (sid, float(ts)))
+        I.fromarray(arr[:, :, :3].copy()).save(fn, quality=88)
+        print(fn, flush=True)
+
+
+if __name__ == '__main__':
+    if A.still:
+        render_stills(A.still)
+        sys.exit(0)
+    ids = A.only.split(',') if A.only else ORDER
+    from multiprocessing import Pool
+    with Pool(A.jobs) as pool:
+        pool.map(render_seg, ids)
+    missing = [i for i in ids if not os.path.exists(os.path.join(BUILD, 'short_%s.mp4' % i))]
+    sys.exit(1 if missing else 0)
