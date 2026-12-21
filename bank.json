@@ -28,5 +28,15 @@
   "asset_id": 910920620,
   "size_mb": 102.0,
   "created_at": "2026-12-20T13:58:32Z"
+ },
+ {
+  "episode": 14,
+  "slug": "mom-put-on-shoes",
+  "title": "My Puppy Launched Operation Stay Home When I Put On Shoes",
+  "ep_dir": "dogs/episodes/ep14-mom-put-on-shoes",
+  "asset": "ep14-mom-put-on-shoes.tar.gz",
+  "asset_id": 915573650,
+  "size_mb": 100.7,
+  "created_at": "2026-12-21T11:43:29Z"
  }
 ]
