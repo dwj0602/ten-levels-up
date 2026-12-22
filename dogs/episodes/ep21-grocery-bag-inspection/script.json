@@ -1,0 +1,461 @@
+{
+ "episode": 21,
+ "slug": "grocery-bag-inspection",
+ "series": "Biscuit Says",
+ "title": "My Puppy Enforced Strict Grocery Customs Tax (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Kitchen Perimeter Check",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Inspected Every Single Grocery Bag",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Halt. State your business at the kitchen counter.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Just unpacking groceries, little guy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Unpacking is a legally binding security event under Puppy Code.",
+     "emotion": "proud",
+     "tilt": 5,
+     "prop": "paper"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Is that so, Chief Inspector?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Yes. Every crinkly plastic bag must undergo immediate sniff audits.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Proceed with the inspection, Officer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Thank you. Prepare to be audited for illegal snack smuggling.",
+     "emotion": "excited",
+     "zoom": 1.1,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Green Horror Discovery",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Found My Vegetables And Panicked",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Aha! What is this green tree-looking impostor in bag number two?",
+     "emotion": "confused",
+     "zoom": 1.18,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That's broccoli, Biscuit. It's good for you.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Good for me? Mom, this violates Section Four of the Canine Constitution!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": -10
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "It's not that scary, buddy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "It smells like betrayal and lawn clippings!",
+     "emotion": "side_eye",
+     "zoom": 1.2,
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Should I put it away then?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Yes, quarantine it immediately before it starts talking back.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Golden Treat Lock-On",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Locked Onto The Golden Treat Bag",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Wait. Halt all operations. Do my sonar ears deceive me?",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "What do you hear now?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That rustle. That magnificent, crunchy, golden rustle of destiny.",
+     "emotion": "proud",
+     "zoom": 1.28,
+     "prop": "treat_bag",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You have amazing radar, little guy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Bag number four contains the sacred crunchy tax payment.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You haven't even opened it yet.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My nose never lies, Mom. It smells like roasted chicken dreams.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Great Paper Roll Disaster",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Accidentally Knocked Over The Paper Roll",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Now, let me just lean in closer for a more thorough investigation...",
+     "zoom": 1.1,
+     "look": "down",
+     "prop": "paper"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Careful with the paper towels, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am a professional customs offi—WHOA! CODE RED!",
+     "emotion": "dramatic",
+     "zoom": 1.3,
+     "tilt": 15
+    },
+    {
+     "who": "sfx",
+     "sfx": "crash",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oh boy, right down the kitchen floor.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "The white cylindrical tower attacked my nose unprovoked!",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You nudged it yourself, silly pup.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Self-defense! That paper roll was clearly trespassing.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Hard-Earned Customs Tax",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Demanded Payment For His Hard Work",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Following this perilous paper towel combat, hazard pay is legally required.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Hazard pay? You knocked it over!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I protected the kitchen from a rogue white cylinder.",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You make a surprisingly convincing argument.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law §9 clearly states: inspection equals treat acquisition.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Alright, Chief Officer. Here is your payment.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Crisp, crunchy, and fully compliant with labor regulations.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Satisfied Inspector",
+   "scene": "kitchen",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Concluded His Shift With A Sweet Moment",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "All bags successfully inspected. Zero illegal broccoli detected.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You did a fantastic job today, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Thank you, Mom. Being Chief Customs Officer is exhausting work.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "look": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Time to clock out and take a nap?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Shift over. Now entering mandatory cuddle time on your shoes.",
+     "emotion": "heartwarming",
+     "zoom": 1.25,
+     "look": "up",
+     "prop": "shoe"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You're the best inspector in the whole world.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Keep the treat bag handy for tomorrow.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

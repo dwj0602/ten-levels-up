@@ -79,8 +79,9 @@
  },
  {
   "slug": "grocery-bag-inspection",
-  "status": "todo",
-  "idea": "Mom unpacks groceries in the kitchen: Biscuit is Chief Customs Officer inspecting every crinkly bag, recoiling in horror at broccoli, locking onto the golden treat bag, accidentally knocking a roll of paper, and earning one crisp crunchy payment for his hard work."
+  "status": "banked",
+  "idea": "Mom unpacks groceries in the kitchen: Biscuit is Chief Customs Officer inspecting every crinkly bag, recoiling in horror at broccoli, locking onto the golden treat bag, accidentally knocking a roll of paper, and earning one crisp crunchy payment for his hard work.",
+  "episode": 21
  },
  {
   "slug": "first-walk-in-the-park",
@@ -91,5 +92,45 @@
   "slug": "valentines-day",
   "status": "todo",
   "idea": "Valentine's Day with Mom: Biscuit tries to make Mom a pawprint heart card, asks Mom what a crush is, gives side-eye to the neighbor's cat through the window, presents his favorite squeaky heart, and gives Mom the sweetest Valentine message."
+ },
+ {
+  "slug": "the-phantom-bark-detective",
+  "status": "todo",
+  "idea": "Biscuit hears a strange noise outside, investigates every corner of the rug, interrogates a stuffed bunny, and realizes the spooky sound was just his own tiny tail hitting the baseboard."
+ },
+ {
+  "slug": "sofa-canyon-expedition",
+  "status": "todo",
+  "idea": "Biscuit drops his favorite tennis ball into the mysterious gap between the couch cushions, plans a major tactical rescue mission, digs up three ancient dust bunnies, and triumphantly emerges with a crinkly candy wrapper instead."
+ },
+ {
+  "slug": "shadow-boxing-champion",
+  "status": "todo",
+  "idea": "Biscuit notices a funny dark shape moving across the hardwood floor, challenges it to a fierce staring contest, tries to boop its nose with a paw, and discovers the sunbeam has mysteriously shifted to the wall."
+ },
+ {
+  "slug": "the-great-sock-heist",
+  "status": "todo",
+  "idea": "Biscuit finds an unattended laundry basket, extracts a polka-dot sock, parades it proudly through the living room like a majestic lion, and tries to negotiate trading it for a belly rub."
+ },
+ {
+  "slug": "mirror-puppy-summit",
+  "status": "todo",
+  "idea": "Biscuit approaches the low hallway mirror for the very first time, tilts his head at a weird angle, gives the reflection a polite little 'boof', and gets extremely confused when the other puppy copies his exact yawn."
+ },
+ {
+  "slug": "kitchen-tile-skating-rink",
+  "status": "todo",
+  "idea": "Biscuit tests out his brand-new puppy traction on the slippery kitchen floor, accidentally invents a sliding dance move, tries to stop for a fallen piece of lettuce, and spins out gracefully into a sideways slide."
+ },
+ {
+  "slug": "pillow-fort-architect",
+  "status": "todo",
+  "idea": "Biscuit rearranges all the sofa pillows into a messy lump, crawls inside the cozy cavern to hide his favorite squeaky toy, and immediately falls asleep before inviting mom into his secret clubhouse."
+ },
+ {
+  "slug": "the-noisy-water-bowl",
+  "status": "todo",
+  "idea": "Biscuit inspects his stainless steel water bowl, blows a dramatic bubble into the reflection, startles himself with the resulting slurp sound, and barks sternly at the splashing puddle to teach it a lesson."
  }
 ]
