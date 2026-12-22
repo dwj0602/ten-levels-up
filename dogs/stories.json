@@ -73,8 +73,9 @@
  },
  {
   "slug": "delivery-doorbell-alert",
-  "status": "todo",
-  "idea": "The doorbell rings! Biscuit declares DEFCON 1 at the front door, warns Mom about the cardboard box outside, inspects it like a customs officer hoping it is a giant treat shipment, discovers it is just Mom's socks, and claims the empty box as his new fort."
+  "status": "banked",
+  "idea": "The doorbell rings! Biscuit declares DEFCON 1 at the front door, warns Mom about the cardboard box outside, inspects it like a customs officer hoping it is a giant treat shipment, discovers it is just Mom's socks, and claims the empty box as his new fort.",
+  "episode": 20
  },
  {
   "slug": "grocery-bag-inspection",

@@ -1,0 +1,455 @@
+{
+ "episode": 20,
+ "slug": "delivery-doorbell-alert",
+ "series": "Biscuit Says",
+ "title": "My Puppy Declared DEFCON 1 Over a Delivery Box",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Doorbell Emergency",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Heard The Doorbell",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! The magic singing box on the wall just barked!",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "doorbell",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That's just the doorbell, little guy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Intruders at the perimeter! Sound the golden alarm!",
+     "emotion": "zoomies",
+     "zoom": 1.1,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "It's literally just a package.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Could be cheese delivery. Or contraband tennis balls.",
+     "emotion": "confused",
+     "tilt": 12
+    },
+    {
+     "who": "mom",
+     "text": "Stay right here while I check.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Negative, Mom! Under Puppy Law, I am tactical lead!",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You weigh ten pounds, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Ten pounds of pure security force fury! To the door!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "Front Door Standstill",
+   "scene": "front_door",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Investigated The Front Door",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Halt! Who goes there? State your name and treat status!",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's the mail carrier, buddy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "They left a suspicious rectangular beast on our mat!",
+     "emotion": "confused",
+     "tilt": -10,
+     "prop": "delivery_box"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "It's a cardboard box, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Cardboard is the mortal enemy of paws, Mom!",
+     "emotion": "dramatic",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You haven't even inspected it yet.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am conducting a highly specialized customs audit.",
+     "emotion": "proud",
+     "zoom": 1.1
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Careful, Inspector Paws.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Stand back. It might contain dangerous levels of vacuum cleaner.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Customs Inspection",
+   "scene": "front_door",
+   "music_mood": "playful",
+   "short_title": "My Puppy Inspected The Package",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating mandatory nose sniff of high-priority cargo.",
+     "emotion": "confused",
+     "zoom": 1.1,
+     "prop": "delivery_box"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Smell anything good?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Smells like... disappointment and packing tape.",
+     "emotion": "side_eye",
+     "tilt": 15
+    },
+    {
+     "who": "mom",
+     "text": "Hey, my online order arrived.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Does online order translate directly to gourmet cheddar?",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "Not quite. Just cotton socks.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Socks?! Zero nutritional value! Total customs violation!",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "I needed warm feet.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "You traded precious cheese currency for foot sleeves?",
+     "emotion": "confused",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Sock Confiscation",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Audited Mom's Socks",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Under Puppy Law, I am seizing these socks as evidence.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "sock"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Put my sock down, little thief.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Finders keepers is a legally binding statute, Mom!",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Give it back for a tiny training treat.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Negotiation accepted! Hand over the cheddar immediately.",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Good trade.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A fair market exchange. But what about the giant box?",
+     "emotion": "confused",
+     "tilt": -10
+    },
+    {
+     "who": "mom",
+     "text": "I'm throwing the box in the recycling.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Recycling?! Hold your horses, eco-warrior!",
+     "emotion": "dramatic",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Fort Claim",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Claimed The Empty Box",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "That box is no longer recycling. It is my sovereign fort!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "delivery_box"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You can't live in a shipping box, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Watch me establish my puppy headquarters right here.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It's literally falling apart.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Real estate location, location, location! Excellent chewing views.",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You're ridiculous.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am a brilliant interior designer of cardboard castles!",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "tilt": 10
+    },
+    {
+     "who": "mom",
+     "text": "Come out of the box, silly boy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Never! Send all future deliveries directly to my castle.",
+     "emotion": "dramatic",
+     "zoom": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Fortress Biscuit",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy's Cozy Cardboard Castle",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Welcome to Fort Biscuit. Sock sales are strictly prohibited.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "delivery_box"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Can I come in, Your Royal Highness?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if you brought emergency tummy rubs.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.15,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Always for my favorite delivery inspector.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "You know what, Mom? Even without cheese, you're pretty great.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Right back at you, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Now seal the fort doors!",
+     "emotion": "happy",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Best delivery ever.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Five-star puppy review! Bark again soon!",
+     "emotion": "excited",
+     "zoom": 1.35,
+     "tail": "wag"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
