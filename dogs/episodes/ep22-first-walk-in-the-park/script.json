@@ -1,0 +1,464 @@
+{
+ "episode": 22,
+ "slug": "first-walk-in-the-park",
+ "series": "Biscuit Says",
+ "title": "My Puppy Had His Very First Walk In The Sunny Park",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Red Leash Reveal",
+   "scene": "front_door",
+   "music_mood": "playful",
+   "short_title": "My Puppy Audited The Red Leash",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, what is this crimson string of destiny?",
+     "emotion": "excited",
+     "zoom": 1.15,
+     "prop": "leash"
+    },
+    {
+     "who": "mom",
+     "text": "It's your new leash for the park, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "A leash means outdoor expedition under Puppy Law!",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Ready for your first big adventure?",
+     "look": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am ninety percent legs and ten percent courage!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not let the scary front door defeat us!",
+     "emotion": "confused",
+     "zoom": 1.08,
+     "prop": "shoe"
+    },
+    {
+     "who": "mom",
+     "text": "Just step outside with me, little guy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The great grass smells are calling my name!",
+     "emotion": "zoomies",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Let's go explore the sunny world.",
+     "look": "down"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "Tree Puppies Spotted",
+   "scene": "park",
+   "music_mood": "playful",
+   "short_title": "My Puppy Found Tree Puppies",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, halt! Look at that furry acrobat zooming up bark!",
+     "emotion": "excited",
+     "zoom": 1.18,
+     "prop": "squirrel"
+    },
+    {
+     "who": "mom",
+     "text": "That's just a squirrel, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "You mean a tiny tree puppy with a tail cape?",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "They don't bark, they chitter.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Fascinating. I shall challenge him to a staring contest.",
+     "emotion": "side_eye",
+     "zoom": 1.12,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "He climbed straight up without a ladder!",
+     "emotion": "confused",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "They have special climbing superpowers.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Utterly unfair. I demand an investigation of tree physics.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Keep moving, investigative reporter.",
+     "look": "down"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Giant Branch Heist",
+   "scene": "park",
+   "music_mood": "playful",
+   "short_title": "My Puppy Found A Massive Stick",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, behold my magnificent lumber acquisition!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "stick"
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, that stick is three times your size.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Size is merely a suggestion in the forestry department!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "You look like a walking broomstick.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am an official architect building our new mansion.",
+     "emotion": "excited",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Oof, my architectural integrity is caught on a pebble.",
+     "emotion": "confused",
+     "zoom": 1.1,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Need some help with your heavy beam?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Never surrender a stick to gravity, Mom!",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Lead the way, master builder.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Polite Duck Meeting",
+   "scene": "park",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Met A Suspicious Duck",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, pause. There is a floating feather potato in the pond.",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "That's a duck, buddy. Say hello politely.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Greetings, aquatic chicken. Do you require legal representation?",
+     "emotion": "puppy_eyes",
+     "zoom": 1.2,
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "I don't think he speaks legal dog language.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "He just quacked at my ear fluff!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "That is highly disrespectful behavior near my paws.",
+     "emotion": "side_eye",
+     "zoom": 1.12
+    },
+    {
+     "who": "mom",
+     "text": "Let's leave the duck to his swimming.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Very well. But I am filing a formal water complaint.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Noted, Chief Inspector.",
+     "look": "down"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Leash Tangle Trap",
+   "scene": "park",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Got Tangled In Leash",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! The red string has magically wrapped around my legs!",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "prop": "leash"
+    },
+    {
+     "who": "mom",
+     "text": "You spun in five circles chasing a butterfly, sweetie.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "This is an illegal entrapment by textile bandits!",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "Let me untangle your little golden paws.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Quickly before I turn into a golden sausage roll!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28,
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Ah, freedom restored to all four wheel drive systems.",
+     "emotion": "excited",
+     "zoom": 1.12,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "All clear, adventurer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Let us resume the grand park patrol immediately!",
+     "emotion": "zoomies",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Time to head home now.",
+     "look": "up"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Trotting Proudly Back Home",
+   "scene": "park",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Trotted Proudly Home",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, our expedition was a legendary success story.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You were the bravest explorer in the entire park.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I conquered squirrels, sticks, ducks, and naughty leashes.",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "And now my little puppy is getting sleepy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws require twenty dog-hours of recharging.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "sleepy": 0.9
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom, for bringing me on this wondrous journey.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "tilt": -3,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my sweet little adventurer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Wake me when breakfast happens tomorrow.",
+     "emotion": "sleepy",
+     "zoom": 1.05,
+     "sleepy": 1.0
+    },
+    {
+     "who": "mom",
+     "text": "Sweet dreams, Biscuit.",
+     "look": "down"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
