@@ -1,0 +1,530 @@
+{
+ "episode": 19,
+ "slug": "bedtime-pillow-heist",
+ "series": "Biscuit Says",
+ "title": "My Puppy Claimed 90% of the Bed (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Mattress Monopoly",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Claimed 90% of the Bed",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The mattress auditing is officially complete.",
+     "emotion": "dramatic",
+     "look": "camera",
+     "ears": "up",
+     "zoom": 1.12
+    },
+    {
+     "who": "mom",
+     "text": "It is? Where do I sleep?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "You get the left coastal strip, Mom.",
+     "emotion": "proud",
+     "look": "side",
+     "ears": "up",
+     "tilt": 8
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I require ninety percent for proper rolling safety.",
+     "emotion": "confused",
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "That math makes no sense, tiny potato.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law dictates maximum sprawl for maximum dreams!",
+     "emotion": "excited",
+     "look": "camera",
+     "ears": "up",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I am simply a fragile four-month-old leaf.",
+     "emotion": "puppy_eyes",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "You weigh twenty-five pounds.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "All feathers and fluff, absolutely zero mass!",
+     "emotion": "dramatic",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Pillow Acquisition",
+   "scene": "bedroom",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Stole My Warm Pillow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, this headrest is emitting suspicious cold zones.",
+     "look": "down",
+     "ears": "down",
+     "prop": "blanket"
+    },
+    {
+     "who": "mom",
+     "text": "That is my favorite pillow, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Correction: it is now a thermal research facility.",
+     "emotion": "proud",
+     "look": "camera",
+     "ears": "up",
+     "tilt": -6
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I am conducting a critical neck-warmth study.",
+     "emotion": "dramatic",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You are lying directly on my face.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Your face is merely an adjustable headboard, Mom.",
+     "emotion": "confused",
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Observe how perfectly my chin fits the indent.",
+     "emotion": "happy",
+     "look": "up",
+     "ears": "up",
+     "zoom": 1.18
+    },
+    {
+     "who": "mom",
+     "text": "I need that back right now.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Denied under pillow squatter rights clause!",
+     "emotion": "dramatic",
+     "look": "camera",
+     "ears": "up",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "Five More Minutes Negotiation",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Negotiated Five More Minutes",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! The overhead sun is committing an outrage!",
+     "emotion": "dramatic",
+     "look": "up",
+     "ears": "up",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "It is bedtime, little monster. Lights out.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I invoke the five-minute extension treaty.",
+     "emotion": "proud",
+     "look": "camera",
+     "ears": "up",
+     "tilt": 10
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "We have barely discussed my midnight snack policy.",
+     "emotion": "confused",
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "There are no midnight snacks in bed.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That sounds like a severe legislative oversight.",
+     "emotion": "dramatic",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Plus, my paws require extra moisturizing pats first.",
+     "emotion": "puppy_eyes",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You just got four hours of belly rubs.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Four hours in dog time is ancient history!",
+     "emotion": "excited",
+     "look": "camera",
+     "ears": "up",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Floorboard Emergency",
+   "scene": "bedroom",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Heard A Scary Floorboard",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Wait. Halt. Did you hear that acoustic anomaly?",
+     "emotion": "dramatic",
+     "look": "side",
+     "ears": "up",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "It was just the old house settling, silly.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Settling ghosts or roving refrigerator bandits?!",
+     "emotion": "confused",
+     "look": "camera",
+     "ears": "up",
+     "tilt": -12
+    },
+    {
+     "who": "sfx",
+     "sfx": "crash",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Activating emergency perimeter protection mode!",
+     "emotion": "excited",
+     "look": "camera",
+     "ears": "up",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You were half asleep two seconds ago.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A guard dog never sleeps, he merely blinks alertly.",
+     "emotion": "proud",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I shall defend our mattress with my tiny squeak.",
+     "emotion": "dramatic",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.16
+    },
+    {
+     "who": "mom",
+     "text": "It is just the hallway floorboard, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Very well. But I am keeping one paw lifted.",
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Ultimate Compromise",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Compromised On Bed Space",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, since the ghosts have officially retreated...",
+     "emotion": "confused",
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Are we ready for sleep now?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am willing to negotiate a border treaty.",
+     "emotion": "proud",
+     "look": "camera",
+     "ears": "up",
+     "tilt": 5
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "You may keep ten percent of the mattress edge.",
+     "emotion": "dramatic",
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Generous of you, considering it is my bed.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And I will share half of my pillow warm zone.",
+     "emotion": "happy",
+     "look": "camera",
+     "ears": "up",
+     "zoom": 1.2
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Provided you maintain optimal spooning posture.",
+     "emotion": "puppy_eyes",
+     "look": "up",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Deal, little bed hog.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Splendid. Let the official snoozing commence.",
+     "emotion": "sleepy",
+     "look": "down",
+     "ears": "down",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Curled Up By Mom",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up To Sleep",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom... my eyelids are becoming exceptionally heavy.",
+     "emotion": "sleepy",
+     "look": "down",
+     "ears": "down",
+     "zoom": 1.15,
+     "sleepy": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "Time for sweet puppy dreams.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Before I lose consciousness completely...",
+     "emotion": "dramatic",
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I have one final legal declaration to make.",
+     "emotion": "proud",
+     "look": "side",
+     "ears": "down",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "What is it, sleepyhead?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Best pillow thief ever.",
+     "emotion": "heartwarming",
+     "look": "up",
+     "ears": "down",
+     "zoom": 1.32,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "*Soft happy puppy sigh*",
+     "emotion": "sleepy",
+     "look": "down",
+     "ears": "down",
+     "sleepy": 1.0
+    },
+    {
+     "who": "mom",
+     "text": "Goodnight, my sweet little bed hog.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... pillow... legally... mine...",
+     "emotion": "sleepy",
+     "look": "down",
+     "ears": "down",
+     "sleepy": 1.0
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
