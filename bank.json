@@ -118,5 +118,15 @@
   "asset_id": 921842369,
   "size_mb": 92.5,
   "created_at": "2026-12-22T13:40:51Z"
+ },
+ {
+  "episode": 23,
+  "slug": "valentines-day",
+  "title": "My Puppy Celebrated Valentine's Day With Me (Full Story)",
+  "ep_dir": "dogs/episodes/ep23-valentines-day",
+  "asset": "ep23-valentines-day.tar.gz",
+  "asset_id": 921908442,
+  "size_mb": 92.5,
+  "created_at": "2026-12-22T13:54:37Z"
  }
 ]
