@@ -1,0 +1,450 @@
+{
+ "episode": 24,
+ "slug": "the-phantom-bark-detective",
+ "series": "Biscuit Says",
+ "title": "My Puppy Investigated a Spooky Ghost Noise (Case Closed)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Mysterious Thump",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Heard A Spooky Ghost Noise",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Did you hear that phantom thumping in the hallway?",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "I didn't hear anything, tiny detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is exactly what a ghost wants you to believe!",
+     "emotion": "side_eye",
+     "ears": "up",
+     "tilt": 8,
+     "zoom": 1.08
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "The perimeter is compromised. We are in grave danger!",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It's literally a Tuesday morning, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Tuesday is prime spooking hour under Puppy Law, Mom.",
+     "emotion": "confused",
+     "ears": "down",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "There it is again! Stay behind me for your own safety.",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "I'll try to survive.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "Rug Investigation",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Inspected Every Inch Of The Rug",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Commencing deep carpet interrogation. Nobody move!",
+     "emotion": "confused",
+     "ears": "up",
+     "zoom": 1.15,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Did you find any clues in the fibers?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Just old crumbs and pure suspicious vibrations, Mom.",
+     "emotion": "side_eye",
+     "ears": "down",
+     "zoom": 1.18
+    },
+    {
+     "who": "biscuit",
+     "text": "I checked north, south, and the forbidden tassel zone.",
+     "emotion": "dramatic",
+     "ears": "up",
+     "tilt": -5,
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Thank goodness for your thoroughness.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The ghost is clever, but I am wearing my thinking paws.",
+     "emotion": "proud",
+     "ears": "up",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Quiet! It might be hiding inside the fringe!",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "It's a rug, buddy.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Bunny Interrogation",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Interrogated A Stuffed Bunny",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "All right, plush suspect. Time to spill the kibble.",
+     "emotion": "dramatic",
+     "ears": "up",
+     "prop": "duck",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Is the bunny talking back?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "He is remaining silent, which proves his total guilt!",
+     "emotion": "side_eye",
+     "ears": "down",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Aha! A confession squeak! You made the thumping noise!",
+     "emotion": "excited",
+     "ears": "up",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You stepped on him yourself, detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Circumstantial evidence, Mom. Do not tamper with my case.",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.18
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "The bunny denies everything. We must keep searching.",
+     "emotion": "confused",
+     "ears": "down",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "You're relentless.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Baseboard Discovery",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Found The Source Of The Spooky Noise",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The track is getting warmer near the wooden wall thing.",
+     "emotion": "confused",
+     "ears": "up",
+     "zoom": 1.15,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Whoa! There it is again! Right behind my fuzzy rear!",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Your fuzzy rear?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Yes! The phantom is attacking my tail directly!",
+     "emotion": "zoomies",
+     "ears": "up",
+     "zoom": 1.22
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Prepare to defend yourself, invisible tail monster!",
+     "emotion": "dramatic",
+     "ears": "up",
+     "zoom": 1.28
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit... watch your own tail.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am watching everything! Wait, why is it copying me?",
+     "emotion": "confused",
+     "ears": "down",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Oh sweetie.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Ultimate Plot Twist",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Realized The Ghost Was Just His Tail",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Wait a minute... You mean the ghost was my own wiggle?",
+     "emotion": "confused",
+     "ears": "down",
+     "zoom": 1.25,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Your tail was hitting the baseboard the whole time.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This is a severe violation of tail-owner confidentiality!",
+     "emotion": "dramatic",
+     "ears": "up",
+     "tilt": 10,
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "My own backside has betrayed me to the baseboard.",
+     "emotion": "guilty",
+     "ears": "down",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Are you going to arrest yourself?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law states tail mutiny warrants immediate treats.",
+     "emotion": "proud",
+     "ears": "up",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Case closed! The suspect is officially adorable.",
+     "emotion": "happy",
+     "ears": "up",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "The best detective in town.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Case Closed Cuddle",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up After Solving The Mystery",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Well, solving crimes is exhausting work for a tiny guy.",
+     "emotion": "sleepy",
+     "ears": "down",
+     "zoom": 1.15,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You solved the big mystery all by yourself.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And the tail has been placed on strict probation.",
+     "emotion": "happy",
+     "ears": "up",
+     "zoom": 1.18
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Now comes the mandatory post-investigation snuggle tax.",
+     "emotion": "puppy_eyes",
+     "ears": "down",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Always time for snuggles with my detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are the best co-investigator.",
+     "emotion": "heartwarming",
+     "ears": "up",
+     "zoom": 1.32
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little ghost hunter.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "No more spooky sounds. Only dreams of cheese now.",
+     "emotion": "sleepy",
+     "ears": "down",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Sweet dreams, Biscuit.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
