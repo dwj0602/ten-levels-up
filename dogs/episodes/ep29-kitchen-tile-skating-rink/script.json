@@ -1,0 +1,476 @@
+{
+ "episode": 29,
+ "slug": "kitchen-tile-skating-rink",
+ "series": "Biscuit Says",
+ "title": "My Puppy Accidentally Invented Tile Ice Skating (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Traction Discovery",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Tested New High-Speed Paws",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The kitchen floor has lost all friction.",
+     "emotion": "excited",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "It is just tile, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "This is no tile. This is a forbidden skating rink!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Please do not drift.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Under Puppy Law, sliding is mandatory speed taxation.",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "look": "side",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "That is not a law.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Watch my front left drift, Mom. Olympic gold incoming!",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "bounce": true,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You are going to skid into the fridge.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I call this move the Golden Retriever Glider!",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Unstoppable Momentum",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Refused To Stop Sliding",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! I cannot find the brakes! Send help!",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Just put your paws down.",
+     "look": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Paws are decorative right now! They have zero grip!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tilt": -8,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You are moving at three miles per hour.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "To a four-month-old pup, this is hyperspace velocity!",
+     "emotion": "excited",
+     "zoom": 1.18,
+     "look": "side",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Hold onto your ears.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am banking hard past the toaster oven!",
+     "emotion": "zoomies",
+     "zoom": 1.22,
+     "bounce": true,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, watch the trash can.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Trash can dodged! Victory is mine... wait.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Floating Lettuce Emergency",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Spotted A Fallen Salad Hazard",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Unauthorized green foliage on the rink!",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "down",
+     "prop": "leaf"
+    },
+    {
+     "who": "mom",
+     "text": "That is just a dropped piece of lettuce.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "A crisp tactical hazard right in my racing lane!",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "You do not have to eat it.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law dictates all floor items belong to the drift champion.",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It is crunchy water, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Preparing emergency landing procedures right now!",
+     "emotion": "excited",
+     "zoom": 1.18,
+     "look": "side",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Good luck stopping in time.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Initiating reverse paw slide in three, two...",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Grand Spin-Out",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Executed A Flawless Spin-Out",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Whoa! Whoa! Too much momentum!",
+     "emotion": "confused",
+     "zoom": 1.28,
+     "tilt": 12,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Ta-da!",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crash",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "That was an accidental 360-degree tactical rotation!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You slid completely sideways.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I meant to park sideways like a stunt car!",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "side",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Sure you did, little driver.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And look! I stopped right beside the lettuce target!",
+     "emotion": "happy",
+     "zoom": 1.22,
+     "look": "down",
+     "prop": "leaf",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You parked next to it, yes.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Precision parking at its absolute finest, Mom.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Lettuce Inspection",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Interrogated The Crunchy Water",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Now, let us inspect this mysterious green intruder.",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "look": "down",
+     "prop": "leaf",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "It is completely harmless.",
+     "look": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Crunchy test completed. Verdict: acceptable water leaf.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Are you going to eat it or just stare?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am rewarding myself for my world-class skating skills.",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "look": "down",
+     "prop": "leaf",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You are a total goofball.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Skating champions require specialized leafy fuel, Mom.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Of course they do.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Now open the rink again for round two!",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "bounce": true,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Cozy Pit Stop",
+   "scene": "kitchen",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Settled Down For Cuddle Time",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Okay, the Olympic skating career is officially retired for today.",
+     "emotion": "sleepy",
+     "zoom": 1.12,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Exhausted from all that drifting?",
+     "look": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws require immediate charging against your warm toes.",
+     "emotion": "heartwarming",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Come here, little skater.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are the best ice resurfacer ever.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little stunt puppy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "No more skating until tomorrow's breakfast tax.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "look": "camera",
+     "ears": "down",
+     "sleepy": 0.9
+    },
+    {
+     "who": "mom",
+     "text": "Fair deal.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... beep... drift... zzz...",
+     "emotion": "sleepy",
+     "zoom": 1.05,
+     "look": "down",
+     "sleepy": 1.0
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

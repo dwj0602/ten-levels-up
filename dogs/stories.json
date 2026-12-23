@@ -127,8 +127,9 @@
  },
  {
   "slug": "kitchen-tile-skating-rink",
-  "status": "todo",
-  "idea": "Biscuit tests out his brand-new puppy traction on the slippery kitchen floor, accidentally invents a sliding dance move, tries to stop for a fallen piece of lettuce, and spins out gracefully into a sideways slide."
+  "status": "banked",
+  "idea": "Biscuit tests out his brand-new puppy traction on the slippery kitchen floor, accidentally invents a sliding dance move, tries to stop for a fallen piece of lettuce, and spins out gracefully into a sideways slide.",
+  "episode": 29
  },
  {
   "slug": "pillow-fort-architect",
@@ -139,5 +140,45 @@
   "slug": "the-noisy-water-bowl",
   "status": "todo",
   "idea": "Biscuit inspects his stainless steel water bowl, blows a dramatic bubble into the reflection, startles himself with the resulting slurp sound, and barks sternly at the splashing puddle to teach it a lesson."
+ },
+ {
+  "slug": "the-secret-of-the-yellow-line",
+  "status": "todo",
+  "idea": "Biscuit discovers painter's tape on the living room floor, investigates it as a mysterious glowing forcefield, and tries to herd it away by doing enthusiastic tap-dances with all four paws."
+ },
+ {
+  "slug": "cupboard-of-infinite-rattling",
+  "status": "todo",
+  "idea": "Biscuit hears a mysterious bag of treats shifting inside the pantry, stages an epic stakeout by sitting completely frozen, and then gasps dramatically when Mom opens the door for him."
+ },
+ {
+  "slug": "the-floating-dust-bunny-invasion",
+  "status": "todo",
+  "idea": "Biscuit spots a lone sunbeam full of floating dust motes, launches a series of high-flying karate chops into thin air, and looks deeply confused when his paws catch nothing."
+ },
+ {
+  "slug": "laundry-basket-submarine",
+  "status": "todo",
+  "idea": "Biscuit climbs head-first into an empty plastic laundry basket, declares it his new armored vehicle, and demands that Mom captain him across the rug ocean toward the rug island."
+ },
+ {
+  "slug": "the-case-of-the-squeaky-slipper",
+  "status": "todo",
+  "idea": "Biscuit tracks a strange squeaking sound across the hardwood, discovers it is coming from his own back foot, and immediately tries to negotiate with his own tail for answers."
+ },
+ {
+  "slug": "pillow-mountain-summit",
+  "status": "todo",
+  "idea": "Biscuit scales a towering pile of sofa cushions like a brave mountaineer, plants his favorite squeaky carrot at the peak, and howls victoriously at the camera operator."
+ },
+ {
+  "slug": "the-rebellious-bubble-bath",
+  "status": "todo",
+  "idea": "Biscuit blows bubbles into his morning water bowl, watches them float away with intense suspicion, and gently barks at them until they pop in mid-air."
+ },
+ {
+  "slug": "shadow-tail-negotiations",
+  "status": "todo",
+  "idea": "Biscuit discovers his own shadow following him across the patio, tries to outsmart it by running in circles, and finally sits down to stare it into submission."
  }
 ]
