@@ -138,5 +138,15 @@
   "asset_id": 927964455,
   "size_mb": 86.1,
   "created_at": "2026-12-23T12:40:04Z"
+ },
+ {
+  "episode": 26,
+  "slug": "shadow-boxing-champion",
+  "title": "My Puppy Challenged a Floor Shadow to a Staring Contest",
+  "ep_dir": "dogs/episodes/ep26-shadow-boxing-champion",
+  "asset": "ep26-shadow-boxing-champion.tar.gz",
+  "asset_id": 928041659,
+  "size_mb": 88.7,
+  "created_at": "2026-12-23T12:56:13Z"
  }
 ]
