@@ -148,5 +148,15 @@
   "asset_id": 928041659,
   "size_mb": 88.7,
   "created_at": "2026-12-23T12:56:13Z"
+ },
+ {
+  "episode": 27,
+  "slug": "the-great-sock-heist",
+  "title": "My Puppy Stole a Sock and Demanded a Belly Rub Tax",
+  "ep_dir": "dogs/episodes/ep27-the-great-sock-heist",
+  "asset": "ep27-the-great-sock-heist.tar.gz",
+  "asset_id": 928121552,
+  "size_mb": 92.5,
+  "created_at": "2026-12-23T13:13:07Z"
  }
 ]

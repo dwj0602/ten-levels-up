@@ -1,0 +1,469 @@
+{
+ "episode": 27,
+ "slug": "the-great-sock-heist",
+ "series": "Biscuit Says",
+ "title": "My Puppy Stole a Sock and Demanded a Belly Rub Tax",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Unattended Basket",
+   "scene": "bedroom",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Found An Unattended Laundry Basket",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The laundry basket is completely unprotected.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "Don't you dare, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Under Section Four of Puppy Law, unsecured textiles are public property.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That is an expensive wool sock.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It smells faintly of your ankles. Excellent vintage.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Drop it right now, mister.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am merely conducting a tactile safety inspection.",
+     "emotion": "confused",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "It is not a safety item.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Too late Mom. It has been successfully acquired.",
+     "emotion": "zoomies",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Drop the polka dots, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Prepare to witness the majesty of the harvest.",
+     "emotion": "proud",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Royal Parade",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Paraded The Sock Like A Lion",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, look at my magnificent posture.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "You look ridiculous strutting like that.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am a fierce savannah predator claiming my prize.",
+     "emotion": "dramatic",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That's my favorite polka-dot sock.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Was your favorite. Now it is my magnificent trophy.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Give it back before I count to three.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Numbers have no power over a victorious hunter.",
+     "emotion": "side_eye",
+     "tilt": -10
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, hand over the laundry.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Every household hero requires a cape of victory.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "You are terrible at negotiating.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The High-Stakes Negotiation",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Tried To Negotiate A Ransom",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, let us discuss terms of repatriation.",
+     "emotion": "confused",
+     "zoom": 1.12,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "There are no terms. Give me the sock.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The polka-dot textile remains safely in my custody.",
+     "emotion": "proud",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "What do you even want for it?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I require a formal trade agreement.",
+     "emotion": "dramatic",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You want treats? Absolutely not.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Treats are nice, but I have a superior currency in mind.",
+     "emotion": "puppy_eyes",
+     "tilt": 5
+    },
+    {
+     "who": "mom",
+     "text": "What could possibly be better than treats?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The ultimate currency. Supreme belly elevation.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You just want a belly rub, don't you?",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Floor-Drop Strategy",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Dropped The Sock For Maximum Effect",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Behold. I am placing the sacred sock at your feet.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "Oh? Are you surrendering unconditionally?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Negative Mom. This is a diplomatic goodwill gesture.",
+     "emotion": "confused",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That's a very cute face you're making.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My professional puppy eyes are operating at peak efficiency.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28
+    },
+    {
+     "who": "mom",
+     "text": "It is a dangerously powerful facial expression.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Activate the tummy scratch protocol immediately.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You are exploiting my weakness for fluffy paws.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Exploitation implies malice. This is pure economics.",
+     "emotion": "side_eye",
+     "tilt": -6
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Fine, you win every single time.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Tummy Tax Audit",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Demanded Immediate Belly Tax Payment",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, paws up means the transaction is binding.",
+     "emotion": "happy",
+     "zoom": 1.18,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "You drive an impossibly cute bargain.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Scratch the spot right behind my left ear too.",
+     "emotion": "zoomies",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You're getting fur all over my clean floor.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is standard tax for professional laundering services.",
+     "emotion": "proud",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You didn't launder anything, you just drooled on it.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Pre-moistened fabric is an advanced luxury feature.",
+     "emotion": "dramatic",
+     "tilt": 12
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You are entirely incorrigible, little buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Incorrigible is my middle name. Biscuit Incorrigible Pup.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Give me my sock back now.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Sock Settlement",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up After The Great Sock Heist",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The sock has been successfully returned to base camp.",
+     "emotion": "heartwarming",
+     "zoom": 1.25,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "Thank you for returning my laundry, sweet boy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Pleasure doing business with the best human ever.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You're a professional little negotiator.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Best trade deal in history.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little sock thief.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Time to find another laundry basket tomorrow.",
+     "emotion": "sleepy",
+     "sleep": 0.8,
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Don't even think about it.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz puppy law never sleeps zzz.",
+     "emotion": "sleepy",
+     "sleep": 1.0,
+     "zoom": 1.1
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

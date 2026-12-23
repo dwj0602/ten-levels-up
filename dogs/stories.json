@@ -115,8 +115,9 @@
  },
  {
   "slug": "the-great-sock-heist",
-  "status": "todo",
-  "idea": "Biscuit finds an unattended laundry basket, extracts a polka-dot sock, parades it proudly through the living room like a majestic lion, and tries to negotiate trading it for a belly rub."
+  "status": "banked",
+  "idea": "Biscuit finds an unattended laundry basket, extracts a polka-dot sock, parades it proudly through the living room like a majestic lion, and tries to negotiate trading it for a belly rub.",
+  "episode": 27
  },
  {
   "slug": "mirror-puppy-summit",
