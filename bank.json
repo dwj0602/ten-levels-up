@@ -158,5 +158,15 @@
   "asset_id": 928121552,
   "size_mb": 92.5,
   "created_at": "2026-12-23T13:13:07Z"
+ },
+ {
+  "episode": 28,
+  "slug": "mirror-puppy-summit",
+  "title": "My Puppy Found a Mysterious Clone in the Hallway Mirror (Full Story)",
+  "ep_dir": "dogs/episodes/ep28-mirror-puppy-summit",
+  "asset": "ep28-mirror-puppy-summit.tar.gz",
+  "asset_id": 928188243,
+  "size_mb": 77.9,
+  "created_at": "2026-12-23T13:27:20Z"
  }
 ]
