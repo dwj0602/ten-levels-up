@@ -1,0 +1,462 @@
+{
+ "episode": 25,
+ "slug": "sofa-canyon-expedition",
+ "series": "Biscuit Says",
+ "title": "My Puppy Launched a Major Rescue Mission for His Tennis Ball",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Great Ball Disappearance",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Lost His Ball to the Couch",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Emergency! The yellow sphere is gone!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "tennis_ball",
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "sfx": "gasp",
+     "who": "sfx",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oh no, did it roll away?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It rolled right into the Sofa Canyon!",
+     "emotion": "side_eye",
+     "zoom": 1.1,
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "It's just between the cushions, buddy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law states fallen toys belong to the void.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "tilt": -3
+    },
+    {
+     "who": "mom",
+     "text": "Puppy Law made that rule up.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am assembling a tactical rescue team right now!",
+     "emotion": "zoomies",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "sfx": "bark_yip",
+     "who": "sfx",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "A tactical team of one tiny potato?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws are ready, Mom. Hold my leash!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "leash"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "Gearing Up for the Abyss",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Prepared His Tactical Gear",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Step one of Sofa Canyon: reconnaissance.",
+     "emotion": "side_eye",
+     "zoom": 1.18,
+     "tilt": -6
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Are you sniffing the upholstery very seriously?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I smell deep dark secrets, Mom. And old crumbs.",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "crumbs": true
+    },
+    {
+     "who": "mom",
+     "text": "Please don't eat any prehistoric snacks.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy explorers must brave the lint traps!",
+     "emotion": "excited",
+     "zoom": 1.15,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You are way too small for this cavern.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My snout is a precision metal detector!",
+     "emotion": "proud",
+     "zoom": 1.28,
+     "tilt": 4
+    },
+    {
+     "who": "mom",
+     "text": "Your snout is currently covered in blanket fuzz.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is camouflage, Mom. Professional camo.",
+     "emotion": "side_eye",
+     "zoom": 1.12
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "Excavating the Dust Bunnies",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Found Ancient Dust Bunnies",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Whoa! Mom, I struck ancient artifacts!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "What did you unearth down there?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Behold! Three legendary dust bunnies of yore!",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "tilt": -4
+    },
+    {
+     "who": "mom",
+     "text": "Drop those immediately, gross monster.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "They are museum pieces under Sofa Law!",
+     "emotion": "confused",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "They are pure carpet lint, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "They whispered forbidden secrets of the cushion depths.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "whisper": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Spit out the dust before you sneeze.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Atchoo! Okay, dusting phase is officially complete.",
+     "emotion": "sleepy",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Reaching Into the Forbidden Gap",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Pushed His Paws Into the Gap",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Now for the main event. Operation Tennis Retrieval.",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "prop": "tennis_ball",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "Are you sticking your whole head in there?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am diving deep into the canyon trench!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Careful, you might get stuck sideways.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A golden retriever never retreats from fuzzy danger!",
+     "emotion": "proud",
+     "zoom": 1.18
+    },
+    {
+     "who": "mom",
+     "text": "You backed into my foot just now.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That was a tactical pivot, Mom. Science.",
+     "emotion": "side_eye",
+     "zoom": 1.12,
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Do you feel the ball yet?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I feel something mysterious and crunchy!",
+     "emotion": "confused",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Glorious Discovery",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Emerged With a Prize",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "I have seized the prize! Pull me up, Mom!",
+     "emotion": "excited",
+     "zoom": 1.32,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Let's see what magnificent treasure you found.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Behold the crinkly trophy of the deep couch!",
+     "emotion": "proud",
+     "zoom": 1.28,
+     "prop": "paper",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit... that's an old peppermint wrapper from 2024.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It smells faintly of wintergreen victory.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "prop": "paper"
+    },
+    {
+     "who": "mom",
+     "text": "It is literally trash, my little peanut.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Trash to humans. Sacred relic to puppykind.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "paper"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Can we trade the wrapper for an actual treat?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if you negotiate with the canyon master.",
+     "emotion": "side_eye",
+     "zoom": 1.18,
+     "prop": "treat_bag"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Canyon Explorer Retirement",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled After the Expedition",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Every great explorer must rest their weary paws.",
+     "emotion": "sleepy",
+     "zoom": 1.15,
+     "sleepy": 0.8
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You earned a nice long nap, tiny adventurer.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "The tennis ball remains lost in the shadow realm.",
+     "emotion": "dramatic",
+     "zoom": 1.12
+    },
+    {
+     "who": "mom",
+     "text": "I'll rescue it later when you're sleeping.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Very well. But the dust bunnies send their regards.",
+     "emotion": "side_eye",
+     "zoom": 1.18,
+     "tilt": -3
+    },
+    {
+     "who": "mom",
+     "text": "Tell them I said hello and goodbye forever.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Mom, your lap is much softer than the sofa canyon.",
+     "emotion": "heartwarming",
+     "zoom": 1.25,
+     "prop": "blanket"
+    },
+    {
+     "who": "mom",
+     "text": "Always right where you belong, sweet boy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Now scratch the ears.",
+     "emotion": "happy",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
