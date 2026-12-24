@@ -1,0 +1,526 @@
+{
+ "episode": 32,
+ "slug": "the-secret-of-the-yellow-line",
+ "series": "Biscuit Says",
+ "title": "My Puppy Investigated a Mysterious Yellow Floor Line",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Floor Mystery",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Discovered Strange Tape on the Floor",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. There is a glowing yellow highway on our rug.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That's just painter's tape, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law states tape is an unauthorized glowing forcefield.",
+     "emotion": "confused",
+     "zoom": 1.1,
+     "look": "side",
+     "ears": "down",
+     "tail": "wag",
+     "tilt": -4
+    },
+    {
+     "who": "mom",
+     "text": "It's not a forcefield, it's sticky paper.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It divides the living room into forbidden zones, Mom!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 8,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You can walk right over it.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Negative! Crossing requires official border clearance treats.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Nice try, legal negotiator.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Stay tuned, Mom. I am assembling my tactical paws.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Paw Assessment",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Audited the Yellow Line with One Paw",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Phase One: The cautious toe poke of investigation.",
+     "emotion": "confused",
+     "zoom": 1.18,
+     "look": "down",
+     "ears": "down",
+     "tail": "wag",
+     "tilt": -6,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "It's just paper, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Ooh! It tickles my pink bean pads with mystery science!",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 4
+    },
+    {
+     "who": "mom",
+     "text": "Are you inspecting it or liking it?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am performing a high-risk scientific toe boop.",
+     "emotion": "dramatic",
+     "zoom": 1.12,
+     "look": "down",
+     "ears": "down",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Your toe boop is adorable.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Compliments do not distract from sticky anomalies.",
+     "emotion": "side_eye",
+     "zoom": 1.2,
+     "look": "side",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": -8
+    },
+    {
+     "who": "mom",
+     "text": "Keep auditing, detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Now deploying all four paws for maximum science!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Tap-Dance Protocol",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Started Tap Dancing on the Tape",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating emergency tap-dance herding maneuver!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 12,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Are you tap-dancing at the floor tape?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Tap-tap-tap! Begone, glowing yellow intruder stripe!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "The tape is unimpressed by your rhythm.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Listen to my rapid golden retriever rhythm section, Mom!",
+     "emotion": "happy",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "Broadway called, they want their puppy star back.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Broadway must wait! This line refuses to be herded!",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "down",
+     "ears": "down",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Because it's stuck to the hardwood.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then my tap-dance must double in velocity!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Sticky Situation",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Got Stuck to the Tape",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Wait. My back left feetsies are being held hostage.",
+     "emotion": "confused",
+     "zoom": 1.22,
+     "look": "down",
+     "ears": "down",
+     "tail": "wag",
+     "tilt": -10,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Did you stick yourself to the tape?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The glowing highway has counter-attacked my left rear paw!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 7
+    },
+    {
+     "who": "mom",
+     "text": "Hold still, let me rescue your foot.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Abort mission! The sticky anomaly has teeth!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "It's gentle adhesive, dramatic little guy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paw is trapped behind enemy sticky lines, Mom!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 4
+    },
+    {
+     "who": "mom",
+     "text": "And... rescued.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Phew. That was a terrifying three dog-seconds.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag",
+     "sleepy": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Line Removal Demand",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Demanded Immediate Tape Removal",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, this yellow stripe is a menace to society.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": -4
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "I'm peeling it up right now.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Yes! Peel the evil glowing floor snake away forever!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Watch it satisfy your royal standards.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Ooh, the satisfying zip sound is music to my ears.",
+     "emotion": "happy",
+     "zoom": 1.2,
+     "look": "down",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "All gone.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Justice has prevailed over the living room highway.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You're quite the protector.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Now that the floor is safe, we need celebratory snuggles.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag",
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Victory Cuddle",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up After Defeating the Tape",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "All floor hazards have been successfully vanquished.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Time for a well-earned puppy nap.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Affirmative. Activating professional lap heater mode.",
+     "emotion": "sleepy",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag",
+     "sleepy": 0.7,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You worked so hard today, little guy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Tap-dancing against tape burns serious calories, Mom.",
+     "emotion": "heartwarming",
+     "zoom": 1.12,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag",
+     "sleepy": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "You're the best dancer in the house.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Never put sticky tape on our rugs again.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "look": "camera",
+     "ears": "down",
+     "tail": "wag",
+     "sleepy": 0.9,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Promise. Sleep tight, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... tap-dance... zzz...",
+     "emotion": "sleepy",
+     "zoom": 1.05,
+     "look": "down",
+     "ears": "down",
+     "tail": "wag",
+     "sleepy": 1.0
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
