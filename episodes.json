@@ -92,6 +92,15 @@
   "created_at": "2026-12-23T01:21:38Z"
  },
  {
+  "episode": 11,
+  "slug": "first-vet-visit",
+  "title": "Talking Puppy Goes to the Vet (Full Story)",
+  "publish_at": "2026-12-28T20:00:00Z",
+  "publish_at_local": "Mon Dec 28 2026 03:00 PM ET",
+  "duration_s": 176.2,
+  "created_at": "2026-12-24T01:26:22Z"
+ },
+ {
   "episode": 13,
   "slug": "cheese-tax-negotiations",
   "title": "My Puppy Enforced the Cheese Tax on Mom (Full Story)",
