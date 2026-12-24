@@ -1,0 +1,490 @@
+{
+ "episode": 33,
+ "slug": "cupboard-of-infinite-rattling",
+ "series": "Biscuit Says",
+ "title": "My Puppy Staged an Epic Stakeout at the Pantry Door",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Mysterious Rattling Sound",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Heard Treats Shift in the Pantry",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Stop chewing your snack right now!",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "treat_bag",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "What is it, tiny detective?",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "The Cupboard of Infinite Rattling just whispered to me.",
+     "emotion": "side_eye",
+     "zoom": 1.05
+    },
+    {
+     "who": "mom",
+     "text": "It was just the wind, Biscuit.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Wind doesn't smell like dried duck hearts, Mom.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "You have entirely too much nose.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My nose is a legal instrument of truth.",
+     "emotion": "dramatic",
+     "tilt": 8,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Close your case, furry lawyer.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "The case is only beginning. Watch this.",
+     "emotion": "excited",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Frozen Stakeout Begins",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Froze in Position for the Stakeout",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating high-security panic freeze mode.",
+     "emotion": "dramatic",
+     "zoom": 1.12,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Are you a furry statue now?",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "I am not blinking until the door confesses.",
+     "emotion": "proud",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "Your tail is wagging a mile a minute.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is an involuntary tactical wiggle, Mom!",
+     "emotion": "confused",
+     "zoom": 1.08,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Worst undercover agent in history.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Silence! I hear a crunch in the dark.",
+     "emotion": "dramatic",
+     "zoom": 1.28
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "That was your own tummy growling.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My tummy is an independent witness!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Legal Brief on Cupboard Rights",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Cites Puppy Law on Pantry Access",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, under Section Four of the Nap-Time Treaty...",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "paper"
+    },
+    {
+     "who": "mom",
+     "text": "There is no Section Four, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I just invented it because the rattling is suspicious.",
+     "emotion": "side_eye",
+     "zoom": 1.08
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "You just want a midnight snack at noon.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Time is meaningless when treats are calling my name!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You ate breakfast twenty minutes ago.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Breakfast is ancient history in puppy years!",
+     "emotion": "dramatic",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "That math makes literally zero sense.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy math always favors the fluffiest plaintiff.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You're negotiating with a pantry door.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And the door is refusing legal representation!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.18
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Dramatic Doorbell Interruption",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Paused the Stakeout for a Ghost Noise",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Hold all questions. The ghost is shifting the bags again.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "mom",
+     "text": "It's just the ice maker settling.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Ice doesn't smell like liver biscotti, Mom.",
+     "emotion": "side_eye",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Nothing in that cupboard smells like biscotti.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then explain why my ears are vibrating.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.18,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Your ears vibrate when you see a crumb.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Crumbs deserve respect and immediate relocation.",
+     "emotion": "proud",
+     "zoom": 1.22,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "You are relentless today.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Relentless is my middle name. Biscuit Relentless Paws.",
+     "emotion": "excited",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "Your middle name is actually Trouble.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is slander in front of the camera!",
+     "emotion": "dramatic",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Ultimate Stare-Down With the Handle",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Challenged the Pantry Handle",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "If you don't open this door, I will do a big sigh.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Oh no, not the dramatic sigh.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "*Sighs loudly enough to rattle the cereal boxes*",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28
+    },
+    {
+     "who": "mom",
+     "text": "You're being overly theatrical.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Theater is how puppies express political protest.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "Political protest for what? More kibble?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "For justice! And maybe a cheese cube.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "prop": "cheese",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "You're impossible to say no to.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is because my eyebrows are legally binding.",
+     "emotion": "heartwarming",
+     "zoom": 1.3
+    },
+    {
+     "who": "mom",
+     "text": "Fine, let's inspect the mysterious cupboard.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Aha! The truth at last!",
+     "emotion": "zoomies",
+     "zoom": 1.32,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Grand Reveal and Heartwarming Hug",
+   "scene": "kitchen",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Discovered the Secret Behind the Door",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Gasp! The bag of treats was hiding behind the flour!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "mom",
+     "text": "It was right where I left it.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "My stakeout was completely successful.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You didn't do anything except stare.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Staring is an active policing technique, Mom.",
+     "emotion": "side_eye",
+     "zoom": 1.08
+    },
+    {
+     "who": "mom",
+     "text": "You deserve a medal for expert staring.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I prefer payment in crunchy duck strips.",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "Only because you're my favorite little attorney.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Now pay the treaty tax.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Tax paid in full, you absolute goofball.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Case closed! Best day ever.",
+     "emotion": "happy",
+     "zoom": 1.32,
+     "bounce": true
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

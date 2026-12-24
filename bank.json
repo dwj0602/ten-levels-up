@@ -198,5 +198,15 @@
   "asset_id": 934614369,
   "size_mb": 90.6,
   "created_at": "2026-12-24T13:14:20Z"
+ },
+ {
+  "episode": 33,
+  "slug": "cupboard-of-infinite-rattling",
+  "title": "My Puppy Staged an Epic Stakeout at the Pantry Door",
+  "ep_dir": "dogs/episodes/ep33-cupboard-of-infinite-rattling",
+  "asset": "ep33-cupboard-of-infinite-rattling.tar.gz",
+  "asset_id": 934685829,
+  "size_mb": 99.6,
+  "created_at": "2026-12-24T13:29:05Z"
  }
 ]
