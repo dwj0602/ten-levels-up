@@ -178,5 +178,15 @@
   "asset_id": 934476203,
   "size_mb": 88.7,
   "created_at": "2026-12-24T12:46:39Z"
+ },
+ {
+  "episode": 31,
+  "slug": "the-noisy-water-bowl",
+  "title": "My Puppy Barks At His Own Water Bowl (Full Story)",
+  "ep_dir": "dogs/episodes/ep31-the-noisy-water-bowl",
+  "asset": "ep31-the-noisy-water-bowl.tar.gz",
+  "asset_id": 934554268,
+  "size_mb": 117.4,
+  "created_at": "2026-12-24T13:01:54Z"
  }
 ]
