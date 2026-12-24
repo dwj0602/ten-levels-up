@@ -1,0 +1,467 @@
+{
+ "episode": 30,
+ "slug": "pillow-fort-architect",
+ "series": "Biscuit Says",
+ "title": "My Puppy Built An Illegal Pillow Fortress (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Sofa Architectural Crisis",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Redecorated The Sofa",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The sofa pillows are in an unauthorized horizontal state.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Did you pile them all into a giant mountain?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am practicing advanced structural engineering for maximum comfort.",
+     "emotion": "proud",
+     "zoom": 1.05,
+     "look": "side",
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "crash",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "That was a load-bearing cushion collapse. Totally intentional.",
+     "emotion": "confused",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "It looks like a laundry explosion.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "According to Puppy Code Section Four, messy heaps are legally required.",
+     "emotion": "dramatic",
+     "zoom": 1.1,
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Now stand back. The secret interior inspection is commencing.",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "look": "down",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Where are you even going?",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Cavern Of Squeaky Cargo",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Hid His Squeaky Toy",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, I have successfully breached the dark velvet cavern.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Is it dark in there?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is pitch black and smells wonderfully like old socks and snacks.",
+     "emotion": "happy",
+     "zoom": 1.08,
+     "look": "camera",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Hush! The green duck must be secured in the deepest vault.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "down",
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "Is the duck safe in your vault?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The duck is under heavy guard. No intruders allowed except me.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "side",
+     "tilt": -4
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Oops. The duck squeaked. My cover is completely blown.",
+     "emotion": "guilty",
+     "zoom": 1.28,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "I think I heard it.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Sudden Battery Drain",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Fell Asleep Instantly",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, heavy security operations require immediate energy conservation.",
+     "emotion": "sleepy",
+     "zoom": 1.05,
+     "look": "down",
+     "sleepy": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Did you just run out of batteries?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws are heavy. The pillow fortress is too powerful.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "camera",
+     "sleepy": 0.8
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Must protect duck... cannot keep... eyelids... elevated...",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "look": "down",
+     "prop": "duck",
+     "sleepy": 0.9
+    },
+    {
+     "who": "mom",
+     "text": "Are you falling asleep on duty?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... pillow fortress architect... officially clocking out...",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "look": "camera",
+     "sleepy": 1.0
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not touch the cushions. They are load-bearing snuggles.",
+     "emotion": "sleepy",
+     "zoom": 1.2,
+     "look": "down",
+     "sleepy": 0.95
+    },
+    {
+     "who": "mom",
+     "text": "Sweet dreams, little architect.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The VIP Invitation Delay",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Woke Up With Rules",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Wake up! Important architectural update!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You were asleep for thirty seconds.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That was a mandatory power nap. Now the grand opening begins.",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "look": "side",
+     "tilt": 6
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "You have been specially selected as guest number one.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "look": "camera",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Do I need a ticket to enter?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Tickets cost one belly rub and zero sudden movements.",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Inspection time. Show me your ticket, Mom.",
+     "emotion": "confused",
+     "zoom": 1.08,
+     "look": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Here is your belly rub tax.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Strict Entry Inspection",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Inspected My Entry Pass",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Tax received. The fortress gates are officially half open.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Can I crawl inside with you?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if you bring maximum spooning energy, Mom.",
+     "emotion": "happy",
+     "zoom": 1.08,
+     "look": "side",
+     "tilt": -5,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Watch your head! The roof is held together by pure cuteness.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "camera"
+    },
+    {
+     "who": "mom",
+     "text": "It's actually very cozy in here.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I told you! I am a master builder of supreme comfort.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "look": "camera",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Even the green duck approves of your architectural clearance.",
+     "emotion": "happy",
+     "zoom": 1.25,
+     "look": "down",
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "Best fortress ever.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Ultimate Fortress Cuddle",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Snuggled In The Pillow Fort",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, all major construction projects require closing ceremonies.",
+     "emotion": "dramatic",
+     "zoom": 1.1,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "What is the closing ceremony?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Maximum chin resting on your knee until further notice.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.18,
+     "look": "down",
+     "sleepy": 0.4
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "No humans allowed in this fort unless certified excellent.",
+     "emotion": "happy",
+     "zoom": 1.05,
+     "look": "camera",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Am I certified excellent?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Obviously. You provide the best snuggles in the entire neighborhood.",
+     "emotion": "heartwarming",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "down",
+     "sleepy": 0.5
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Now let us resume sleeping immediately.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "look": "down",
+     "sleepy": 0.9,
+     "whisper": true
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little pillow architect.",
+     "look": "camera"
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

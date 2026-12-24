@@ -168,5 +168,15 @@
   "asset_id": 928268691,
   "size_mb": 92.4,
   "created_at": "2026-12-23T13:42:46Z"
+ },
+ {
+  "episode": 30,
+  "slug": "pillow-fort-architect",
+  "title": "My Puppy Built An Illegal Pillow Fortress (Full Story)",
+  "ep_dir": "dogs/episodes/ep30-pillow-fort-architect",
+  "asset": "ep30-pillow-fort-architect.tar.gz",
+  "asset_id": 934476203,
+  "size_mb": 88.7,
+  "created_at": "2026-12-24T12:46:39Z"
  }
 ]
