@@ -1,15 +1,5 @@
 [
  {
-  "episode": 12,
-  "slug": "snow-day",
-  "title": "Talking Puppy Explores a Snow Day (Full Story)",
-  "ep_dir": "dogs/episodes/ep12-snow-day",
-  "asset": "ep12-snow-day.tar.gz",
-  "asset_id": 910920620,
-  "size_mb": 102.0,
-  "created_at": "2026-12-20T13:58:32Z"
- },
- {
   "episode": 14,
   "slug": "mom-put-on-shoes",
   "title": "My Puppy Launched Operation Stay Home When I Put On Shoes",
