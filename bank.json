@@ -198,5 +198,15 @@
   "asset_id": 934685829,
   "size_mb": 99.6,
   "created_at": "2026-12-24T13:29:05Z"
+ },
+ {
+  "episode": 34,
+  "slug": "the-floating-dust-bunny-invasion",
+  "title": "My Puppy Launched Karate Chops At Thin Air",
+  "ep_dir": "dogs/episodes/ep34-the-floating-dust-bunny-invasion",
+  "asset": "ep34-the-floating-dust-bunny-invasion.tar.gz",
+  "asset_id": 940604690,
+  "size_mb": 90.0,
+  "created_at": "2026-12-25T12:49:39Z"
  }
 ]

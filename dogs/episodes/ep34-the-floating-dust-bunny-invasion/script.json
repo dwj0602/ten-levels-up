@@ -1,0 +1,448 @@
+{
+ "episode": 34,
+ "slug": "the-floating-dust-bunny-invasion",
+ "series": "Biscuit Says",
+ "title": "My Puppy Launched Karate Chops At Thin Air",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Sunbeam Target",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Spotted A Floating Dust Army",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The glowing window stripe is full of invaders.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Those are just dust motes, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "They are floating spies infiltrating our living room carpet.",
+     "emotion": "confused",
+     "zoom": 1.2
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Spies? Really?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law Section Four demands immediate airborne defense.",
+     "emotion": "proud",
+     "zoom": 1.1
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Please don't karate chop the couch pillows.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "No time for couch negotiations, Mom. The dust is spinning.",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Good luck with the dusting.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Watch my paws neutralize the invisible menace right now.",
+     "emotion": "dramatic",
+     "zoom": 1.18
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The High Flying Chop",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Tried Aerial Karate Chops",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Hiyah! Take that, floating speck number one!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Such fierce martial arts skills.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And hiyah! Double paw swipe for speck number two.",
+     "emotion": "proud",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Did you hit anything important?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Mom, my paws just punched entirely through solid oxygen.",
+     "emotion": "confused",
+     "zoom": 1.22
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oxygen tends to be a bit intangible.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This violates the laws of gravity and crunchiness.",
+     "emotion": "dramatic",
+     "zoom": 1.18
+    },
+    {
+     "who": "mom",
+     "text": "Physics doesn't take puppy requests, buddy.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Paw Inspection",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Interrogated His Empty Paws",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Let me inspect my catching equipment right now.",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "look": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Finding any dust in your inventory?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zero dust. My toe beans have been completely bamboozled.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "The sneaky little motes slipped right through.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "They are ninja particles operating without a permit.",
+     "emotion": "proud",
+     "zoom": 1.12
+    },
+    {
+     "who": "mom",
+     "text": "Should we call the air police?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am the air police, and my badge is confused.",
+     "emotion": "confused",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "Clearly the department needs more training treats.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Training treats are tax-deductible for failed arrests.",
+     "emotion": "happy",
+     "zoom": 1.18,
+     "prop": "treat_bag"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Sunbeam Challenge",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Challenged The Sunbeam Directly",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Sunbeam. You are sheltering enemy combatants inside your rays.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "The sun is just shining through the glass, sweetie.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is conspiracy to commit floating mischief.",
+     "emotion": "proud",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You take your sunbathing duties very seriously.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand a face-to-face conference with the light source.",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "The sun is ninety-three million miles away.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is too far for standard barking range.",
+     "emotion": "confused",
+     "zoom": 1.12
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Glad you checked the distance first.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Instead of barking, I shall deploy maximum puppy eyes.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Tactical Retreat",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Decided To Take A Nap Instead",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Since the dust refuses to get arrested, strategy shifts.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "down"
+    },
+    {
+     "who": "mom",
+     "text": "What is the new tactical plan, General?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "We occupy the very center of the sunbeam ourselves.",
+     "emotion": "happy",
+     "zoom": 1.2,
+     "prop": "blanket"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Ah, the classic nap takeover.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "If we sleep in the light, the dust cannot land on us.",
+     "emotion": "proud",
+     "zoom": 1.18
+    },
+    {
+     "who": "mom",
+     "text": "That is remarkably sound puppy logic.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law states warm sunbeams cure all unsolved crimes.",
+     "emotion": "sleepy",
+     "zoom": 1.25,
+     "sleepy": 0.7
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Case closed then?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Case closed until snack time requires court reopening.",
+     "emotion": "sleepy",
+     "zoom": 1.12,
+     "sleepy": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Warm Sunbeam Cuddle",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up In The Warm Sunlight",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, come join my anti-dust fortification zone.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "prop": "blanket"
+    },
+    {
+     "who": "mom",
+     "text": "Right here in the golden sunshine with you?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Yes, because your lap is the supreme safety perimeter.",
+     "emotion": "heartwarming",
+     "zoom": 1.22
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You fought so bravely against the floating dust.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Karate chopping oxygen is exhausting work for small paws.",
+     "emotion": "sleepy",
+     "zoom": 1.18,
+     "sleepy": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "You earned the coziest nap ever.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Even when the dust wins.",
+     "emotion": "heartwarming",
+     "zoom": 1.3
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little dust fighter.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Wake me up if a cheese wrapper floats past the sun.",
+     "emotion": "sleepy",
+     "zoom": 1.12,
+     "sleepy": 1.0
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
