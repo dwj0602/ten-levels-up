@@ -228,5 +228,15 @@
   "asset_id": 946462401,
   "size_mb": 106.2,
   "created_at": "2026-12-26T12:56:08Z"
+ },
+ {
+  "episode": 38,
+  "slug": "the-rebellious-bubble-bath",
+  "title": "My Puppy Put Soap in His Water Bowl (Full Story)",
+  "ep_dir": "dogs/episodes/ep38-the-rebellious-bubble-bath",
+  "asset": "ep38-the-rebellious-bubble-bath.tar.gz",
+  "asset_id": 946623423,
+  "size_mb": 110.9,
+  "created_at": "2026-12-26T13:32:09Z"
  }
 ]

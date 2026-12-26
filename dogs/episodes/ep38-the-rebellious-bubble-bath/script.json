@@ -1,0 +1,498 @@
+{
+ "episode": 38,
+ "slug": "the-rebellious-bubble-bath",
+ "series": "Biscuit Says",
+ "title": "My Puppy Put Soap in His Water Bowl (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Morning Inspection",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Audited His Water Bowl",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Why is my morning hydration sitting completely unapproved?",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's fresh tap water, little buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Section Four of Puppy Law clearly demands a pre-drink bubble test!",
+     "emotion": "confused",
+     "zoom": 1.22,
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Stand back. I am about to exhale maximum scientific suspicion.",
+     "emotion": "side_eye",
+     "zoom": 1.05,
+     "look": "side",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "Please don't blow bubbles in your bowl again.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Too late. The science has officially commenced.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "bounce": true,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "Aha! One tiny round sphere has dared to float upward!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's just soapy dish residue, genius.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Unacceptable. They are launching an unprovoked airborne attack!",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "look": "camera",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Mid-Air Staredown",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Challenged Floating Bubbles",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, look! The rogue sphere is migrating toward the rug.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "bubbles",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's just drifting gently in the breeze.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It has no leash, no ID tag, and zero respect for gravity!",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "look": "side",
+     "tilt": -12
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Halt, floating criminal! In the name of Biscuit, pop instantly!",
+     "emotion": "dramatic",
+     "zoom": 1.3,
+     "bounce": true,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You can't arrest soap suds with your bark.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Watch my tactical tiny woof dismantle this entire mission.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Take that, spherical menace! Justice has been served.",
+     "emotion": "happy",
+     "zoom": 1.22,
+     "look": "camera"
+    },
+    {
+     "who": "mom",
+     "text": "It popped because it touched your wet nose.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My nose is an elite tactical weapon of ultimate destruction.",
+     "emotion": "dramatic",
+     "zoom": 1.12,
+     "look": "side"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Reinforcements Arrive",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Found More Secret Bubbles",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! The basin is plotting a second wave of rebellion!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Nobody is rebelling in the water bowl.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I heard three tiny squeaks of betrayal bubbling from the bottom.",
+     "emotion": "side_eye",
+     "zoom": 1.15,
+     "look": "side",
+     "tilt": 10
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "There! They are breeding junior soap agents right under my nose!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, it's just air getting trapped in your bowl grooves.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Grooves without a permit are illegal under canine jurisdiction.",
+     "emotion": "confused",
+     "zoom": 1.1,
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Another one bites the carpet dust! Fear my ferocious paws.",
+     "emotion": "happy",
+     "zoom": 1.25,
+     "bounce": true,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You're getting water all over the hardwood.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am establishing a legitimate moat against floaters.",
+     "emotion": "proud",
+     "zoom": 1.16,
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Negotiation Table",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Demanded Treat Protection",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, since my bowl is clearly a high-threat security zone...",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Where is this legal lecture going?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Hazard pay in crunchy cheese cubes is immediately required.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28,
+     "look": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "That ding sound in your head was your conscience agreeing with me.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "look": "side",
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "That was just the kitchen timer, little negotiator.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The universe itself rings bells for Puppy Law compliance!",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "bounce": true,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "Oh no! Another rebel floaty escaped while we were negotiating!",
+     "emotion": "dramatic",
+     "zoom": 1.3,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You let it escape on purpose for dramatic effect.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A good prosecuting attorney always maintains suspense.",
+     "emotion": "side_eye",
+     "zoom": 1.15,
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Final Interception",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Saved Us From Soap Suds",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "This is it, Mom. The final boss of all floating soapy spheres.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's literally the last tiny bubble in the bowl.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Size does not matter when the republic of the kitchen is at stake!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "bounce": true,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Initiating high-precision snout boop in three... two...",
+     "emotion": "puppy_eyes",
+     "zoom": 1.32,
+     "look": "down",
+     "tilt": 14
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Mission accomplished! The bubbles have officially surrendered.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "tail": "wag",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Can you finally drink your water now, hero?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only after I verify the water has no secret undercover cousins.",
+     "emotion": "side_eye",
+     "zoom": 1.1,
+     "look": "side"
+    },
+    {
+     "who": "mom",
+     "text": "There are no cousins, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is exactly what a sneaky water cousin would want you to think.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Hero's Naptime",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled After Saving The Day",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "All bubbles have been successfully banished from the premises.",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You were the bravest little bubble hunter in the whole world.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A golden retriever's work is never truly done, but naps are mandatory.",
+     "emotion": "sleepy",
+     "zoom": 1.2,
+     "look": "down",
+     "sleepy": 0.7
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Come closer, Mom. The official debriefing requires head scratches.",
+     "emotion": "happy",
+     "zoom": 1.18,
+     "tail": "wag",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "You earned every single scratch, my sweet legal expert.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Even more than extra cheese tax.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "look": "camera",
+     "tail": "wag",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little bubbly boy.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... waking up only if another bubble tries... zzz...",
+     "emotion": "sleepy",
+     "zoom": 1.05,
+     "look": "down",
+     "sleepy": 1.0
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
