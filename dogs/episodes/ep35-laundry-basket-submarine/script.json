@@ -1,0 +1,476 @@
+{
+ "episode": 35,
+ "slug": "laundry-basket-submarine",
+ "series": "Biscuit Says",
+ "title": "My Puppy Launched a Laundry Basket Submarine",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Dry Dock Discovery",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Found A Plastic Submarine",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The plastic tub is empty.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "Yes, it is laundry day, tiny captain.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Incorrect terminology. This is an armored submarine.",
+     "emotion": "proud",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "It holds socks, Biscuit.",
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "It holds supreme naval potential.",
+     "emotion": "excited",
+     "bounce": true,
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You won't even fit in there.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Challenge officially accepted, Admiral Mom.",
+     "emotion": "dramatic",
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "Oh boy, here we go.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Prepare for submarine induction sequence.",
+     "emotion": "zoomies",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Watch your tiny tail.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Submarine doors closing now.",
+     "emotion": "happy",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Head-First Dive",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Headbutted The Laundry Basket",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Commencing tactical head-first dive.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "Head first? Really?",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Boop! Hull integrity is maximum solid.",
+     "emotion": "happy",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Your back half is still outside.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is the exterior cargo bay, Mom.",
+     "emotion": "side_eye",
+     "tilt": 10
+    },
+    {
+     "who": "mom",
+     "text": "Right, of course it is.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Adjusting ballast. Must wiggle faster.",
+     "emotion": "excited",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "Success! Fully enclosed in plastic armor.",
+     "emotion": "proud",
+     "zoom": 1.28
+    },
+    {
+     "who": "mom",
+     "text": "You look like a giant plastic turtle.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Turtles do not have periscopes.",
+     "emotion": "dramatic",
+     "tilt": -5
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Periscope Activation",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Activated His Periscope Ears",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Raising periscope ears now.",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Boopable periscopes engaged.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I see dangerous throw pillows on the horizon.",
+     "emotion": "side_eye",
+     "tilt": 12
+    },
+    {
+     "who": "mom",
+     "text": "Keep your voice down, captain.",
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Sonar detects treat crumbs near the couch.",
+     "emotion": "excited",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "There are no crumbs there.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Sonar never lies, Mom. Never.",
+     "emotion": "dramatic",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You just want a snack.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "This is a serious naval reconnaissance mission.",
+     "emotion": "proud",
+     "tilt": -8
+    },
+    {
+     "who": "mom",
+     "text": "Sitting in laundry makes you hungry?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Submarine operation requires high fuel intake.",
+     "emotion": "happy",
+     "zoom": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Rug Ocean Navigation",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Demanded Rug Ocean Travel",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. We must cross the great rug ocean.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "leash"
+    },
+    {
+     "who": "mom",
+     "text": "Across the whole living room?",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "The treacherous rug currents are waiting.",
+     "emotion": "excited",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "I am not pushing a puppy submarine.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law dictates captain transport.",
+     "emotion": "side_eye",
+     "tilt": 10
+    },
+    {
+     "who": "mom",
+     "text": "Puppy Law made that up.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Section Four: Captains do not walk.",
+     "emotion": "proud",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "Fine. Prepare for departure.",
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Engage engines! Full speed ahead!",
+     "emotion": "zoomies",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Hold on to your floppy ears.",
+     "look": "camera"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "Rug Island Arrival",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Reached The Living Room Island",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Land ho! Rug Island is in sight!",
+     "emotion": "excited",
+     "zoom": 1.28,
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "We survived the perilous rug voyage.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That was turbulent nautical excellence.",
+     "emotion": "proud",
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "You just sat in a basket.",
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Docking complete. Lowering the ramp.",
+     "emotion": "dramatic",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "There is no ramp, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am stepping onto foreign shores now.",
+     "emotion": "happy",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Watch out for the tennis ball monster.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "I have conquered Rug Island forever.",
+     "emotion": "proud",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "You are a very brave sea captain.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The navy needs a nap now.",
+     "emotion": "sleepy",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Submarine Anchor Down",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Fell Asleep In His Submarine",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "All naval stations secured for sleep.",
+     "emotion": "sleepy",
+     "zoom": 1.18,
+     "prop": "blanket"
+    },
+    {
+     "who": "mom",
+     "text": "Anchor down, little captain.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This armored vehicle is very cozy.",
+     "emotion": "happy",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Better than the ocean?",
+     "look": "side"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Much better. Soft blankets inside.",
+     "emotion": "sleepy",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "Time to dream of more boat rides?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if you captain the basket again.",
+     "emotion": "puppy_eyes",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "Always, my sweet sailor.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom.",
+     "emotion": "heartwarming",
+     "zoom": 1.32,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Love you most, captain.",
+     "look": "camera"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
