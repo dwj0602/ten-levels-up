@@ -1,0 +1,525 @@
+{
+ "episode": 36,
+ "slug": "the-case-of-the-squeaky-slipper",
+ "series": "Biscuit Says",
+ "title": "My Puppy Investigated a Mysterious Squeak on the Hardwood",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Phantom Squeak",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Audited a Ghostly Squeak",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Halt the entire living room right now.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "What is it, buddy?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "There is an unauthorized acoustic disturbance underfoot.",
+     "emotion": "confused",
+     "tilt": 8,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "You mean your squeaker toy?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Negative, Mom. This is a rogue acoustic anomaly.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "prop": "duck"
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Hear that? It stalks my every tactical step!",
+     "emotion": "zoomies",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You are making the noise yourself.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law prohibits unsolicited audio without treats!",
+     "emotion": "dramatic",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "That's not how physics works.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "We must track the perpetrator across the rug.",
+     "emotion": "proud",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Good luck with the investigation.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The hunt for the squeak begins now!",
+     "emotion": "excited",
+     "zoom": 1.1,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Hardwood Perimeter",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Interrogated the Hardwood Floor",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, the suspect is moving when I move!",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Is it right behind you?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is matching my exact velocity, perfectly.",
+     "emotion": "dramatic",
+     "tilt": -5
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Aha! Caught you in the act, floor ghost!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "That's just your left back paw.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paw has diplomatic immunity, Mom.",
+     "emotion": "dramatic",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Your paw belongs to you.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then why is it making unauthorized squeaks?",
+     "emotion": "confused",
+     "zoom": 1.18
+    },
+    {
+     "who": "mom",
+     "text": "Maybe inspect your actual foot.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Interrogating my own foot is a conflict of interest.",
+     "emotion": "side_eye",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "Just look down, Biscuit.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I refuse to look without legal counsel present.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "Negotiating With The Tail",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Tried to Negotiate with His Tail",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Tail. We need to discuss the squeak situation.",
+     "emotion": "confused",
+     "zoom": 1.12,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Your tail isn't talking back.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is wagging guilty intelligence, Mom.",
+     "emotion": "side_eye",
+     "tilt": -8
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Stop harboring fugitive sounds in the rear!",
+     "emotion": "dramatic",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "Your tail is just happy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Happiness does not excuse acoustic terrorism!",
+     "emotion": "dramatic",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It's just a cute little squeak.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Cute is a legal defense for treats, not noise!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28
+    },
+    {
+     "who": "mom",
+     "text": "Nice try using puppy eyes.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy eyes are standard judicial procedure.",
+     "emotion": "proud",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "The court rules against you.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand an appeal with extra cheese!",
+     "emotion": "excited",
+     "zoom": 1.15,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Great Paw Inspection",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Audited His Own Back Foot",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Alright, back foot. Surrender the squeak.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "See anything suspicious?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Just toe beans and supreme fluff.",
+     "emotion": "confused",
+     "tilt": 10
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Gasp! It squeaked right during the pat-down!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Check your little pad sticker.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Sticker? What sticker? Was I stickered?",
+     "emotion": "excited",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You stepped on my spare slipper label.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "A stealth adhesive trap by the rug!",
+     "emotion": "dramatic",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You picked it up yourself.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The slipper label has framed an innocent puppy!",
+     "emotion": "side_eye",
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "You want me to remove it?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Remove the evidence immediately, Mom!",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Evidence Removal",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Demanded Slipper Label Removal",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, peel the sticker before it squeaks again.",
+     "emotion": "dramatic",
+     "zoom": 1.16,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Hold still for one second.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "My paws require total operational security.",
+     "emotion": "side_eye",
+     "tilt": 5
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Ah. The silence is deafening.",
+     "zoom": 1.2,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "All gone, detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Case closed. The squeak has been vanquished.",
+     "emotion": "proud",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Do you need a reward for solving the case?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law dictates a consultant fee of cheese.",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "prop": "cheese"
+    },
+    {
+     "who": "mom",
+     "text": "Naturally.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Justice prevails across the entire hardwood floor.",
+     "emotion": "happy",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You're a very smart puppy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "The smartest investigator in the entire house!",
+     "emotion": "proud",
+     "zoom": 1.12,
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Squeakless Victory Cuddle",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Settled Down After Solving The Squeak",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, all paws are now certified squeak-free.",
+     "emotion": "proud",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Time for a well-earned nap?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Affirmative. The investigation exhausted my ears.",
+     "emotion": "sleepy",
+     "tilt": -6,
+     "sleepy": 0.5
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "No more rogue noises allowed today.",
+     "emotion": "dramatic",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Come curl up right here.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Activating maximum snuggle protocol with Mom.",
+     "emotion": "happy",
+     "bounce": true,
+     "prop": "blanket"
+    },
+    {
+     "who": "mom",
+     "text": "You did great solving the mystery.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am simply dedicated to public safety.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25
+    },
+    {
+     "who": "mom",
+     "text": "You're the absolute sweetest.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little squeak-hunter.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... case closed...",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "sleepy": 1.0
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

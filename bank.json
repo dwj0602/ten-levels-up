@@ -208,5 +208,15 @@
   "asset_id": 946227724,
   "size_mb": 82.1,
   "created_at": "2026-12-26T12:02:45Z"
+ },
+ {
+  "episode": 36,
+  "slug": "the-case-of-the-squeaky-slipper",
+  "title": "My Puppy Investigated a Mysterious Squeak on the Hardwood",
+  "ep_dir": "dogs/episodes/ep36-the-case-of-the-squeaky-slipper",
+  "asset": "ep36-the-case-of-the-squeaky-slipper.tar.gz",
+  "asset_id": 946300552,
+  "size_mb": 101.3,
+  "created_at": "2026-12-26T12:19:45Z"
  }
 ]
