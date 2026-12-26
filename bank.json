@@ -218,5 +218,15 @@
   "asset_id": 946300552,
   "size_mb": 101.3,
   "created_at": "2026-12-26T12:19:45Z"
+ },
+ {
+  "episode": 37,
+  "slug": "pillow-mountain-summit",
+  "title": "My Puppy Scaled the Great Sofa Mountain (Full Story)",
+  "ep_dir": "dogs/episodes/ep37-pillow-mountain-summit",
+  "asset": "ep37-pillow-mountain-summit.tar.gz",
+  "asset_id": 946462401,
+  "size_mb": 106.2,
+  "created_at": "2026-12-26T12:56:08Z"
  }
 ]

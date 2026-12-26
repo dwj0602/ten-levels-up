@@ -175,8 +175,9 @@
  },
  {
   "slug": "pillow-mountain-summit",
-  "status": "todo",
-  "idea": "Biscuit scales a towering pile of sofa cushions like a brave mountaineer, plants his favorite squeaky carrot at the peak, and howls victoriously at the camera operator."
+  "status": "banked",
+  "idea": "Biscuit scales a towering pile of sofa cushions like a brave mountaineer, plants his favorite squeaky carrot at the peak, and howls victoriously at the camera operator.",
+  "episode": 37
  },
  {
   "slug": "the-rebellious-bubble-bath",
@@ -187,5 +188,45 @@
   "slug": "shadow-tail-negotiations",
   "status": "todo",
   "idea": "Biscuit discovers his own shadow following him across the patio, tries to outsmart it by running in circles, and finally sits down to stare it into submission."
+ },
+ {
+  "slug": "sunbeam-chasing-olympics",
+  "status": "todo",
+  "idea": "Biscuit calculates the exact trajectory of the living room floor sunbeam, launches a tactical sliding pounce, misses by two inches, and immediately demands a gold medal from mom."
+ },
+ {
+  "slug": "the-sneaky-sneeze-incident",
+  "status": "todo",
+  "idea": "Biscuit encounters a tiny yellow daisy on the rug, gives it an intense diagnostic sniff, unleashes a dramatic puppy sneeze, and gets profoundly startled by his own ear floppage."
+ },
+ {
+  "slug": "blanket-burrow-expedition",
+  "status": "todo",
+  "idea": "Biscuit dives headfirst into a pile of freshly folded laundry, gets completely lost inside a fitted sheet labyrinth, and emerges minutes later wearing a sock like an accidental pirate hat."
+ },
+ {
+  "slug": "the-mysterious-fridge-hum",
+  "status": "todo",
+  "idea": "Biscuit conducts a rigorous midnight audit of the kitchen refrigerator, tilts his head at a ninety-degree angle to interrogate the low-pitch hum, and presents a formal tail-wagging proposal for cheese."
+ },
+ {
+  "slug": "collar-tag-symphony",
+  "status": "todo",
+  "idea": "Biscuit discovers that shaking his head makes his metal identification tags jingle like a heavy metal concert, tries to remix the rhythm with a jaunty paw tap, and decides he is now a professional percussionist."
+ },
+ {
+  "slug": "the-runaway-tennis-ball",
+  "status": "todo",
+  "idea": "Biscuit watches in utter disbelief as his favorite tennis ball rolls under the couch, deploys his front paws for a deep reconnaissance reach, and loudly reports to mom that the furniture is holding his toy hostage."
+ },
+ {
+  "slug": "hallway-echo-investigation",
+  "status": "todo",
+  "idea": "Biscuit discovers the magical acoustic properties of the empty hardwood hallway, delivers a tiny confused 'boof' into the void, hears a mysterious rival puppy bark back, and challenges his own reflection to a staring contest."
+ },
+ {
+  "slug": "the-phantom-feather-duster",
+  "status": "todo",
+  "idea": "Biscuit tracks a single floating feather from the living room cushion as it performs graceful aerial acrobatics, executes a gravity-defying leap, and face-plants softly into a pile of throw pillows with zero regrets."
  }
 ]

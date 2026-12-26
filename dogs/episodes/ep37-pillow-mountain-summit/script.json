@@ -1,0 +1,484 @@
+{
+ "episode": 37,
+ "slug": "pillow-mountain-summit",
+ "series": "Biscuit Says",
+ "title": "My Puppy Scaled the Great Sofa Mountain (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Impossible Ascent",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Audited the Sofa Cushions",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The living room geography is entirely unacceptable.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "What's wrong with the sofa, little guy?",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is a towering unclimbed peak of fluffy danger!",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It's just three cushions stacked up.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law clearly requires a brave expedition to the summit.",
+     "emotion": "proud",
+     "zoom": 1.1,
+     "prop": "duck"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Base camp is established right here by the ottoman.",
+     "emotion": "dramatic",
+     "look": "up",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Good luck with your expedition, mountaineer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I shall need provisions and lots of emotional support.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You get kisses and encouragement from down here.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Watch closely as I conquer the Great Foothills.",
+     "emotion": "excited",
+     "zoom": 1.18,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "Facing the Fluffy Slopes",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Started His Dangerous Climb",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "The ascent is treacherous. Send in the climbing gear.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "up",
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "You left your tennis ball on the rug.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is my primary boulder-anchoring tool, Mom!",
+     "emotion": "confused",
+     "zoom": 1.1,
+     "tilt": -4
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Initiating vertical puppy scramble in three, two, one!",
+     "emotion": "zoomies",
+     "zoom": 1.28,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "You're slipping backward on the microfiber.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Microfiber friction is a direct violation of my civil rights!",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Gravity doesn't care about Puppy Law, buddy.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Gravity will be hearing from my legal representation!",
+     "emotion": "side_eye",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Keep climbing, brave little fluffy mountaineer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Base camp two reached against all odds!",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Mid-Mountain Crisis",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Got Stuck on Cushion Ridge",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! I have encountered an unexpected crevasse!",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "look": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's just the crack between the sofa cushions.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is a bottomless canyon of lost kibble and socks!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "tilt": 8
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "My left paw has officially fallen into the void.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "sock"
+    },
+    {
+     "who": "mom",
+     "text": "Do you need a helicopter rescue mission?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A helicopter snack delivery would be legally acceptable.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Best I can do is verbal cheering from the kitchen.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Unacceptable! I must utilize extreme acrobatics!",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Leaping across the canyon with maximum puppy power!",
+     "emotion": "proud",
+     "zoom": 1.22,
+     "ears": "up"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Planting the Carrot Flag",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Planted His Squeaky Carrot",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Behold! The summit ridge is finally within my paws!",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Look at you standing on top of the world.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Now comes the most sacred mountaineering ritual of all.",
+     "emotion": "dramatic",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I am officially planting my squeaky carrot victory flag!",
+     "emotion": "excited",
+     "zoom": 1.28,
+     "bounce": true,
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "That's definitely the best flag in the whole house.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This peak shall henceforth be known as Mount Biscuit.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Does Mount Biscuit come with any snack amenities?",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only breathtaking views and superior moral superiority.",
+     "emotion": "side_eye",
+     "zoom": 1.12,
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "Naturally, the most important summit perks of all.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Prepare yourselves for the official summit howl.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "up"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Victorious Howl",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Howled From the Sofa Peak",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Citizens of the living room, hear my triumphant call!",
+     "emotion": "dramatic",
+     "zoom": 1.3,
+     "howl": true,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.7
+    },
+    {
+     "who": "mom",
+     "text": "That is the fiercest tiny howl I've ever heard.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Aroo! Mount Biscuit has been successfully conquered!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "bounce": true,
+     "howl": true
+    },
+    {
+     "who": "mom",
+     "text": "The neighborhood dogs probably heard that majestic roar.",
+     "look": "side"
+    },
+    {
+     "who": "biscuit",
+     "text": "They are trembling in respectful silence down below.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "My legacy as top mountaineer is forever cemented here.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Until you get tired and want down in five minutes.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Pioneers never get tired, Mom. They simply recharge.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "sleepy": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "Standby for emergency gravity-assisted descent protocol.",
+     "emotion": "confused",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Summit Cuddles",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled After Conquering the Sofa",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Actually, mountaineering is exhausting work for tiny paws.",
+     "emotion": "sleepy",
+     "zoom": 1.15,
+     "look": "down",
+     "sleepy": 0.7
+    },
+    {
+     "who": "mom",
+     "text": "Ready to come down from your frozen peak, climber?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Rescue helicopter Mom is hereby authorized for extraction.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Safely landed in the warmest arms in the universe.",
+     "emotion": "heartwarming",
+     "zoom": 1.2,
+     "look": "up",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "You're the bravest little sofa explorer in the world.",
+     "look": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are my favorite base camp.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "tail": "wag",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "I love you too, my little mountain goat.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Tomorrow we conquer the giant armchair range.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "sleepy": 0.9
+    },
+    {
+     "who": "sfx",
+     "sfx": "squeak",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... expeditions require heavy nap enforcement...",
+     "emotion": "sleepy",
+     "zoom": 1.05,
+     "sleepy": 1.0
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
