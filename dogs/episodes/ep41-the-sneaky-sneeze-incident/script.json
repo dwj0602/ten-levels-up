@@ -1,0 +1,563 @@
+{
+ "episode": 41,
+ "slug": "the-sneaky-sneeze-incident",
+ "series": "Biscuit Says",
+ "title": "My Puppy Put A Tiny Daisy On Trial (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Rug Intruder",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Found A Tiny Daisy On The Rug",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. Halt. Do not step on the rug.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It's just a little flower, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It has unauthorized yellow petals, Mom. Very suspicious.",
+     "emotion": "confused",
+     "tilt": 8,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Commencing intensive forensic sniff inspection right now.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "It blew in from the garden.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Gardens require a permit, Mom. This is illegal flora.",
+     "emotion": "side_eye",
+     "tilt": -5,
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "It smells like... sunlight and tiny chlorophyll crimes.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You're taking plant law too seriously.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law applies to all flora under two inches.",
+     "emotion": "proud",
+     "tilt": 6,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "Stand back, Mom. I am about to sneeze.",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "look": "down",
+     "ears": "down"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Great Diagnostic Sniff",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Gave A Tiny Daisy A Diagnostic Sniff",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Nose calibration at maximum power. Prepare yourself.",
+     "emotion": "dramatic",
+     "zoom": 1.12,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Bless you in advance, little guy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not rush my diagnostic procedure with casual blessings.",
+     "emotion": "confused",
+     "tilt": -7,
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Inhalation phase one: complete and highly ticklish.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You look like a fluffy little scientist.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Science is dangerous business when pollen is involved.",
+     "emotion": "side_eye",
+     "tilt": 5,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Inhalation phase two: warning bells are ringing.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Are you going to sneeze or just wobble?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am gathering tactical evidence for court.",
+     "emotion": "proud",
+     "tilt": -4,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "The daisy is definitely guilty of being too cute.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.3,
+     "look": "down",
+     "ears": "down"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Dramatic Sneeze",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Unleashed A Dramatic Sneeze",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Pressure building in the snout sector. Code red.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Cover your snoot, buddy!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "There is no time for proper safety protocol, Mom!",
+     "emotion": "confused",
+     "tilt": 9,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Activating emergency launch sequence in three...",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Bless you times a million.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Two...",
+     "emotion": "side_eye",
+     "tilt": -6,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "ACHOO! Maximum velocity achieved!",
+     "emotion": "zoomies",
+     "zoom": 1.35,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Goodness gracious, that rattled the windows.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The daisy has been successfully blasted into next week.",
+     "emotion": "proud",
+     "tilt": 4,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "Wait. What was that noise behind my face?",
+     "emotion": "confused",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "down"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Ear Floppage Shock",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Got Startled By His Own Ears",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Did you hear that flapping sound?",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "That was just your ear flopping, sweetie.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My ear just engaged in unauthorized independent movement.",
+     "emotion": "confused",
+     "tilt": -10,
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "It bounced back up like a furry trampoline!",
+     "emotion": "zoomies",
+     "zoom": 1.28,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Golden retriever ears do that when you sneeze.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Nobody consulted me about this design flaw.",
+     "emotion": "side_eye",
+     "tilt": 8,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I must investigate my left ear immediately.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You can't reach your own ear, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then my ear is holding me hostage with cuteness.",
+     "emotion": "puppy_eyes",
+     "tilt": -5,
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "This calls for an emergency treat negotiation.",
+     "emotion": "proud",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "up"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Ear Defense Council",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Demanded Compensation For Floppy Ears",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, my ears have betrayed me during the sneeze.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "They're your best feature, honestly.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Best features still require emotional hazard pay.",
+     "emotion": "confused",
+     "tilt": 7,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law Section Four clearly states: sudden flaps equal treats.",
+     "emotion": "proud",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "There is no such law in the book.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am drafting it right now with my little paws.",
+     "emotion": "side_eye",
+     "tilt": -6,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "It smells like cheese could settle this lawsuit quickly.",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "look": "nose",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You just want cheese because you're a professional snack-hound.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Accusations hurt my floppy ears, Mom.",
+     "emotion": "puppy_eyes",
+     "tilt": 5,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "One tiny cube will heal all emotional damages.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Cozy Verdict",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Settled Down For Cuddles With Mom",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Case closed. The daisy is defeated and my ears are resting.",
+     "emotion": "sleepy",
+     "zoom": 1.12,
+     "look": "down",
+     "ears": "down",
+     "sleepy": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "Good job protecting the living room, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It was tough work keeping us safe from yellow petals.",
+     "emotion": "happy",
+     "tilt": -4,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Now it is time for the mandatory post-sneeze cuddle treaty.",
+     "emotion": "heartwarming",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Come here, you absolute goofball.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Climbing onto the lap authorized by emergency decree.",
+     "emotion": "happy",
+     "tilt": 5,
+     "look": "up",
+     "ears": "up",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Your lap is the safest courtroom in the whole house.",
+     "emotion": "heartwarming",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "You're my favorite little legal expert ever.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Even when my ears act crazy.",
+     "emotion": "heartwarming",
+     "zoom": 1.32,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "biscuit",
+     "text": "Court adjourned. Time for a ten-hour puppy nap.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "look": "down",
+     "ears": "down",
+     "sleepy": 0.9
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}

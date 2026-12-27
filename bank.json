@@ -248,5 +248,15 @@
   "asset_id": 952232139,
   "size_mb": 123.5,
   "created_at": "2026-12-27T12:51:00Z"
+ },
+ {
+  "episode": 41,
+  "slug": "the-sneaky-sneeze-incident",
+  "title": "My Puppy Put A Tiny Daisy On Trial (Full Story)",
+  "ep_dir": "dogs/episodes/ep41-the-sneaky-sneeze-incident",
+  "asset": "ep41-the-sneaky-sneeze-incident.tar.gz",
+  "asset_id": 952318250,
+  "size_mb": 102.9,
+  "created_at": "2026-12-27T13:10:24Z"
  }
 ]
