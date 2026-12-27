@@ -1,0 +1,454 @@
+{
+ "episode": 39,
+ "slug": "shadow-tail-negotiations",
+ "series": "Biscuit Says",
+ "title": "My Puppy Tried to Negotiate With His Own Shadow (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Dark Intruder",
+   "scene": "morning",
+   "music_mood": "playful",
+   "short_title": "My Puppy Spotted A Dark Intruder On The Patio",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! There is a dark stealth dog copying my every move!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "down",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "That's just your shadow, buddy.",
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "He did not fill out a permit to walk behind me!",
+     "emotion": "confused",
+     "tilt": 8,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Shadow permits aren't a real thing.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Under Puppy Law, uninvited followers must present a tennis ball.",
+     "emotion": "side_eye",
+     "zoom": 1.15,
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "He doesn't have pockets, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then he is an illegal floor ghost and I must investigate.",
+     "emotion": "excited",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Go interview your shadow then.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Stay close, Mom. He looks suspiciously fast.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The High-Speed Circle",
+   "scene": "morning",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Tried To Outrun His Own Shadow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating high-speed evasion tactics right now, Mom!",
+     "emotion": "zoomies",
+     "zoom": 1.28,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.8
+    },
+    {
+     "who": "mom",
+     "text": "You're just spinning in a circle.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am confusing his GPS! Watch him panic!",
+     "emotion": "dramatic",
+     "tilt": -10
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "He's spinning right along with you.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Impossible! He lacks my aerodynamic ear floof!",
+     "emotion": "confused",
+     "zoom": 1.12
+    },
+    {
+     "who": "mom",
+     "text": "Physics doesn't care about ear floof.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "He refuses to get dizzy! This is a tactical stalemate!",
+     "emotion": "side_eye",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Take a breather, speed racer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Never! I shall out-spin the darkness!",
+     "emotion": "zoomies",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Direct Staredown",
+   "scene": "morning",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Decided To Stare Down His Shadow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Running didn't work. Time for intense psychological warfare.",
+     "emotion": "dramatic",
+     "zoom": 1.3,
+     "look": "down",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "What are you doing now, little guy?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am sitting directly on top of him to assert dominance.",
+     "emotion": "proud",
+     "tilt": 5
+    },
+    {
+     "who": "mom",
+     "text": "He's still sticking out underneath your paws.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Quiet, Mom! If I don't blink, he shrinks into nothingness.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.22
+    },
+    {
+     "who": "mom",
+     "text": "That's not how light works.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My intense golden stare melts all shadows in three seconds.",
+     "emotion": "dramatic",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "Any luck yet?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "He is stubbornly resilient. We need reinforcements.",
+     "emotion": "confused",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Treat Bribe Proposal",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Tried To Bribe His Shadow With A Treat",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom, I have decided diplomacy is cheaper than running.",
+     "emotion": "happy",
+     "zoom": 1.18,
+     "prop": "treat_bag",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Are you offering your snack to the shadow?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "If he eats a training treat, legally he must go away.",
+     "emotion": "proud",
+     "tilt": -6
+    },
+    {
+     "who": "mom",
+     "text": "Shadows don't eat crunchy treats, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Then why is he licking my chop crumbs right now?!",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "crumbs": true
+    },
+    {
+     "who": "mom",
+     "text": "That's just reflection, sweet boy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A reflection without treats is a scam artist!",
+     "emotion": "side_eye",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Want me to chase the shadow away for you?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "No, this is a personal legal battle between us.",
+     "emotion": "confused",
+     "zoom": 1.14
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Cloud Compromise",
+   "scene": "morning",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Negotiated A Cloud Truce With His Shadow",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Look up, Mom! A giant fluffy cloud just arrived.",
+     "emotion": "excited",
+     "zoom": 1.2,
+     "look": "up",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "The sun went behind a cloud. What happened to your shadow?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "He surrendered! He dissolved into thin air!",
+     "emotion": "proud",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Or the sun just got blocked.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "My intense negotiation skills forced his retirement.",
+     "emotion": "dramatic",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "You're quite the tough lawyer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Nobody shadows Biscuit without proper compensation.",
+     "emotion": "happy",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "Case closed then?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Case closed. Until the sun comes back out.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "sleepy": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Sweet Victory Nap",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up After Winning His Shadow War",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Being a professional shadow negotiator is exhausting work, Mom.",
+     "emotion": "sleepy",
+     "zoom": 1.15,
+     "prop": "blanket",
+     "sleepy": 0.9,
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "You saved the whole patio.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I did. Now the evil floor clone is trapped inside my blankie.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "look": "down"
+    },
+    {
+     "who": "mom",
+     "text": "He can't get you under there.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Good. Because my paws need a union-mandated nap.",
+     "emotion": "sleepy",
+     "tilt": 4
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "text": "Rest up, little legal expert.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Wake me if the shadow returns.",
+     "emotion": "heartwarming",
+     "zoom": 1.32,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "I'll keep watch, I promise.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Zzz... shadow... negotiation... successful...",
+     "emotion": "sleepy",
+     "sleepy": 1.0,
+     "zoom": 1.05
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
