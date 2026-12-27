@@ -1,0 +1,513 @@
+{
+ "episode": 40,
+ "slug": "sunbeam-chasing-olympics",
+ "series": "Biscuit Says",
+ "title": "My Puppy Held The Sunbeam Olympics (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Golden Calculator",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Calculated The Living Room Sunbeam",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! Stop whatever important human business you are doing right now.",
+     "emotion": "dramatic",
+     "zoom": 1.15,
+     "prop": "phone"
+    },
+    {
+     "who": "mom",
+     "text": "I'm checking my emails, little professor.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Emails are canceled. The living room rug is hosting a major sporting event.",
+     "emotion": "excited",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Behold the golden square of warmth near the sofa.",
+     "emotion": "proud",
+     "look": "up",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Ah, the prime nap spot.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is not a nap spot, Mom. It is an Olympic Gold Medal Sunbeam!",
+     "emotion": "dramatic",
+     "tilt": 8
+    },
+    {
+     "who": "mom",
+     "text": "Naturally.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Under Puppy Law Section Four, paragraph two, I am the official athlete.",
+     "emotion": "confused",
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "mom",
+     "text": "You're wearing invisible track spikes?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am wearing pure golden ambition. My paws are practically vibrating.",
+     "emotion": "zoomies",
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Prepare your camera lens, Mom. History is about to happen on this hardwood floor.",
+     "emotion": "proud",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Pre-Launch Staredown",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Stared Down The Living Room Sunbeam",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating calculations for the ultimate tactical sliding pounce.",
+     "emotion": "side_eye",
+     "zoom": 1.12
+    },
+    {
+     "who": "mom",
+     "text": "Don't scratch the floor, speedy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Gravity is merely a suggestion when golden retriever greatness calls.",
+     "emotion": "dramatic",
+     "prop": "stick"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Distance to target: exactly twelve tail wags. Friction coefficient: medium carpet.",
+     "emotion": "confused",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "Such serious math for a puppy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not distract the Olympian while he is stretching his tiny hind legs.",
+     "emotion": "dramatic",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Wind resistance is optimal. Tail posture is aerodynamic.",
+     "emotion": "excited",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You look like a fluffy furry missile.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am the missile of joy, Mom! Ticking down from three...",
+     "emotion": "proud",
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Two, one...",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Launch sequence engaged! Watch me conquer the sunbeam!",
+     "emotion": "zoomies",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Epic Launch",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Launched His Tactical Sliding Pounce",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Liftoff! Behold my magnificent airborne belly fluff!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Oh my goodness, big air!",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Wind in my ears! Glory within my grasp!",
+     "emotion": "dramatic",
+     "look": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crash",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Wait. The sunbeam moved two inches to the left.",
+     "emotion": "confused",
+     "tilt": 12
+    },
+    {
+     "who": "mom",
+     "text": "Ah, the Earth rotated on its axis.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "That is completely unfair and unauthorized planetary interference!",
+     "emotion": "dramatic",
+     "prop": "sock"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am mid-air! You cannot simply relocate the finish line!",
+     "emotion": "puppy_eyes",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Physics doesn't care about Puppy Law, sweetie.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Physics is going to hear from my legal representation!",
+     "emotion": "dramatic",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Brace for impact on the innocent living room rug!",
+     "emotion": "excited",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Two-Inch Defeat",
+   "scene": "living",
+   "music_mood": "playful",
+   "short_title": "My Puppy Missed The Sunbeam By Two Inches",
+   "lines": [
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Plop. Total catastrophic sliding failure.",
+     "emotion": "guilty",
+     "zoom": 1.1
+    },
+    {
+     "who": "mom",
+     "text": "Right in the shade, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Look at my front paws. Exactly two inches short of golden glory.",
+     "emotion": "dramatic",
+     "tilt": -10
+    },
+    {
+     "who": "mom",
+     "text": "So close yet so far.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "This shade is cold, Mom. It lacks vitamin happiness.",
+     "emotion": "puppy_eyes",
+     "prop": "blanket"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand an official review by the referee. That sunbeam moved on purpose.",
+     "emotion": "confused",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "There are no instant replays for puppies.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Unacceptable! I executed a flawless belly slide for nothing.",
+     "emotion": "dramatic",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "You still get style points.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Style points do not warm my tummy, Mom. Gold medals warm my tummy.",
+     "emotion": "side_eye",
+     "bounce": true
+    },
+    {
+     "who": "biscuit",
+     "text": "Therefore, compensation must be paid immediately in crunchy treats.",
+     "emotion": "proud",
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Gold Medal Demand",
+   "scene": "living",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Demanded A Gold Medal From Mom",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. As the premier athlete of this carpet, I require my medal.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "treat_bag"
+    },
+    {
+     "who": "mom",
+     "text": "What kind of medal does a failed jumper get?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "A crunchy cheese-flavored medal disbursed directly into my mouth.",
+     "emotion": "excited",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Consider it hazard pay for emotional damage caused by moving sunlight.",
+     "emotion": "dramatic",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "That's not how the Olympics work.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Olympics operate under entirely superior rules, Mom.",
+     "emotion": "confused",
+     "prop": "tennis_ball"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Rule one: If the puppy tries really hard, treats are mandatory.",
+     "emotion": "proud",
+     "zoom": 1.18
+    },
+    {
+     "who": "mom",
+     "text": "You drive a very persuasive furry bargain.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am simply advocating for worker's rights and sunshine equity.",
+     "emotion": "heartwarming",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Now open the treat jar before I launch another sliding investigation.",
+     "emotion": "excited",
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Shade Cuddle Victory",
+   "scene": "living",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Settled For Shade Cuddles With Mom",
+   "lines": [
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Crunch received. Case closed. Justice has finally been served.",
+     "emotion": "happy",
+     "zoom": 1.12,
+     "prop": "duck"
+    },
+    {
+     "who": "mom",
+     "text": "Taste good, champion?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Exquisite. Better than any golden sunbeam in existence.",
+     "emotion": "heartwarming",
+     "ears": "down"
+    },
+    {
+     "who": "biscuit",
+     "text": "Even though I missed by two inches, I am still your favorite athlete.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.2
+    },
+    {
+     "who": "mom",
+     "text": "Always and forever, my little gold medalist.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Since the sunbeam moved away, I require lap deployment instead.",
+     "emotion": "sleepy",
+     "sleepy": 0.8
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Lap deployment is approved under emergency snuggle statutes.",
+     "emotion": "happy",
+     "zoom": 1.15
+    },
+    {
+     "who": "mom",
+     "text": "Come up here, you tired little jumper.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are warmer than any living room floor.",
+     "emotion": "heartwarming",
+     "zoom": 1.3,
+     "bounce": true
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Wake me up when the afternoon nap Olympics officially begin.",
+     "emotion": "sleepy",
+     "sleepy": 1.0,
+     "zoom": 1.1
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
