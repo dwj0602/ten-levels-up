@@ -1,15 +1,5 @@
 [
  {
-  "episode": 16,
-  "slug": "the-vacuum-monster",
-  "title": "My Puppy Declared War on the Vacuum Monster (Full Story)",
-  "ep_dir": "dogs/episodes/ep16-the-vacuum-monster",
-  "asset": "ep16-the-vacuum-monster.tar.gz",
-  "asset_id": 915678046,
-  "size_mb": 87.2,
-  "created_at": "2026-12-21T12:08:17Z"
- },
- {
   "episode": 17,
   "slug": "mom-works-from-home",
   "title": "My Puppy Appointed Himself CEO of My Home Office",
