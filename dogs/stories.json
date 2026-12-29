@@ -205,8 +205,9 @@
  },
  {
   "slug": "blanket-burrow-expedition",
-  "status": "todo",
-  "idea": "Biscuit dives headfirst into a pile of freshly folded laundry, gets completely lost inside a fitted sheet labyrinth, and emerges minutes later wearing a sock like an accidental pirate hat."
+  "status": "banked",
+  "idea": "Biscuit dives headfirst into a pile of freshly folded laundry, gets completely lost inside a fitted sheet labyrinth, and emerges minutes later wearing a sock like an accidental pirate hat.",
+  "episode": 42
  },
  {
   "slug": "the-mysterious-fridge-hum",

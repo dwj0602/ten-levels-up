@@ -1,0 +1,484 @@
+{
+ "episode": 42,
+ "slug": "blanket-burrow-expedition",
+ "series": "Biscuit Says",
+ "title": "My Puppy Got Trapped in the Fitted Sheet Labyrinth (Full Story)",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Fresh Mountain Range",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Found A Mountain Of Clean Laundry",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. You built an illegal textile mountain on the bed.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "prop": "blanket",
+     "tilt": 5,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "It is just clean laundry, Biscuit."
+    },
+    {
+     "who": "biscuit",
+     "text": "Puppy Law states fresh laundry is public domain fabric!",
+     "emotion": "excited",
+     "zoom": 1.15,
+     "prop": "blanket",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Please do not touch the towels."
+    },
+    {
+     "who": "biscuit",
+     "text": "Too late! I smell warm cotton and absolute adventure!",
+     "emotion": "zoomies",
+     "look": "down",
+     "zoom": 1.2,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Wait, not the fitted sheet!"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am an elite explorer entering the forbidden cave!",
+     "emotion": "proud",
+     "look": "camera",
+     "tilt": -4
+    },
+    {
+     "who": "mom",
+     "text": "You are going to get lost immediately."
+    },
+    {
+     "who": "biscuit",
+     "text": "Fear not, Mom! I have my nose and zero survival skills!",
+     "emotion": "happy",
+     "look": "nose",
+     "zoom": 1.18,
+     "prop": "blanket"
+    },
+    {
+     "who": "mom",
+     "text": "Good luck in there, little guy."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Fitted Sheet Labyrinth",
+   "scene": "bedroom",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Got Lost In The Fitted Sheet",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! I have breached the elastic perimeter.",
+     "emotion": "confused",
+     "zoom": 1.2,
+     "prop": "blanket",
+     "tilt": -8
+    },
+    {
+     "who": "mom",
+     "text": "Can you see the exit?"
+    },
+    {
+     "who": "biscuit",
+     "text": "Negative! The elastic corners are plotting against my freedom!",
+     "emotion": "dramatic",
+     "look": "side",
+     "zoom": 1.15
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Just turn around and back out."
+    },
+    {
+     "who": "biscuit",
+     "text": "Turn around? In a textile maze? That violates code four!",
+     "emotion": "side_eye",
+     "ears": "down",
+     "tilt": 6
+    },
+    {
+     "who": "mom",
+     "text": "There is no code four, buddy."
+    },
+    {
+     "who": "biscuit",
+     "text": "There is now! And it requires me to dig deeper!",
+     "emotion": "excited",
+     "look": "down",
+     "zoom": 1.22,
+     "prop": "blanket"
+    },
+    {
+     "who": "sfx",
+     "sfx": "crunch",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You are making a bigger mess of the sheets."
+    },
+    {
+     "who": "biscuit",
+     "text": "I am excavating historical cotton artifacts for science!",
+     "emotion": "proud",
+     "look": "camera",
+     "tilt": -5,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You are just burrowing into a pillowcase."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Accidental Pirate Hat",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Emerged Wearing A Sock As A Hat",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom! I have surfaced from the abyss of doom!",
+     "emotion": "zoomies",
+     "zoom": 1.3,
+     "prop": "sock",
+     "tilt": 12,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Oh my goodness, what is on your head?"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is my captain helmet! Fear my cotton wrath!",
+     "emotion": "dramatic",
+     "look": "camera",
+     "zoom": 1.2,
+     "prop": "sock",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit, that is one of my fuzzy winter socks."
+    },
+    {
+     "who": "biscuit",
+     "text": "Correction: It is my legendary pirate crown of victory!",
+     "emotion": "proud",
+     "look": "up",
+     "tilt": -10,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You look completely ridiculous right now."
+    },
+    {
+     "who": "biscuit",
+     "text": "Ridiculously majestic! Hand over the treat tribute immediately!",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "prop": "sock"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You get zero treats for wearing laundry on your head."
+    },
+    {
+     "who": "biscuit",
+     "text": "That violates maritime puppy law! I demand appeal!",
+     "emotion": "side_eye",
+     "tilt": 4,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "The court of Mom denies your appeal."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Sock Negotiation",
+   "scene": "bedroom",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Demanded A Ransom For The Sock",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Deny my appeal? Then the sock stays hostage!",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "prop": "sock",
+     "tilt": -7
+    },
+    {
+     "who": "mom",
+     "text": "You can keep the sock, I have plenty."
+    },
+    {
+     "who": "biscuit",
+     "text": "Wait. You do not want your fuzzy foot-warmer back?",
+     "emotion": "confused",
+     "look": "side",
+     "zoom": 1.12,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Nope, it is yours now Captain Sock-Head."
+    },
+    {
+     "who": "biscuit",
+     "text": "My hostage strategy has utterly failed us.",
+     "emotion": "guilty",
+     "look": "down",
+     "tilt": 8,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Negotiation is tough work, isn't it?"
+    },
+    {
+     "who": "biscuit",
+     "text": "Extremely tough. The economy of laundry is ruthless.",
+     "emotion": "dramatic",
+     "zoom": 1.18,
+     "prop": "sock",
+     "tilt": -4
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Ready to fold the rest of these clothes?"
+    },
+    {
+     "who": "biscuit",
+     "text": "Only if folding includes mandatory nap breaks inside the sheets.",
+     "emotion": "sleepy",
+     "look": "camera",
+     "zoom": 1.15,
+     "sleepy": 0.4
+    },
+    {
+     "who": "mom",
+     "text": "Only one nap break allowed."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Professional Inspector",
+   "scene": "bedroom",
+   "music_mood": "playful",
+   "short_title": "My Puppy Inspected Every Single Folded Shirt",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Very well! Quality control inspector Biscuit is on duty.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "prop": "sock",
+     "tilt": 6,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "What are you inspecting now?"
+    },
+    {
+     "who": "biscuit",
+     "text": "Checking for adequate softness and unauthorized wrinkles!",
+     "emotion": "excited",
+     "look": "down",
+     "zoom": 1.15,
+     "prop": "blanket"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "And do my shirts pass your inspection?"
+    },
+    {
+     "who": "biscuit",
+     "text": "Barely acceptable. They need more golden retriever glitter.",
+     "emotion": "side_eye",
+     "look": "camera",
+     "tilt": -5
+    },
+    {
+     "who": "mom",
+     "text": "Golden retriever glitter means puppy hair everywhere."
+    },
+    {
+     "who": "biscuit",
+     "text": "Exactly! It is our official brand signature.",
+     "emotion": "proud",
+     "zoom": 1.22,
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "You are too funny, little pirate."
+    },
+    {
+     "who": "biscuit",
+     "text": "Captain Pirate to you, Mom! Show some respect!",
+     "emotion": "dramatic",
+     "zoom": 1.28,
+     "prop": "sock",
+     "tilt": 9,
+     "bounce": true
+    },
+    {
+     "who": "mom",
+     "text": "Alright, Captain, time to wrap up the expedition."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Cozy Verdict",
+   "scene": "bedroom",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up In The Clean Laundry Pile",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Expedition concluded! Total victory for puppy kind.",
+     "emotion": "happy",
+     "zoom": 1.25,
+     "prop": "blanket",
+     "tilt": -4,
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Time to take off the sock hat now."
+    },
+    {
+     "who": "biscuit",
+     "text": "Never! This sock is my permanent badge of courage.",
+     "emotion": "dramatic",
+     "look": "side",
+     "zoom": 1.15,
+     "prop": "sock"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Come here and cuddle instead, sleepyhead."
+    },
+    {
+     "who": "biscuit",
+     "text": "Oh. Well, cuddle law always overrides pirate law.",
+     "emotion": "sleepy",
+     "look": "up",
+     "zoom": 1.2,
+     "sleepy": 0.8,
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "Always and forever."
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. Even when you fold the laundry without me.",
+     "emotion": "heartwarming",
+     "look": "camera",
+     "zoom": 1.32,
+     "prop": "sock",
+     "tilt": 3,
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "I love you most, my little laundry pirate."
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
