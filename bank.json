@@ -1,15 +1,5 @@
 [
  {
-  "episode": 18,
-  "slug": "car-ride-mystery",
-  "title": "My Puppy Investigated Mom's Suspicious Car Keys (Full Story)",
-  "ep_dir": "dogs/episodes/ep18-car-ride-mystery",
-  "asset": "ep18-car-ride-mystery.tar.gz",
-  "asset_id": 915808333,
-  "size_mb": 106.3,
-  "created_at": "2026-12-21T12:40:37Z"
- },
- {
   "episode": 19,
   "slug": "bedtime-pillow-heist",
   "title": "My Puppy Claimed 90% of the Bed (Full Story)",
