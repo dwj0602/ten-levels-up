@@ -1,0 +1,559 @@
+{
+ "episode": 43,
+ "slug": "the-mysterious-fridge-hum",
+ "series": "Biscuit Says",
+ "title": "My Puppy Conducted a Midnight Kitchen Audit for Cheese",
+ "segments": [
+  {
+   "id": "s01",
+   "name": "The Midnight Audit",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Conducted a Midnight Fridge Audit",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Mom. The big cold box is making a very suspicious humming noise.",
+     "emotion": "confused",
+     "tilt": 12,
+     "zoom": 1.15,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "I am conducting a formal acoustic investigation under Puppy Law.",
+     "emotion": "proud",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "It's just the refrigerator compressor, little guy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Incorrect. It sounds like hungry noises coming from inside.",
+     "emotion": "dramatic",
+     "tilt": -10,
+     "zoom": 1.18,
+     "look": "up",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "gasp",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "I demand we open the door immediately to check on the cheddar.",
+     "emotion": "excited",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "It is three in the morning, Biscuit.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Time does not apply to dairy-based emergencies.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Go back to bed.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Not until I interview the hum.",
+     "emotion": "side_eye",
+     "tilt": 15,
+     "zoom": 1.15,
+     "look": "side",
+     "ears": "down"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "The Head Tilt Interrogation",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Interrogated the Refrigerator Hum",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Listen closely, Mom. The hum has dropped two whole octaves.",
+     "emotion": "confused",
+     "tilt": -18,
+     "zoom": 1.2,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "That is definitely a code-three dairy distress frequency.",
+     "emotion": "dramatic",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "That's just the ice maker settling.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Do not cover for the ice maker. We are looking right at the suspect.",
+     "emotion": "side_eye",
+     "tilt": 10,
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "Observe my ninety-degree tactical ear tilt of authority.",
+     "emotion": "proud",
+     "tilt": -15,
+     "zoom": 1.22,
+     "look": "up",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You just want a midnight snack.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I am a professional security investigator. Snacks are a fringe benefit.",
+     "emotion": "excited",
+     "zoom": 1.28,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Nice try, detective.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "The hum continues to taunt me. We must escalate.",
+     "emotion": "dramatic",
+     "tilt": 12,
+     "zoom": 1.2,
+     "look": "side",
+     "ears": "down"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "The Legal Proposal",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Proposed a Cheese Audit",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Since the appliance refuses to cooperate, I have drafted a proposal.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "prop": "cheese"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Exhibit A: One tiny square of sharp cheddar to quiet the machine.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "That's not how refrigerators work.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "It is how stomach-happiness works under Section Four of Puppy Law.",
+     "emotion": "dramatic",
+     "tilt": -10,
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "I can smell the yellow rectangle right through the plastic drawer.",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "look": "side",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "You already had your evening kibble.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Kibble is breakfast history. This is a midnight crisis.",
+     "emotion": "dramatic",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You're negotiating with an appliance.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And the appliance is losing the debate.",
+     "emotion": "proud",
+     "tilt": 14,
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "The Staredown",
+   "scene": "kitchen",
+   "music_mood": "sneaky",
+   "short_title": "My Puppy Stared Down the Cheese Drawer",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Initiating the legendary golden retriever laser stare.",
+     "emotion": "dramatic",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "whoosh",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "If I look cute enough, the drawer handle will magically turn itself.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.28,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Thumbs don't grow on paws, buddy.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Which is why I hired you as my personal door-opening assistant.",
+     "emotion": "proud",
+     "tilt": -12,
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "sfx",
+     "sfx": "bark_yip",
+     "dur": 0.4
+    },
+    {
+     "who": "biscuit",
+     "text": "You are failing in your assistant duties by standing there laughing.",
+     "emotion": "side_eye",
+     "tilt": 15,
+     "zoom": 1.18,
+     "look": "side",
+     "ears": "down"
+    },
+    {
+     "who": "mom",
+     "text": "I am the CEO of this kitchen.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "And I am the chief cheese inspector. We need a summit.",
+     "emotion": "excited",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "The summit is adjourned.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Motion denied. I am deploying maximum tail power.",
+     "emotion": "dramatic",
+     "zoom": 1.3,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "The Compromise",
+   "scene": "kitchen",
+   "music_mood": "playful",
+   "short_title": "My Puppy Negotiated a Midnight Snack Compromise",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "Alright. Let us discuss a settlement package.",
+     "emotion": "proud",
+     "zoom": 1.18,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "ding",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "One tiny sliver of cheese in exchange for silence on the humming front.",
+     "emotion": "puppy_eyes",
+     "zoom": 1.25,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "You drive a very hard bargain.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Law school at four months old is very intensive.",
+     "emotion": "dramatic",
+     "tilt": -10,
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "I see the wrapper sliding open! This is not a drill!",
+     "emotion": "excited",
+     "zoom": 1.3,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag",
+     "prop": "cheese"
+    },
+    {
+     "who": "mom",
+     "text": "Just a paper-thin piece, okay?",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Paper-thin is legally acceptable under emergency snack protocols.",
+     "emotion": "proud",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Here you go, Counselor.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Case closed. The refrigerator is officially acquitted.",
+     "emotion": "happy",
+     "zoom": 1.28,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "The Cozy Verdict",
+   "scene": "kitchen",
+   "music_mood": "cozy",
+   "short_title": "My Puppy Cuddled Up After Winning the Cheese Case",
+   "lines": [
+    {
+     "who": "biscuit",
+     "text": "That was a most successful nocturnal litigation.",
+     "emotion": "happy",
+     "zoom": 1.15,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "boing",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "The hum has ceased its threatening frequencies.",
+     "emotion": "proud",
+     "tilt": 8,
+     "zoom": 1.18,
+     "look": "side",
+     "ears": "up"
+    },
+    {
+     "who": "mom",
+     "text": "Because you finally got your snack.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "Correlation does not equal causation, but yes.",
+     "emotion": "side_eye",
+     "zoom": 1.2,
+     "look": "camera",
+     "ears": "down"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sniff",
+     "dur": 0.5
+    },
+    {
+     "who": "biscuit",
+     "text": "Now that justice has been served on a cutting board...",
+     "emotion": "sleepy",
+     "zoom": 1.15,
+     "look": "down",
+     "ears": "down",
+     "sleepy": 0.6
+    },
+    {
+     "who": "mom",
+     "text": "Time for sleepy time, little lawyer.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I require immediate floor cuddles to recharge my legal brain.",
+     "emotion": "heartwarming",
+     "zoom": 1.22,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "mom",
+     "text": "Come here, you adorable goofball.",
+     "look": "camera"
+    },
+    {
+     "who": "biscuit",
+     "text": "I love you, Mom. You are the best cheese distributor in the entire world.",
+     "emotion": "heartwarming",
+     "zoom": 1.28,
+     "look": "camera",
+     "ears": "up",
+     "tail": "wag"
+    },
+    {
+     "who": "sfx",
+     "sfx": "sparkle",
+     "dur": 0.6
+    },
+    {
+     "who": "biscuit",
+     "text": "Court is adjourned until breakfast.",
+     "emotion": "sleepy",
+     "zoom": 1.1,
+     "look": "down",
+     "ears": "down",
+     "sleepy": 0.9
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "biscuit": {
+   "voice": "am_puck",
+   "speed": 0.94,
+   "pitch": 1.3
+  },
+  "mom": {
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ }
+}
