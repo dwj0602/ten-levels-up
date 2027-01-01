@@ -171,5 +171,14 @@
   "publish_at_local": "Mon Jan 11 2027 03:00 PM ET",
   "duration_s": 180.0,
   "created_at": "2026-12-31T01:42:26Z"
+ },
+ {
+  "episode": 20,
+  "slug": "delivery-doorbell-alert",
+  "title": "My Puppy Declared DEFCON 1 Over a Delivery Box",
+  "publish_at": "2027-01-13T20:00:00Z",
+  "publish_at_local": "Wed Jan 13 2027 03:00 PM ET",
+  "duration_s": 179.8,
+  "created_at": "2027-01-01T01:54:41Z"
  }
 ]
